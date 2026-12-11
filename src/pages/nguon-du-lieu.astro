@@ -1,0 +1,168 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Nguồn dữ liệu và cách tính lịch Việt"
+  description="Cách An Nhiên tính lịch UTC+7, tháng nhuận, can chi, 12 trực và giờ truyền thống. Nguồn Kinh Pháp Cú, nội dung biên soạn và giới hạn tra cứu được công khai."
+>
+  <article class="card prose">
+    <p class="eyebrow">MINH BẠCH TỪ GỐC</p>
+    <h1>Nguồn dữ liệu & cách tính</h1>
+    <h2>Lịch âm dương 1900–2100</h2>
+    <p>
+      Mốc sóc và tiết khí được tính bằng Astronomy Engine 2.1.19, giấy phép MIT.
+      Tháng bắt đầu vào ngày có sóc, tháng 11 chứa đông chí; tháng nhuận xác
+      định theo trung khí. Toàn bộ mốc ngày theo UTC+7.
+    </p>
+    <p>
+      <a
+        href="https://github.com/cosinekitty/astronomy"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Astronomy Engine
+      </a>{" "}
+      ·{" "}
+      <a
+        href="https://www.xemamlich.uhm.vn/calrules_en.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Quy tắc lịch Việt của Hồ Ngọc Đức
+      </a>{" "}
+      · <a href="/data/astronomy-LICENSE.txt">Giấy phép</a>
+    </p>
+    <p>
+      Dùng quy tắc UTC+7 hiện đại tính hồi tố, không bảo đảm trùng mọi bản lịch
+      in trước khi Việt Nam thống nhất múi giờ. Nhãn lễ không phải lịch nghỉ bù
+      chính thức.
+    </p>
+    <h2>Việc nên làm / nên tránh</h2>
+    <p>
+      Thẻ dùng hiệu địa chi ngày với địa chi tháng tiết để xác định Kiến, Trừ,
+      Mãn, Bình, Định, Chấp, Phá, Nguy, Thành, Thu, Khai, Bế. Tháng tiết đổi từ
+      đầu ngày dân sự có tiết, ngày đổi lúc 00:00 UTC+7.
+    </p>
+    <p>
+      <a
+        href="https://www.shengchi.com.au/services/personal-analysis/personal-services"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Bảng việc: Sheng Chi / Master Janene Laird
+      </a>{" "}
+      ·{" "}
+      <a
+        href="https://novamastersconsulting.com/12-day-officers/definitive-guide/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Công thức 12 trực: Nova Masters Consulting
+      </a>
+    </p>
+    <p>
+      Đây là một quy ước tham khảo. Không phối hợp toàn bộ Ngọc Hạp, 28 tú hay
+      lá số cá nhân. Không tự suy ra việc cấm bằng cách lấy phần còn lại của
+      danh sách việc nên làm.
+    </p>
+    <h2>Bộ lọc chọn ngày và giờ hoàng đạo</h2>
+    <p>
+      Vòng 12 tên theo chi ngày/tháng âm, sáu tên được xếp hoàng đạo. Bộ lọc tùy
+      chọn loại Tam nương (3, 7, 13, 18, 22, 27 âm), Nguyệt kỵ (5, 14, 23 âm),
+      chi ngày đối xung năm sinh âm lịch. AN-PURPOSE-1 bổ sung tập trực riêng:
+      khai trương dùng Mãn/Thành/Khai, cưới hỏi dùng Bình/Định/Thành/Khai, nhập
+      trạch và động thổ dùng Thành, xuất hành dùng Bình. Hai việc có thể cùng
+      kết quả nếu nguồn dùng cùng tập trực; không tạo khác biệt giả. Đây là cách
+      lọc hẹp từ bảng Sheng Chi, không phối hợp trọn bộ Ngọc Hạp hay tứ trụ.
+      Cưới hỏi có thể loại đối xung chi theo ngày sinh hai người.
+    </p>
+    <h2>Kinh văn, lời nguyện và nội dung văn hóa</h2>
+    <p>
+      Kinh Pháp Cú gồm 26 phẩm, 423 kệ, bản dịch Hòa thượng Thích Minh Châu,
+      nguồn SuttaCentral scpub43, CC0. Giữ nguyên nội dung và định danh; lời
+      nguyện trong phần Văn khấn được ghi rõ là tự biên soạn, không gán là kinh
+      cổ.
+    </p>
+    <p>
+      <a
+        href="https://github.com/suttacentral/bilara-data/tree/published/translation/vi/phantuananh/sutta/kn/dhp"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Đối chiếu kinh văn
+      </a>{" "}
+      ·{" "}
+      <a
+        href="https://creativecommons.org/publicdomain/zero/1.0/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        CC0
+      </a>
+    </p>
+    <h2>Lá số Tử Vi cá nhân</h2>
+    <p>
+      <a href="/tu-vi/">Công cụ lập lá số</a> dùng
+      <a
+        href="https://github.com/SylarLong/iztro"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        iztro 2.6.5
+      </a>
+      , giấy phép MIT. Ngày âm Việt Nam UTC+7 được tính bằng bộ lịch của An
+      Nhiên rồi truyền vào thuật toán an sao; kiểm tra lại đúng ngày/tháng/năm
+      và cờ nhuận trước khi hiển thị. Trường hợp tháng nhuận Việt Nam không biểu
+      diễn được trong thư viện sẽ báo chưa hỗ trợ, không tự đổi sang tháng khác.
+      Quy tắc tháng nhuận và Tý muộn được chọn rõ trên form. Trang hiển thị các
+      sao, cung và khoảng tuổi theo thuật toán; không tạo dự đoán sự kiện hoặc
+      kết luận sức khỏe, hôn nhân, tài chính. Giấy phép và các thư viện phụ
+      thuộc nằm trong thư mục /licenses/ của website.
+    </p>
+    <h2>Hướng dẫn Tết và bản in lời khấn</h2>
+    <p>
+      <a href="/tet/">Bộ hướng dẫn Tết</a> có nguồn tham khảo riêng tại cuối
+      từng bài. Phong tục được diễn giải từ tư liệu; thực đơn phối món và lời
+      khấn là nội dung An Nhiên biên soạn, không gán là nguyên văn cổ hay nghi
+      thức bắt buộc. Nhãn xuất xứ đi cùng bản in. Văn tế dùng trong nghi lễ
+      chuyên biệt không được thay bằng một mẫu khấn gia đình dùng chung.
+    </p>
+    <h2>Tiếng mõ và bản tụng</h2>
+    <p>
+      Tiếng mõ mộc là mẫu Mokugyo.wav của jonopodmore, phát hành CC0 1.0 trên
+      <a
+        href="https://freesound.org/people/jonopodmore/sounds/607215/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Freesound
+      </a>
+      . Web đóng gói bản MP3 và phát lặp; đây là mõ thu tại Nhật Bản, không có
+      lời tụng.
+    </p>
+    <p>
+      Quy Nguyện, Sám Nguyện và Hướng Về Kính Lạy được tuyển từ
+      <a
+        href="https://langmai.org/phat-duong/tung-kinh/tung-kinh/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        trang nghe tụng kinh chính thức của Làng Mai
+      </a>
+      . Chỉ nhúng YouTube, không tải, trích âm thanh hay phân phối lại bản thu.
+      Quyền đối với các bản tụng không được gán là CC0. Phát cần mạng và có thể
+      thay đổi theo quyền nhúng, khu vực hoặc tình trạng video tại YouTube.
+    </p>
+    <h2>Độ tin cậy và phản hồi</h2>
+    <p>
+      Lịch đã được kiểm thử các mốc Tết Việt khác lịch Trung Quốc, tháng nhuận
+      và chuyển đổi hai chiều toàn dải. Kết quả thiên văn và gợi ý văn hóa là
+      hai lớp riêng. Nếu thấy khác nguồn gia đình đang dùng, hãy đối chiếu quy
+      ước trước khi kết luận sai ngày.
+    </p>
+    <h2>Bản đọc và bản thu bổ sung</h2>
+    <p>Kinh A Di Đà và Phẩm Phổ Môn dùng bản dịch cộng đồng Wikisource tiếng Việt, giấy phép CC BY-SA 4.0. Mỗi bản đọc ghi phiên bản nguồn, lịch sử người đóng góp và giấy phép; không gắn nhãn CC0 hoặc tên một dịch giả khác. Kinh văn được giữ nguyên từ phiên bản đã dẫn, không viết lại bằng AI.</p>
+    <p>Bản thu tiếng tụng tại chùa ở miền Nam do Kevin Luce (kevp888) ghi âm, nguồn Freesound số 578511, giấy phép CC BY 4.0. Đây là bản thu hiện trường có âm thanh môi trường, chưa xác định tên bài kinh; không giới thiệu thành một bản tụng trọn bộ có tên. Người dùng chủ động tải riêng để nghe offline.</p>
+  </article>
+</Layout>

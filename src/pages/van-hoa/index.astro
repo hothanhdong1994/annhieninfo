@@ -1,0 +1,69 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import articles from "../../data/culture.json";
+import prayers from "../../data/prayers.json";
+---
+
+<Layout
+  title="Văn hóa Việt và văn khấn · Thư viện có nguồn"
+  description="Tìm hiểu Tết, Trung Thu, Vu Lan, lịch âm và 12 con giáp. Đọc lời nguyện mùng Một, ngày rằm và đầu năm với nguồn, phạm vi biên soạn rõ ràng."
+  page="culture"
+>
+  <div class="page-heading">
+    <p class="eyebrow">GIỮ NÉT XƯA</p>
+    <h1>Văn hóa & Văn khấn</h1>
+    <p>Hiểu ý nghĩa, giữ điều giản dị và phù hợp với nếp gia đình.</p>
+  </div>
+  <section class="card stack" style="margin-bottom:1.5rem">
+    <h2>Văn khấn & mâm cúng ngày Tết</h2>
+    <p>
+      Tất niên, giao thừa, mùng Một, mùng Hai và hóa vàng: danh sách chuẩn bị,
+      lời khấn điền thông tin và bản in A4.
+    </p>
+    <a href="/tet/" class="button-secondary">
+      Mở bộ hướng dẫn Tết →
+    </a>
+  </section>
+  <label class="field">
+    Tìm bài viết
+    <input
+      id="culture-search"
+      type="search"
+      placeholder="Tết, Vu Lan, văn khấn…"
+    />
+  </label>
+  <div class="chips" role="group" aria-label="Lọc nội dung">
+    {["Tất cả", "Ngày lễ", "Lịch & phong tục", "Văn khấn"].map((c, i) => (
+      <button
+        class="chip"
+        type="button"
+        data-category={c}
+        aria-pressed={i === 0}
+      >
+        {c}
+      </button>
+    ))}
+  </div>
+  <div class="article-grid" id="culture-list">
+    {articles.map((a) => (
+      <a
+        class="card article-card"
+        href={
+          prayers.some((prayer) => prayer.sourceId === a.id)
+            ? `/van-khan/${prayers.find((prayer) => prayer.sourceId === a.id)!.id}/`
+            : `/van-hoa/${a.id}/`
+        }
+        data-category={a.category}
+        data-search={`${a.title} ${a.summary} ${a.body}`}
+      >
+        <span class="eyebrow">{a.category}</span>
+        <h2>{a.title}</h2>
+        <p>{a.summary}</p>
+        <span>Đọc tiếp →</span>
+      </a>
+    ))}
+  </div>
+  <p id="culture-empty" class="empty-state" hidden>
+    Chưa tìm thấy bài phù hợp. Thử từ khóa ngắn hơn nhé.
+  </p>
+</Layout>

@@ -1,0 +1,49 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = 'Một nội dung hữu ích từ AN NHIÊN.' } = Astro.props;
+---
+
+<section class="share-actions" aria-label="Chia sẻ nội dung">
+  <div>
+    <strong>Thấy hữu ích?</strong>
+    <p>Gửi hướng dẫn này cho người thân khi họ cần.</p>
+  </div>
+  <div>
+    <button class="button-secondary" type="button" data-share-action data-share-title={title} data-share-text={description}>Chia sẻ</button>
+    <p class="share-status source-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-share-action]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const section = button.closest('.share-actions');
+      const status = section?.querySelector<HTMLElement>('.share-status');
+      const payload = { title: button.dataset.shareTitle || document.title, text: button.dataset.shareText || '', url: window.location.href };
+      try {
+        if (navigator.share) {
+          await navigator.share(payload);
+          if (status) status.textContent = 'Đã mở bảng chia sẻ.';
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(payload.url);
+          if (status) status.textContent = 'Đã sao chép liên kết.';
+        } else {
+          window.prompt('Sao chép liên kết này:', payload.url);
+        }
+      } catch (error) {
+        if ((error as DOMException).name !== 'AbortError' && status) status.textContent = 'Chưa thể chia sẻ, bạn có thể sao chép địa chỉ trên trình duyệt.';
+      }
+    });
+  });
+</script>
+
+<style>
+  .share-actions{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-block:1.5rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:1rem;background:#fffaf29c}
+  .share-actions strong{color:var(--wood)}
+  .share-actions p{margin:.2rem 0 0;font-size:.875rem}
+  .share-status{min-height:1.3rem;text-align:right}
+  @media(max-width:36rem){.share-actions{align-items:flex-start;flex-direction:column}.share-status{text-align:left}}
+</style>

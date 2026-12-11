@@ -1,0 +1,418 @@
+[
+  {
+    "id": "gio-gia-tien",
+    "group": "Gia đình",
+    "title": "Lời khấn ngày giỗ gia tiên",
+    "description": "Tưởng nhớ người đã khuất, chuẩn bị bữa cơm giỗ và điền tên người được tưởng niệm vào bản in.",
+    "lunarTiming": "Ngày giỗ theo lịch và nếp gia đình",
+    "intro": "Ngày giỗ là dịp người thân cùng nhớ một người đã khuất. Bài này dành cho lời tưởng niệm tại nhà; văn tế của dòng họ hoặc nghi thức do người chủ lễ đảm nhiệm cần dùng bản riêng.",
+    "sections": [
+      {
+        "heading": "Thống nhất ngày và người được tưởng niệm",
+        "paragraphs": [
+          "Đối chiếu ngày giỗ với người lớn trong nhà, nhất là khi gia đình đang dùng ngày âm hoặc có năm nhuận. Ghi rõ tên người đã khuất và cách xưng hô trước khi điền bản đọc.",
+          "Cùng phân chia việc dọn nơi thờ, chuẩn bị bữa cơm, đón người thân và thu dọn. Một buổi tưởng nhớ ấm cúng không phụ thuộc vào số mâm hay chi phí."
+        ]
+      },
+      {
+        "heading": "Bữa cơm giỗ vừa sức",
+        "paragraphs": [
+          "Có thể chọn bữa cơm gia đình gồm cơm hoặc xôi, món rau, món canh và món chính phù hợp. Gia đình dùng chay có thể chọn đậu, nấm và rau; gia đình dùng mặn chọn món theo nếp nhà. Đây là gợi ý thực hành, không phải một thực đơn bắt buộc.",
+          "Chia phần ăn vừa số người, giữ thực phẩm sạch và bảo quản phần còn lại. Không đặt yêu cầu phải có vàng mã, sát sinh hay một số món cố định trong lời khấn này."
+        ]
+      }
+    ],
+    "offerings": [
+      {
+        "id": "ngay",
+        "label": "Đối chiếu ngày giỗ và họ tên người được tưởng nhớ"
+      },
+      {
+        "id": "ban-tho",
+        "label": "Dọn nơi thờ và chuẩn bị nước sạch"
+      },
+      {
+        "id": "hoa-qua",
+        "label": "Hoa, quả hoặc phần lễ giản dị theo nếp nhà"
+      },
+      {
+        "id": "com",
+        "label": "Bữa cơm chay hoặc mặn vừa số người"
+      },
+      {
+        "id": "ten",
+        "label": "Kiểm tra cách xưng hô và tên trên bản đọc"
+      },
+      {
+        "id": "sum-hop",
+        "label": "Chia việc đón người thân, dùng bữa và thu dọn"
+      }
+    ],
+    "regionalNotes": [
+      "Có nhà làm giỗ trước ngày hoặc có lễ riêng trước giỗ; nên thống nhất với người chủ lễ thay vì áp một trình tự chung cho mọi gia đình.",
+      "Giỗ đầu, hết tang và tế họ có nghi thức riêng. Bài tưởng niệm ngắn này không thay văn tế hoặc hướng dẫn của người phụ trách."
+    ],
+    "prayerTitle": "Lời tưởng nhớ trong ngày giỗ",
+    "memorialField": true,
+    "prayer": [
+      "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm tưởng nhớ {nguoiMat}.",
+      "Chúng con nhớ công ơn sinh thành, dưỡng dục và những điều tốt đẹp người đã để lại cho gia đình. Dù thời gian đi qua, tình thân và lòng biết ơn vẫn được con cháu gìn giữ.",
+      "Trước phần lễ và bữa cơm giản dị, chúng con xin gửi lòng tưởng niệm. Nguyện sống hòa thuận, chăm sóc người thân, giữ lời ngay thật và cùng nhau tiếp nối những việc lành.",
+      "Xin được dành phút lắng lòng để nhớ người đã khuất, trân trọng người đang ở bên và tự nhắc mình sống có trách nhiệm với gia đình."
+    ],
+    "faqs": [
+      {
+        "question": "Bài này có phải văn tế không?",
+        "answer": "Không. Đây là lời tưởng niệm tại nhà do An Nhiên biên soạn. Văn tế có thể có thể thức, lời xướng và quy ước riêng của dòng họ hoặc người chủ lễ."
+      },
+      {
+        "question": "Nhà tôi dùng ngày giỗ dương lịch có được điền không?",
+        "answer": "Ô ngày được nhập tự do. Hãy ghi theo lịch gia đình đã thống nhất; công cụ không tự đổi hoặc quyết định ngày giỗ thay bạn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lời tưởng niệm và danh sách thực hành: An Nhiên tự biên soạn",
+        "url": "/nguon-du-lieu/"
+      }
+    ],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "nhap-trach",
+    "group": "Gia đình",
+    "title": "Lời khấn khi về nhà mới",
+    "description": "Chuẩn bị phần lễ giản dị, sắp xếp nơi ở và đọc lời nguyện cho gia đình khi chuyển về nhà mới.",
+    "lunarTiming": "Dịp gia đình chuyển về nhà mới",
+    "intro": "Về nhà mới trước hết là sắp xếp nơi ở an toàn, sạch sẽ và thuận tiện. Nếu gia đình có phần lễ theo tín ngưỡng, có thể tham khảo lời nguyện ngắn dưới đây, không cần phô trương.",
+    "sections": [
+      {
+        "heading": "Chuẩn bị nơi ở trước phần lễ",
+        "paragraphs": [
+          "Kiểm tra điện, nước, khóa cửa, chỗ nấu ăn và lối đi. Sắp đồ gọn để người cao tuổi, trẻ nhỏ và người mang đồ di chuyển thuận tiện; không dùng hương hoặc lửa gần thùng giấy, rèm và vật dễ cháy.",
+          "Nếu có bàn thờ, hỏi người phụ trách trong gia đình về cách sắp đặt và di chuyển. Những nghi thức riêng như an vị hay bốc bát hương không được hướng dẫn bằng bài nguyện chung này."
+        ]
+      },
+      {
+        "heading": "Chọn phần lễ theo điều kiện",
+        "paragraphs": [
+          "Có thể chuẩn bị nước sạch, hoa hoặc quả và bữa cơm gia đình. Nếp nhà dùng chay hay mặn do gia đình lựa chọn; không có yêu cầu mua một bộ lễ vật theo số món cố định trong hướng dẫn này.",
+          "Tách kế hoạch vận chuyển, dọn dẹp và bữa ăn khỏi phần nghi thức để tránh phải làm mọi việc cùng một lúc. Không để việc tìm một giờ cụ thể cản trở yêu cầu an toàn của việc chuyển nhà."
+        ]
+      }
+    ],
+    "offerings": [
+      {
+        "id": "an-toan",
+        "label": "Kiểm tra điện, nước, lối đi và nơi nấu ăn"
+      },
+      {
+        "id": "don",
+        "label": "Dọn chỗ ở và phân khu đặt đồ"
+      },
+      {
+        "id": "tho",
+        "label": "Thống nhất cách sắp đặt nơi thờ theo nếp nhà"
+      },
+      {
+        "id": "nuoc",
+        "label": "Nước sạch, hoa hoặc quả nếu gia đình dùng lễ"
+      },
+      {
+        "id": "bua-com",
+        "label": "Chuẩn bị bữa cơm vừa đủ, chay hoặc mặn tùy gia đình"
+      },
+      {
+        "id": "dia-chi",
+        "label": "Điền đúng địa chỉ nhà mới vào bản đọc"
+      }
+    ],
+    "regionalNotes": [
+      "Lễ nhập trạch, lễ an vị và tiệc tân gia không nhất thiết là một việc. Gia đình có nghi thức riêng nên trao đổi trực tiếp với người phụ trách.",
+      "Không khẳng định hướng dẫn này quyết định tài lộc hoặc vận hạn của căn nhà."
+    ],
+    "prayerTitle": "Lời nguyện khi về nhà mới",
+    "prayer": [
+      "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình bắt đầu sinh sống tại {diaChi}, thành tâm gửi lời kính nhớ tổ tiên.",
+      "Chúng con biết ơn công sức của những người đã giúp đỡ để gia đình có nơi ở này. Xin giữ lòng trân trọng đối với ngôi nhà, hàng xóm và những người cùng chung sống.",
+      "Nguyện cùng nhau gìn giữ mái ấm sạch sẽ, an toàn, sống hòa thuận, chăm sóc người già và trẻ nhỏ, làm ăn ngay thật và cư xử có tình với mọi người.",
+      "Trước phần lễ giản dị, chúng con tự nhắc mình xây dựng sự bình an bằng những việc làm thiết thực mỗi ngày."
+    ],
+    "faqs": [
+      {
+        "question": "Bài này có hướng dẫn bốc bát hương hay an vị không?",
+        "answer": "Không. Đây chỉ là lời nguyện gia đình khi về nhà mới. Những nghi thức đó cần theo truyền thống và người phụ trách của gia đình."
+      },
+      {
+        "question": "Có phải mua đủ một bộ mâm lễ không?",
+        "answer": "Danh sách để bạn lựa chọn theo điều kiện, không phải danh sách bắt buộc. Có thể ưu tiên sự sạch sẽ, bữa ăn vừa đủ và lòng thành."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phạm vi và nguyên tắc biên soạn của An Nhiên",
+        "url": "/nguon-du-lieu/"
+      }
+    ],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "khai-truong",
+    "group": "Công việc",
+    "title": "Lời nguyện dịp khai trương",
+    "description": "Danh sách chuẩn bị ngày mở cửa và lời nguyện làm ăn ngay thật, có bản điền thông tin để in.",
+    "lunarTiming": "Dịp mở cửa cơ sở kinh doanh",
+    "intro": "Một buổi khai trương gọn gàng giúp chủ cơ sở bắt đầu công việc thuận tiện. Phần lễ, nếu có, là lựa chọn của gia đình; việc phục vụ tốt và làm ăn có trách nhiệm vẫn là nền tảng lâu dài.",
+    "sections": [
+      {
+        "heading": "Chuẩn bị phần việc thực tế",
+        "paragraphs": [
+          "Sắp xếp lối vào, bảng giá, hàng hóa và người phụ trách đón khách. Kiểm tra thiết bị thanh toán, điện, nước và phương án xử lý khi đông người.",
+          "Tách phần lễ khỏi giờ tiếp khách để không chắn lối đi hoặc làm gián đoạn công việc. Không đặt hương, nến gần hàng hóa hay vật dễ cháy."
+        ]
+      },
+      {
+        "heading": "Phần lễ và cách đọc",
+        "paragraphs": [
+          "Nếu cơ sở giữ lệ cúng khai trương, có thể chọn nước, hoa, quả hoặc phần lễ theo nếp chủ nhà. Không có bộ lễ vật hay khoản chi bắt buộc trong hướng dẫn này.",
+          "Điền tên người đại diện, địa chỉ cơ sở và ngày thực hiện. Lời nguyện dưới đây nhấn mạnh việc làm ăn ngay thật; không hứa rằng nghi lễ bảo đảm doanh thu hay may mắn."
+        ]
+      }
+    ],
+    "offerings": [
+      {
+        "id": "hang",
+        "label": "Kiểm tra hàng hóa, bảng giá và thiết bị phục vụ"
+      },
+      {
+        "id": "loi-di",
+        "label": "Giữ lối đi thông thoáng và vị trí đặt lễ an toàn"
+      },
+      {
+        "id": "nguoi",
+        "label": "Phân công người đón khách và xử lý công việc"
+      },
+      {
+        "id": "phan-le",
+        "label": "Nước, hoa, quả hoặc phần lễ theo lựa chọn"
+      },
+      {
+        "id": "thong-tin",
+        "label": "Điền tên đại diện, địa chỉ và ngày mở cửa"
+      }
+    ],
+    "regionalNotes": [
+      "Mỗi cơ sở có truyền thống tín ngưỡng khác nhau; không cần tổ chức phần lễ nếu không phù hợp với mình.",
+      "Bài này không thay thủ tục đăng ký kinh doanh, yêu cầu an toàn hay hướng dẫn của người chủ lễ."
+    ],
+    "prayerTitle": "Lời nguyện trong dịp khai trương",
+    "prayer": [
+      "Hôm nay, {ngayLe}, con là {ten}, đại diện cơ sở tại {diaChi}, bắt đầu công việc với lòng biết ơn và tinh thần trách nhiệm.",
+      "Chúng con kính nhớ công ơn tổ tiên, biết ơn gia đình, đồng nghiệp và những người đã giúp đỡ để có ngày mở cửa hôm nay.",
+      "Nguyện làm ăn ngay thật, giữ chữ tín, phục vụ khách hàng chu đáo, tôn trọng công sức của người cùng làm và thực hiện đúng những bổn phận của mình.",
+      "Xin tự nhắc nhau giữ sự hòa thuận, bình tĩnh trước khó khăn và bền lòng xây dựng công việc bằng năng lực, lòng tử tế cùng sự chăm chỉ."
+    ],
+    "faqs": [
+      {
+        "question": "Đây có phải lời khấn Thần Tài cổ truyền không?",
+        "answer": "Không. Đây là lời nguyện dịp mở cửa do An Nhiên biên soạn. Nếu cần nghi thức thờ phụng cụ thể, hãy dùng bản theo truyền thống của gia đình hoặc người chủ lễ."
+      },
+      {
+        "question": "Có thể in và sửa cách xưng hô không?",
+        "answer": "Có. Điền thông tin và đọc lại trước khi in. Gia đình hoặc cơ sở có thể điều chỉnh lời nguyện theo hoàn cảnh của mình."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Phạm vi và nguyên tắc biên soạn của An Nhiên",
+        "url": "/nguon-du-lieu/"
+      }
+    ],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "ram-thang-bay",
+    "group": "Lễ trong năm",
+    "title": "Tưởng nhớ gia tiên rằm tháng Bảy",
+    "description": "Phân biệt Vu Lan, tưởng nhớ gia tiên và cúng chúng sinh; chuẩn bị phần lễ tại nhà và bản lời nguyện báo hiếu.",
+    "lunarTiming": "Dịp rằm tháng Bảy âm lịch, theo nếp gia đình",
+    "intro": "Tháng Bảy là dịp nhiều người nhớ công ơn cha mẹ và ông bà. Hướng dẫn này dành cho tưởng nhớ gia tiên tại nhà; không đồng nhất với nghi thức Vu Lan tại chùa hay lễ cúng chúng sinh.",
+    "sections": [
+      {
+        "heading": "Phân biệt những việc thường được nhắc cùng nhau",
+        "paragraphs": [
+          "Vu Lan nhấn mạnh lòng hiếu kính; tưởng nhớ gia tiên là việc của gia đình; cúng chúng sinh là một thực hành dân gian khác. Không cần gộp ba việc thành một nghi thức duy nhất.",
+          "Lời báo hiếu có thể đi cùng việc thăm hỏi, chăm sóc cha mẹ, giúp đỡ người thân và làm việc có ích. Không nên chỉ xem báo hiếu là việc mua sắm lễ vật."
+        ]
+      },
+      {
+        "heading": "Chuẩn bị phần lễ tại nhà",
+        "paragraphs": [
+          "Có thể chọn nước sạch, hoa quả và bữa cơm theo nếp nhà. Gia đình chọn chay hay mặn tùy điều kiện; không có yêu cầu phải mua vàng mã trong bài nguyện này.",
+          "Thống nhất thời điểm thuận tiện với người thân. Hướng dẫn không đưa một giờ cúng bắt buộc, không hứa hẹn việc giải hạn hoặc thay đổi vận mệnh."
+        ]
+      }
+    ],
+    "offerings": [
+      {
+        "id": "phan-biet",
+        "label": "Chọn rõ phần lễ gia tiên, không gộp với nghi thức khác"
+      },
+      {
+        "id": "don",
+        "label": "Dọn nơi thờ và chuẩn bị nước sạch"
+      },
+      {
+        "id": "hoa",
+        "label": "Hoa, quả và bữa cơm giản dị theo nếp nhà"
+      },
+      {
+        "id": "thong-tin",
+        "label": "Điền tên, địa chỉ và ngày thực hiện"
+      },
+      {
+        "id": "bao-hieu",
+        "label": "Dành thời gian thăm hỏi hoặc chăm sóc người thân"
+      }
+    ],
+    "regionalNotes": [
+      "Ngày thực hiện và phần lễ có thể khác theo gia đình. Nếu tham gia nghi lễ ở chùa, hãy theo hướng dẫn của chùa.",
+      "Bản này không bao gồm nghi thức thí thực hay văn cúng chúng sinh."
+    ],
+    "prayerTitle": "Lời nguyện tưởng nhớ và báo hiếu",
+    "prayer": [
+      "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm nhớ công ơn cha mẹ, ông bà và tổ tiên.",
+      "Chúng con biết ơn những nhọc nhằn, chở che và tình thương đã nuôi dưỡng mình. Xin được lắng lòng tưởng nhớ người đã khuất và trân trọng người thân còn hiện diện.",
+      "Nguyện chăm sóc cha mẹ bằng việc làm cụ thể, sống hòa thuận trong gia đình, bớt lời làm tổn thương nhau và san sẻ điều tốt lành với người đang khó khăn.",
+      "Trước phần lễ giản dị, chúng con xin giữ lòng biết ơn trong đời sống hằng ngày, không chỉ trong một dịp lễ."
+    ],
+    "faqs": [
+      {
+        "question": "Vu Lan và cúng chúng sinh có phải một lễ không?",
+        "answer": "Không nên đồng nhất. Chúng có bối cảnh và cách thực hành khác nhau; bài này chỉ hướng tới tưởng nhớ gia tiên và lời nguyện báo hiếu tại nhà."
+      },
+      {
+        "question": "Có bắt buộc đốt vàng mã không?",
+        "answer": "Bài nguyện và danh sách của An Nhiên không đặt yêu cầu đó. Gia đình nên cân nhắc nếp nhà, quy định địa phương và an toàn."
+      }
+    ],
+    "sources": [
+      {
+        "title": "VOV — Cúng rằm tháng 7: mâm lễ và cách cúng",
+        "url": "https://vov.vn/doi-song/cung-ram-thang-7-mam-le-cach-cung-va-thoi-diem-thuc-hien-post1326012.vov"
+      },
+      {
+        "title": "Lời nguyện và diễn giải do An Nhiên biên soạn",
+        "url": "/nguon-du-lieu/"
+      }
+    ],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "thanh-minh",
+    "group": "Lễ trong năm",
+    "title": "Lời tưởng nhớ gia tiên dịp Thanh minh",
+    "description": "Thu xếp tảo mộ hoặc tưởng niệm tại nhà, có danh sách chuẩn bị và lời đọc do An Nhiên biên soạn để in.",
+    "lunarTiming": "Theo tiết Thanh minh của từng năm; không cố định một ngày âm lịch cho mọi gia đình",
+    "intro": "Thanh minh là dịp nhiều gia đình chăm sóc phần mộ và nhớ người đã khuất. Hướng dẫn và lời tưởng nhớ dưới đây do An Nhiên tự biên soạn, không phải văn khấn cổ hoặc bài khấn của một cộng đồng dân tộc cụ thể.",
+    "sections": [
+      {"heading": "Chọn ngày, nơi tưởng niệm và người cùng đi", "paragraphs": ["Thanh minh là một tiết khí theo vị trí Mặt trời, không nên mặc định là mùng 3 tháng 3 âm lịch. Xem lịch của năm đang chuẩn bị rồi thống nhất ngày thuận tiện với gia đình và nơi quản lý phần mộ.", "Có thể tưởng nhớ tại nhà nếu không thể về quê. Bài đọc này dành cho gia tiên và người thân, không tự thêm danh hiệu thần linh hoặc thay văn tế do người chủ lễ đảm nhiệm."]},
+      {"heading": "Chuẩn bị cho tảo mộ và bữa cơm gia đình", "paragraphs": ["Gợi ý thực hành của An Nhiên: xác nhận vị trí mộ, mang nước uống, găng tay, dụng cụ quét dọn phù hợp và túi thu gom rác. Kiểm tra thời tiết, đường đi và nội quy nghĩa trang; tránh tự sửa kết cấu hoặc đào đất khi chưa thống nhất với người phụ trách.", "Phần lễ có thể là nước sạch, hoa và quả theo mùa. Nếu gia đình có bữa cơm sau khi trở về, có thể chọn cơm hoặc xôi, canh rau củ, đậu phụ kho nấm; nhà dùng mặn có thể đổi món chính thành gà luộc hoặc món quen. Đây là các phương án để chọn, không phải mâm phải sắm đủ."]},
+      {"heading": "Giữ nếp nhà, tôn trọng sự khác nhau", "paragraphs": ["Ghi nhận của Báo Nhân Dân về đồng bào Dao Tiền ở Sơn La cho thấy có gia đình làm lễ tại nhà thay vì đi tảo mộ. Không nên coi một hình thức là chuẩn chung cho mọi cộng đồng.", "Sau phần tưởng nhớ, cùng thu dọn và kể cho con cháu một câu chuyện về người đã khuất. Không cần đốt nhiều đồ mã; nếu nơi ở hoặc nghĩa trang không cho dùng lửa, chọn hình thức không đốt hương."]}
+    ],
+    "offerings": [
+      {"id":"ngay-noi","label":"Chốt ngày, nơi tưởng niệm và người tham dự"},
+      {"id":"noi-quy","label":"Kiểm tra đường đi, thời tiết và nội quy nghĩa trang nếu tảo mộ"},
+      {"id":"dung-cu","label":"Găng tay, chổi nhỏ và túi thu gom rác nếu cần dọn mộ"},
+      {"id":"hoa-nuoc","label":"Nước sạch, hoa hoặc quả theo điều kiện gia đình"},
+      {"id":"bua-com","label":"Nếu dùng bữa: cơm/xôi, canh rau củ, đậu phụ kho nấm hoặc món mặn quen"},
+      {"id":"ban-doc","label":"Điền tên, địa chỉ, ngày thực hiện và đọc lại bản tưởng nhớ"}
+    ],
+    "regionalNotes": ["Có nơi lấy tiết khí làm mốc, có cộng đồng giữ ngày lễ riêng; cần hỏi người lớn hoặc người chủ lễ của gia đình.", "Lễ tại nhà và tảo mộ không phải lúc nào cũng có cùng trình tự. Bài này không mô phỏng nghi thức của đồng bào Dao Tiền hay nghi thức riêng của dòng họ."],
+    "prayerTitle": "Lời tưởng nhớ gia tiên dịp Thanh minh tham khảo",
+    "prayer": ["Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm kính nhớ ông bà, tổ tiên và những người thân đã khuất trong dịp Thanh minh.", "Chúng con biết ơn công sinh thành, dưỡng dục và những điều tốt đẹp các thế hệ trước đã để lại. Dù đang đứng bên phần mộ hay tưởng niệm tại nhà, lòng nhớ nguồn cội vẫn xin được gìn giữ.", "Chúng con nguyện chăm sóc nơi tưởng niệm bằng việc làm chu đáo, sống hòa thuận với người thân và biết nhận lỗi để sửa mình.", "Xin dành phút lắng lòng nhớ người đã xa, trân trọng người đang ở bên và tiếp nối nếp sống tử tế của gia đình. Chúng con thành tâm tưởng nhớ."],
+    "faqs": [
+      {"question":"Thanh minh có luôn là mùng 3 tháng 3 âm lịch không?","answer":"Không. Tiết Thanh minh được xác định theo tiết khí; ngày âm thay đổi theo năm. Một số cộng đồng có ngày lễ theo tập quán riêng, nên đối chiếu cả lịch năm và nếp nhà."},
+      {"question":"Không đi tảo mộ được thì dùng bản này ở nhà được không?","answer":"Được, bản tự biên soạn hướng về việc tưởng nhớ gia tiên và không ấn định phải đọc ngoài mộ. Nếu gia đình có chủ lễ hoặc nghi thức riêng, nên thống nhất trước."},
+      {"question":"Có phải mua mâm cỗ và đồ mã lớn không?","answer":"Danh sách là gợi ý để chọn theo điều kiện. Nước, hoa quả và một lời tưởng nhớ chu đáo có thể phù hợp; bữa cơm và đồ mã không được đặt thành điều kiện bắt buộc."}
+    ],
+    "sources": [
+      {"title":"VOV — Thanh minh và cách xác định tiết khí","url":"https://vov.vn/doi-song/thanh-minh-nam-2026-la-ngay-may-thang-may-am-lich-post1272260.vov"},
+      {"title":"Báo Nhân Dân — Ghi nhận Tết Thanh minh của đồng bào Dao Tiền","url":"https://nhandan.vn/tet-thanh-minh-cua-dong-bao-dao-tien-post956518.html"},
+      {"title":"Lời tưởng nhớ và gợi ý chuẩn bị: An Nhiên tự biên soạn","url":"/nguon-du-lieu/"}
+    ],
+    "updatedAt":"2026-11-14"
+  },
+  {
+    "id":"doan-ngo",
+    "group":"Lễ trong năm",
+    "title":"Lời khấn gia tiên Tết Đoan ngọ",
+    "description":"Gợi ý hoa quả, cơm rượu nếp hoặc bánh theo nếp nhà, kèm lời khấn gia tiên tự biên soạn và bản in.",
+    "lunarTiming":"Mùng 5 tháng 5 âm lịch; thời gian thực hiện do gia đình thu xếp",
+    "intro":"Tết Đoan ngọ có nhiều cách đón tùy địa phương. Bài này giúp chuẩn bị phần tưởng nhớ gia tiên và bữa ăn vừa sức; lời khấn do An Nhiên tự biên soạn, không phải nguyên văn cổ truyền.",
+    "sections":[
+      {"heading":"Hiểu dịp lễ trước khi chuẩn bị","paragraphs":["Đoan ngọ được nhiều gia đình đón vào mùng 5 tháng 5 âm lịch. Phóng sự Nhân Dân tại Phú Thượng, Hà Nội ghi nhận cơm rượu nếp là món được chuẩn bị cho dịp này; đó là ví dụ địa phương, không phải thực đơn bắt buộc toàn quốc.","Tên dân gian thường gắn với việc diệt sâu bọ. Trong hướng dẫn này, đó là tên gọi văn hóa; món ăn và nghi lễ không được giới thiệu như cách chữa bệnh hoặc bảo đảm sức khỏe."]},
+      {"heading":"Chọn một mâm nhỏ, không gom mọi món","paragraphs":["Gợi ý phối món của An Nhiên: nước sạch, một đĩa quả theo mùa và bánh gio/bánh tro nếu gia đình quen dùng; cơm rượu nếp là một lựa chọn riêng theo nếp nhà. Có thể chọn mận, vải hoặc loại quả đang có, không cần đủ mọi loại.","Nếu có bữa cơm gia đình, chọn cơm, canh rau và một món đậu hoặc món mặn quen dùng. Một số nhà có món vịt, bánh ú hoặc chè; hãy theo thói quen đã thống nhất, không coi đây là danh sách phải mua thêm. Người không dùng sản phẩm lên men có thể chọn phần khác."]},
+      {"heading":"Chuẩn bị từ trước để buổi lễ nhẹ nhàng","paragraphs":["Hỏi số người ăn, kiểm tra hạn dùng của bánh và chuẩn bị đĩa nhỏ để chia phần. Nước uống, trà và hoa quả vừa đủ giúp phần lễ gọn hơn một mâm lớn khó dùng hết.","Điền tên, địa chỉ và ngày thực hiện, đọc lại cách xưng hô rồi in nếu cần. Sau phần tưởng nhớ, cùng dùng bữa và thu dọn; không ấn định giờ tốt hoặc yêu cầu đốt đồ mã trong mẫu này."]}
+    ],
+    "offerings":[
+      {"id":"ngay","label":"Đối chiếu mùng 5 tháng 5 âm lịch và số người tham dự"},
+      {"id":"nuoc","label":"Nước sạch hoặc trà theo nếp nhà"},
+      {"id":"qua","label":"Một đĩa quả theo mùa như mận, vải hoặc quả sẵn có"},
+      {"id":"banh","label":"Bánh gio/bánh tro, bánh ú hoặc món bánh gia đình quen dùng: chọn nếu có"},
+      {"id":"com-ruou","label":"Cơm rượu nếp nếu phù hợp nếp ăn; không phải ai cũng cần dùng"},
+      {"id":"com","label":"Nếu dùng bữa: cơm, canh rau, đậu hoặc một món mặn vừa đủ"},
+      {"id":"ban-in","label":"Điền và đọc lại lời khấn trước khi in"}
+    ],
+    "regionalNotes":["Cơm rượu nếp, bánh và món ăn có thể khác nhau giữa các vùng và từng nhà; không gom tất cả thành một mâm Đoan ngọ chuẩn.","Mẫu này dành cho gia tiên trong gia đình, không thay lễ hội, nghi thức cung đình hay nghi lễ riêng của một cộng đồng."],
+    "prayerTitle":"Lời khấn gia tiên Tết Đoan ngọ tham khảo",
+    "prayer":["Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, sửa soạn phần lễ giản dị trong dịp Tết Đoan ngọ, kính nhớ ông bà, tổ tiên và người thân đã khuất.","Chúng con biết ơn nguồn cội, bữa ăn và công sức của những người đã chăm lo cho gia đình. Xin ghi nhớ điều tốt được trao truyền và cùng nhau giữ gìn nếp sống hòa thuận.","Chúng con nguyện làm việc ngay thẳng, quan tâm người già, chăm sóc con trẻ và biết chia sẻ trong khả năng của mình.","Trước phần lễ hôm nay, chúng con xin gửi lòng biết ơn chân thành, tự nhắc mình sống có trách nhiệm và quý trọng những người đang ở bên. Thành tâm kính nhớ."],
+    "faqs":[
+      {"question":"Có bắt buộc cơm rượu nếp và thịt vịt không?","answer":"Không trong mẫu gợi ý này. Có nhà dùng những món đó, có nhà chọn bánh và hoa quả khác. Hãy chọn theo nếp nhà, khả năng và người cùng ăn."},
+      {"question":"Có cần đọc vào một giờ tốt cố định không?","answer":"Hướng dẫn không xác định giờ tốt. Gia đình có thể thống nhất thời gian phù hợp, hoặc trao đổi với người phụ trách nếu có nghi thức riêng."},
+      {"question":"Ăn món Đoan ngọ có thay cách chăm sóc sức khỏe không?","answer":"Không. Đây là phong tục ẩm thực và sinh hoạt gia đình; không dùng món ăn hoặc lời khấn thay việc chăm sóc sức khỏe hay hướng dẫn chuyên môn."}
+    ],
+    "sources":[
+      {"title":"Báo Nhân Dân — Phóng sự làm cơm rượu nếp dịp Tết Đoan ngọ tại Phú Thượng","url":"https://nhandan.vn/anh-tat-bat-lam-com-ruou-nep-cho-ngay-tet-doan-ngo-post758682.html"},
+      {"title":"Bảo tàng Lịch sử Quốc gia — Tết Việt","url":"https://baotanglichsu.vn/VI/Articles/3096/68456/tet-viet.html"},
+      {"title":"Lời khấn và thực đơn gợi ý: An Nhiên tự biên soạn","url":"/nguon-du-lieu/"}
+    ],
+    "updatedAt":"2026-11-14"
+  },
+  {
+    "id":"trung-thu",
+    "group":"Lễ trong năm",
+    "title":"Lời khấn gia tiên và mâm bánh trái Trung thu",
+    "description":"Chuẩn bị bánh nướng, bánh dẻo, quả và buổi sum họp rằm tháng Tám; có lời tưởng nhớ gia tiên tự biên soạn để in.",
+    "lunarTiming":"Rằm tháng Tám, ngày 15 tháng 8 âm lịch; phần sum họp có thể thu xếp theo gia đình",
+    "intro":"Trung thu là dịp nhiều gia đình cùng ngắm trăng, chia bánh và dành niềm vui cho trẻ nhỏ. Nếu nhà có phần kính gia tiên, bạn có thể dùng lời tưởng nhớ dưới đây do An Nhiên tự biên soạn; đây không phải nghi thức bắt buộc cho mọi nhà.",
+    "sections":[
+      {"heading":"Tách phần tưởng nhớ và phần vui cùng trẻ","paragraphs":["Bảo tàng Lịch sử Quốc gia giới thiệu Trung thu gắn với rằm tháng Tám và sự sum vầy; Vietnam Tourism giới thiệu bánh nướng, bánh dẻo dùng cùng trà. Những nét sinh hoạt đó không đồng nghĩa gia đình nào cũng phải tổ chức một lễ cúng riêng.","Thống nhất trước nhà có kính gia tiên hay chỉ bày bánh trái cùng nhau. Nếu có cả hai, đặt phần tưởng nhớ ở nơi phù hợp rồi dành không gian khác cho trẻ làm đèn, kể chuyện hoặc chia bánh."]},
+      {"heading":"Một mâm bánh trái cụ thể, vừa đủ","paragraphs":["Gợi ý An Nhiên: chọn bánh nướng hoặc bánh dẻo, một đĩa bưởi tách múi, chuối hoặc quả theo mùa và nước sạch/trà. Có thể chọn một loại bánh và hai loại quả, không cần dựng mâm cao hoặc trang trí tốn kém.","Nếu gia đình ăn chay, kiểm tra thành phần bánh, đặc biệt nhân, trứng và nguyên liệu khác theo nếp ăn của nhà. Cắt phần nhỏ để mọi người cùng dùng; giữ bao bì và thông tin hạn dùng, không để bánh trái lâu cạnh hương hoặc nến."]},
+      {"heading":"Để một đêm vui không thành việc quá sức","paragraphs":["Hẹn thời gian vừa sức trẻ nhỏ và người lớn tuổi. Có thể dùng đèn không lửa, cùng làm một chiếc đèn giấy và chia việc bày, dọn thay vì một người phải chuẩn bị toàn bộ.","Nếu đọc lời tưởng nhớ, điền thông tin rồi in phần lời khấn riêng. Sau đó dành thời gian trò chuyện, hỏi thăm người xa nhà và chia bánh; không coi mưa hoặc không nhìn thấy trăng là điềm báo cho gia đình."]}
+    ],
+    "offerings":[
+      {"id":"ke-hoach","label":"Thống nhất có phần kính gia tiên hay chỉ sum họp bánh trái"},
+      {"id":"banh","label":"Bánh nướng hoặc bánh dẻo vừa số người, kiểm tra thành phần và hạn dùng"},
+      {"id":"buoi","label":"Bưởi tách múi hoặc một loại quả gia đình thích"},
+      {"id":"qua","label":"Chuối hoặc quả theo mùa, lượng vừa đủ"},
+      {"id":"nuoc-tra","label":"Nước sạch hoặc trà theo nếp nhà"},
+      {"id":"den","label":"Đèn lồng không lửa nếu có hoạt động cùng trẻ"},
+      {"id":"ban-doc","label":"Nếu dùng lời tưởng nhớ: điền thông tin và đọc lại trước khi in"}
+    ],
+    "regionalNotes":["Cách bày cỗ, loại bánh và hoạt động rước đèn, múa lân khác nhau theo địa phương và hoàn cảnh. Không có một số loại quả hoặc số món áp dụng cho mọi gia đình.","Một số nhà kính gia tiên, nhà khác chủ yếu tổ chức vui cho trẻ. Bản này không khẳng định mọi gia đình phải lập lễ cúng trăng hoặc đọc cùng một bài."],
+    "prayerTitle":"Lời tưởng nhớ gia tiên dịp Trung thu tham khảo",
+    "prayer":["Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, sửa soạn phần bánh trái giản dị trong dịp Trung thu, thành tâm kính nhớ ông bà, tổ tiên và người thân đã khuất.","Chúng con biết ơn mái nhà, tình thân và những người đã vun đắp để con cháu có ngày sum họp. Kính xin được gìn giữ lòng hiếu kính qua những việc làm hằng ngày.","Chúng con nguyện dành sự quan tâm cho người già, niềm vui an toàn cho con trẻ và lời hỏi thăm chân thành cho người đang ở xa.","Trước phần bánh trái hôm nay, chúng con xin cùng lắng lòng, quý trọng thời gian bên nhau và chia sẻ điều tốt đẹp trong khả năng. Thành tâm kính nhớ."],
+    "faqs":[
+      {"question":"Trung thu có bắt buộc phải cúng gia tiên không?","answer":"Không nên áp một nếp sinh hoạt cho mọi nhà. Bài hỗ trợ những gia đình muốn có phần tưởng nhớ; nhà chỉ tổ chức sum họp, vui cùng trẻ vẫn có thể dùng danh sách bánh trái gợi ý."},
+      {"question":"Có phải đủ bánh nướng, bánh dẻo và mâm ngũ quả không?","answer":"Không trong hướng dẫn này. Chọn bánh và quả vừa khẩu vị, số người và khả năng; không cần mua đủ mọi món được kể."},
+      {"question":"Không thấy trăng hoặc không đúng buổi tối rằm có dùng bản này được không?","answer":"Có thể ghi ngày sum họp mà gia đình đã chọn. Lời nguyện tự biên soạn không phụ thuộc việc nhìn thấy trăng và không dự đoán may rủi từ thời tiết."}
+    ],
+    "sources":[
+      {"title":"Bảo tàng Lịch sử Quốc gia — Tết Trung thu, Lễ hội Rồng và Trăng","url":"https://baotanglichsu.vn/VI/Articles/3096/73382/tet-trung-thu-le-hoi-rong-va-trang.html"},
+      {"title":"Vietnam Tourism — All about Vietnam's mooncakes","url":"https://vietnam.travel/things-to-do/all-about-vietnams-mooncakes/"},
+      {"title":"Lời tưởng nhớ và gợi ý mâm bánh trái: An Nhiên tự biên soạn","url":"/nguon-du-lieu/"}
+    ],
+    "updatedAt":"2026-11-14"
+  }
+]

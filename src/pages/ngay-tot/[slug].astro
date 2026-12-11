@@ -1,0 +1,125 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import {
+  purposePages, planMonths, monthSlug, purposeSlug, goodDays, purposeRules,
+} from "../../lib/ngay-tot-thang";
+
+export function getStaticPaths() {
+  const out: { params: { slug: string }; props: Record<string, unknown> }[] = [];
+  for (const m of planMonths) {
+    out.push({ params: { slug: monthSlug(m.year, m.month) }, props: { year: m.year, month: m.month, kind: "month" } });
+    for (const p of purposePages)
+      out.push({ params: { slug: purposeSlug(p.slug, m.year, m.month) }, props: { year: m.year, month: m.month, kind: "purpose", pslug: p.slug } });
+  }
+  return out;
+}
+const { year, month, kind, pslug } = Astro.props as { year: number; month: number; kind: string; pslug?: string };
+const when = `tháng ${month}/${year}`;
+const fmt = (e: { weekday: string; day: number; month: number; year: number }) => `${e.weekday}, ${e.day}/${e.month}/${e.year}`;
+const page = kind === "purpose" ? purposePages.find((p) => p.slug === pslug)! : null;
+const all = purposePages.map((p) => ({ ...p, result: goodDays(year, month, p.purpose) }));
+const current = page ? all.find((a) => a.slug === page.slug)! : null;
+const idx = planMonths.findIndex((m) => m.year === year && m.month === month);
+const prev = planMonths[idx - 1];
+const next = planMonths[idx + 1];
+const countText = (n: number) => (n === 0 ? "Không có ngày nào" : `${n} ngày`);
+
+let title: string, description: string, h1: string, faq: { q: string; a: string }[];
+if (current && page) {
+  const dates = current.result.matches.map((m) => `${m.entry.day}/${m.entry.month}`);
+  title = dates.length ? `Ngày tốt ${page.short} ${when}: ${dates.length} ngày hoàng đạo` : `Ngày tốt ${page.short} ${when}: chưa có ngày đạt tiêu chí`;
+  description = `Danh sách ngày tốt ${page.short} ${when}: ${dates.slice(0, 8).join(", ")}${dates.length > 8 ? "..." : ""}. Có giờ hoàng đạo, trực và cách lọc ngày theo quy ước truyền thống.`;
+  h1 = `Ngày tốt ${page.short} ${when}`;
+  faq = [
+    { q: `Ngày tốt ${page.short} ${when} là ngày nào?`, a: dates.length ? `Theo quy tắc của An Nhiên, các ngày phù hợp để ${page.intro} trong ${when} là: ${dates.join(", ")} (dương lịch).` : `Theo quy tắc của An Nhiên, ${when} không có ngày nào đạt đủ tiêu chí để ${page.intro}.` },
+    { q: `An Nhiên chọn ngày ${page.short} dựa trên điều gì?`, a: purposeRules[page.purpose].why + " Ngày còn phải là ngày hoàng đạo và không trùng Tam nương, Nguyệt kỵ." },
+    { q: "Ngày tốt có đảm bảo kết quả không?", a: "Không. Đây là quy ước văn hóa để tham khảo, không dự báo kết quả. Bạn nên cân nhắc cả điều kiện thực tế và ý kiến người thân." },
+  ];
+} else {
+  const counts = all.map((a) => `${a.short} ${a.result.matches.length} ngày`).join(", ");
+  title = `Ngày tốt ${when}: khai trương, cưới hỏi, nhập trạch, xuất hành`;
+  description = `Xem ngày tốt ${when} cho khai trương, cưới hỏi, nhập trạch và xuất hành. ${counts}. Kèm giờ hoàng đạo và cách chọn ngày.`;
+  h1 = `Ngày tốt ${when}`;
+  faq = all.map((a) => ({
+    q: `Ngày tốt ${a.short} ${when} là ngày nào?`,
+    a: a.result.matches.length ? `Các ngày phù hợp ${a.short} trong ${when}: ${a.result.matches.map((m) => `${m.entry.day}/${m.entry.month}`).join(", ")}.` : `${when} không có ngày đạt đủ tiêu chí ${a.short} theo quy tắc của An Nhiên.`,
+  }));
+}
+const noindex = !!current && current.result.matches.length === 0;
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="planning" structuredData={structuredData} noindex={noindex} shareImagePath="/assets/social/cards/ngay-tot-2027.jpg">
+  <nav aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a> / <a href="/ngay-tot/">Xem ngày tốt</a> /
+    {current ? <><a href={`/ngay-tot/${monthSlug(year, month)}/`}>Tháng {month}/{year}</a> / {page!.short}</> : <>Tháng {month}/{year}</>}
+  </nav>
+  <header class="page-heading">
+    <p class="eyebrow">NGÀY TỐT THAM KHẢO</p>
+    <h1>{h1}</h1>
+    <p>{current ? `Các ngày phù hợp để ${page!.intro} trong ${when}, đã loại Tam nương, Nguyệt kỵ và các trực không hợp.` : `Chọn việc bạn dự định để xem danh sách ngày trong ${when}.`}</p>
+  </header>
+
+  {current && (
+    <section class="card stack">
+      <h2>{countText(current.result.matches.length)} phù hợp {page!.short} trong {when}</h2>
+      {current.result.matches.length === 0 ? (
+        <p>Không có ngày nào đạt đủ tiêu chí. Bạn có thể xem tháng khác hoặc việc khác bên dưới.</p>
+      ) : (
+        <div class="nm-table-wrap">
+          <table class="nm-table">
+            <thead><tr><th>Dương lịch</th><th>Âm lịch</th><th>Trực</th><th>Giờ hoàng đạo</th></tr></thead>
+            <tbody>
+              {current.result.matches.map((m) => (
+                <tr>
+                  <td>{fmt(m.entry)}</td>
+                  <td>{m.entry.lunarDay}/{m.entry.lunarMonth}{m.entry.leap ? " (nhuận)" : ""} · {m.entry.dayCanChi}</td>
+                  <td>{m.officer}</td>
+                  <td>{m.entry.luckyHours.map((h) => h.split(" ")[0]).join(", ")}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p class="source-note">{purposeRules[page!.purpose].why} {purposeRules[page!.purpose].scope}</p>
+      <a class="button" href="/ngay-tot/">Lọc theo tuổi và khoảng ngày riêng</a>
+    </section>
+  )}
+
+  {!current && all.map((a) => (
+    <section class="card stack">
+      <h2>Ngày tốt {a.short} {when}</h2>
+      <p>{a.result.matches.length === 0 ? "Không có ngày đạt đủ tiêu chí." : a.result.matches.map((m) => `${m.entry.day}/${m.entry.month}`).join(", ")}</p>
+      <a class="button-secondary" href={`/ngay-tot/${purposeSlug(a.slug, year, month)}/`}>Chi tiết ngày {a.short} {when}</a>
+    </section>
+  ))}
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+
+  <section class="card stack">
+    <h2>Xem thêm</h2>
+    <div class="chips">
+      {current && <a class="chip" href={`/ngay-tot/${monthSlug(year, month)}/`}>Tất cả việc tháng {month}/{year}</a>}
+      {purposePages.filter((p) => p.slug !== pslug).map((p) => <a class="chip" href={`/ngay-tot/${purposeSlug(p.slug, year, month)}/`}>{p.short} {when}</a>)}
+      {prev && <a class="chip" href={`/ngay-tot/${current ? purposeSlug(pslug!, prev.year, prev.month) : monthSlug(prev.year, prev.month)}/`}>Tháng {prev.month}/{prev.year}</a>}
+      {next && <a class="chip" href={`/ngay-tot/${current ? purposeSlug(pslug!, next.year, next.month) : monthSlug(next.year, next.month)}/`}>Tháng {next.month}/{next.year}</a>}
+    </div>
+  </section>
+
+  <section class="card stack">
+    <h2>Giới hạn và nguồn</h2>
+    <p>Ngày hoàng đạo, Trực, Tam nương và Nguyệt kỵ là quy ước văn hóa truyền thống, không dự báo kết quả công việc. Hãy cân nhắc điều kiện thực tế của bạn.</p>
+    <p class="source-note"><a href="/nguon-du-lieu/">Xem cách tính và nguồn dữ liệu</a>.</p>
+  </section>
+</Layout>

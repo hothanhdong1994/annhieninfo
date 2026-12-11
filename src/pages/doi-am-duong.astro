@@ -1,0 +1,73 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Đổi ngày âm sang dương và dương sang âm"
+  description="Chuyển đổi ngày âm dương Việt Nam chính xác theo dữ liệu UTC+7, có tùy chọn tháng nhuận. Hỗ trợ từ năm 1900 đến 2100, không cần đăng nhập."
+  page="converter"
+>
+  <div class="page-heading">
+    <p class="eyebrow">TRA CỨU NHANH</p>
+    <h1>Đổi âm – dương</h1>
+    <p>Nhập ngày cần đổi. Tháng nhuận được xác định riêng với tháng thường.</p>
+  </div>
+  <div class="content-layout">
+    <form id="converter-form" class="card stack">
+      <label class="field">
+        Chiều chuyển đổi
+        <select name="direction">
+          <option value="lunar">Âm → Dương</option>
+          <option value="solar">Dương → Âm</option>
+        </select>
+      </label>
+      <div class="form-grid">
+        <label class="field">
+          Ngày
+          <input name="day" type="number" min="1" max="31" value="1" required />
+        </label>
+        <label class="field">
+          Tháng
+          <input
+            name="month"
+            type="number"
+            min="1"
+            max="12"
+            value="1"
+            required
+          />
+        </label>
+        <label class="field">
+          Năm
+          <input
+            name="year"
+            type="number"
+            min="1900"
+            max="2100"
+            value="2026"
+            required
+          />
+        </label>
+      </div>
+      <label>
+        <input type="checkbox" name="leap" /> Tháng nhuận (khi nhập ngày âm)
+      </label>
+      <button class="button" type="submit">
+        Chuyển đổi
+      </button>
+      <div id="converter-result" role="status" aria-live="polite"></div>
+    </form>
+    <section class="card prose">
+      <h2>Ví dụ để kiểm tra</h2>
+      <p>
+        Ngày 1 tháng 1 năm 2026 âm lịch là ngày 17/02/2026 dương lịch. Ngày 1
+        tháng Hai nhuận năm 2023 là 22/03/2023.
+      </p>
+      <p>
+        Ngày không tồn tại sẽ được báo lỗi, không tự chuyển sang tháng sau. Lịch
+        Việt khác lịch Trung Quốc ở một số ngày do múi giờ.
+      </p>
+      <a href="/nguon-du-lieu/">Xem nguồn và phạm vi</a>
+    </section>
+  </div>
+</Layout>

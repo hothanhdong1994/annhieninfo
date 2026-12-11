@@ -1,0 +1,103 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PracticalGuides from "../components/PracticalGuides.astro";
+import MonthGrid from "../components/MonthGrid.astro";
+import DateCard from "../components/DateCard.astro";
+import Activities from "../components/Activities.astro";
+import { todayVietnam, solarToLunar } from "../lib/calendar";
+const date = todayVietnam(),
+  e = solarToLunar(date)!;
+---
+
+<Layout
+  title={"Lịch Âm Hôm Nay " + e.year + " – Lịch Âm Dương Việt Nam"}
+  description="Tra lịch âm dương hôm nay, ngày tốt xấu, giờ hoàng đạo, ngày lễ và can chi theo múi giờ Việt Nam UTC+7. Xem lịch tháng và đổi ngày âm dương 1900–2100."
+  page="calendar"
+>
+  <div class="page-heading">
+    <p class="eyebrow">THỜI GIAN & NẾP SỐNG</p>
+    <h1>Lịch Âm Hôm Nay</h1>
+    <p>Tra ngày âm dương, giờ hoàng đạo, ngày lễ và những việc cần ghi nhớ theo lịch Việt Nam UTC+7.</p>
+  </div>
+  <div class="row calendar-date-controls">
+    <label class="field">
+      Chọn ngày dương
+      <input
+        id="calendar-date"
+        aria-describedby="calendar-date-hint"
+        type="date"
+        value={date}
+        min="1900-01-01"
+        max="2100-12-31"
+      />
+    </label>
+    <button class="button-secondary" data-action="today">
+      Về hôm nay
+    </button>
+    <a class="button-secondary" href="/doi-am-duong/">
+      Đổi âm – dương
+    </a>
+  </div>
+  <p id="calendar-date-hint" class="source-note calendar-date-hint" aria-live="polite">Ngày đang chọn: {e.day}/{e.month}/{e.year} (ngày/tháng/năm)</p>
+  <div class="home-grid">
+    <div class="main-column">
+      <MonthGrid date={date} />
+      <p class="source-note">
+        Ngày dương ở trên, ngày âm ở dưới. Chữ “n” chỉ tháng nhuận.
+      </p>
+    </div>
+    <aside class="side-column stack">
+      <DateCard date={date} />
+      <Activities date={date} />
+      <section class="card day-detail" data-detail>
+        <h2>Chi tiết ngày</h2>
+        <p data-field="lunarLabel">{e.lunarLabel}</p>
+        <p data-field="canChi">
+          Ngày {e.dayCanChi} · Tháng {e.monthCanChi}
+        </p>
+        <p data-field="quality">
+          {e.isAuspicious ? "Hoàng đạo" : "Hắc đạo"} · {e.spirit}
+        </p>
+        <p data-field="holiday">{e.holiday}</p>
+        <h3>Giờ hoàng đạo · UTC+7</h3>
+        <ul data-field="hours">
+          {e.luckyHours.map((h) => (
+            <li>{h}</li>
+          ))}
+        </ul>
+        <button class="button" data-action="save-date" data-date={date}>
+          Lưu ngày & ghi chú
+        </button>
+      </section>
+    </aside>
+  </div>
+  <section class="card">
+    <h2>Lịch tháng trong năm {e.year}</h2>
+    <div class="chips">
+      {Array.from({ length: 12 }, (_, i) => (
+        <a class="chip" href={`/lich-viet/${e.year}/${i + 1}/`}>
+          Tháng {i + 1}
+        </a>
+      ))}
+    </div>
+    <p>
+      Tháng nhuận và can chi tính bằng dữ liệu thiên văn. Trước khi Việt Nam
+      thống nhất múi giờ, một số lịch in lịch sử có thể khác lịch UTC+7 tính hồi
+      tố.
+    </p>
+    <a href="/nguon-du-lieu/">Nguồn và cách tính</a>
+  </section>
+  <section class="card stack" aria-labelledby="lunar-calendar-explained">
+    <h2 id="lunar-calendar-explained">Lịch âm là gì?</h2>
+    <p>Lịch Việt thường được gọi là lịch âm, nhưng về nguyên tắc là lịch âm dương: tháng tính theo chu kỳ Mặt Trăng và năm được điều hòa theo vị trí Mặt Trời. Vì vậy có năm xuất hiện tháng nhuận để các mùa không lệch quá xa.</p>
+    <p>An Nhiên quy đổi theo múi giờ Việt Nam UTC+7 trong phạm vi 1900–2100. Người sinh hoặc làm lễ vào đầu năm dương lịch nên kiểm tra kỹ mốc Tết Nguyên Đán, vì năm âm không đổi vào ngày 1 tháng Một.</p>
+    <div class="row"><a class="button-secondary" href="/doi-am-duong/">Đổi ngày âm sang dương</a><a class="button-secondary" href="/nguon-du-lieu/">Xem nguồn và cách tính</a></div>
+  </section>
+  <section class="card stack" aria-labelledby="calendar-faq">
+    <h2 id="calendar-faq">Câu hỏi thường gặp về lịch âm hôm nay</h2>
+    <details><summary>Ngày âm hôm nay được tính theo giờ nào?</summary><p>Website dùng UTC+7, phù hợp thời gian Việt Nam. Khi tra cứu vào gần nửa đêm hoặc ở nước ngoài, hãy chú ý múi giờ của ngày dương đang chọn.</p></details>
+    <details><summary>Ngày âm có thay đổi vào ngày 1 tháng Một dương lịch không?</summary><p>Không. Năm âm đổi vào Tết Nguyên Đán. Do đó, người sinh đầu năm dương lịch có thể vẫn thuộc can chi của năm âm trước.</p></details>
+    <details><summary>Có thể đổi ngày âm sang dương không?</summary><p>Có. Mở công cụ đổi âm – dương, chọn đúng năm âm và tháng nhuận nếu có. Kết quả cần được kiểm tra lại trước khi dùng cho giấy tờ hoặc nghi lễ gia đình.</p></details>
+  </section>
+  <PracticalGuides group="Lịch âm" />
+</Layout>

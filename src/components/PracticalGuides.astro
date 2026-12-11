@@ -1,0 +1,12 @@
+---
+import guides from '../data/practical-guides.json';
+interface Props { group?: string }
+const {group}=Astro.props;
+const entries=group?guides.filter(g=>g.group===group):guides;
+---
+<section class="card practical-guides" aria-label="Hướng dẫn sử dụng và tình huống thường gặp">
+  <h2>Giải đáp để dùng thuận tiện hơn</h2>
+  <ul>{entries.map(g=><li><a href={`/huong-dan/${g.id}/`}>{g.title}</a><p class="source-note">{g.description}</p></li>)}</ul>
+  <a href="/huong-dan/">Tất cả hướng dẫn →</a>
+</section>
+<style>.practical-guides{margin-block:1.5rem}.practical-guides ul{padding-left:1.2rem}.practical-guides li+li{margin-top:1rem}.practical-guides p{margin:.4rem 0}.practical-guides a{overflow-wrap:anywhere}</style>

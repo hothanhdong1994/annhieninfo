@@ -1,0 +1,49 @@
+---
+import { activityForDate, todayVietnam } from "../lib/calendar";
+const { date = todayVietnam() } = Astro.props;
+const info = activityForDate(date)!;
+---
+
+<section
+  class="card activity-card"
+  data-activities
+  data-date={date}
+  aria-label="Việc nên làm và nên tránh"
+>
+  <h2>Việc nên làm & nên tránh</h2>
+  <p class="activity-row activity-positive">
+    <img src="/assets/icons/leaf.svg" alt="" width="26" height="26" />
+    <span class="activity-copy"><strong class="positive">Nên: </strong>
+    <span data-field="recommended">
+      {info.recommended.join(", ") || "Chưa có khuyến nghị riêng."}
+    </span></span>
+  </p>
+  <p class="activity-row activity-negative">
+    <img src="/assets/icons/avoid.svg" alt="" width="26" height="26" />
+    <span class="activity-copy"><strong class="negative">Nên tránh: </strong>
+    <span data-field="avoid">
+      {info.avoid.join(", ") || "Chưa có khuyến nghị riêng."}
+    </span></span>
+  </p>
+  <small class="muted" data-field="officer">
+    Trực {info.officerName} · Tham khảo theo 12 trực
+  </small>
+  <details>
+    <summary>Căn cứ & nguồn tham khảo</summary>
+    <p>
+      Trực ngày được xác định từ địa chi ngày và tháng tiết khí, đổi từ đầu ngày
+      có tiết tại UTC+7. Bảng này dùng một quy ước 12 trực, chưa phối hợp đầy đủ
+      Ngọc Hạp hay tuổi cá nhân. Mục trống không có nghĩa là mọi việc đều tốt
+      hoặc đều xấu.
+    </p>
+    <a
+      href="https://www.shengchi.com.au/services/personal-analysis/personal-services"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Nguồn bảng việc: Sheng Chi / Janene Laird
+    </a>
+    <br />
+    <a href="/nguon-du-lieu/">Xem cách tính & giới hạn</a>
+  </details>
+</section>

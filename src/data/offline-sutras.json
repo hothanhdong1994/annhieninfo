@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-13",
+  "books": [
+    {
+      "id": "a-di-da",
+      "title": "Kinh A Di Đà",
+      "translator": "Cộng đồng Wikisource tiếng Việt",
+      "source": "Wikisource tiếng Việt · Bản dịch cộng đồng từ Hán văn",
+      "sourceUrl": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Ph%E1%BA%ADt_Thuy%E1%BA%BFt_A_Di_%C4%90%C3%A0_Kinh",
+      "revisionUrl": "https://vi.wikisource.org/w/index.php?oldid=204409",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewedAt": "2026-11-13",
+      "description": "Toàn văn phần kinh chính trong bản dịch cộng đồng Wikisource; không kèm phụ lục Chú Vãng Sanh hoặc lời giải.",
+      "rightsNote": "Bản dịch cộng đồng được nguồn cấp phép riêng CC BY-SA 4.0: ghi công, liên kết giấy phép và phiên bản nguồn; phần tái phân phối/phái sinh giữ cùng giấy phép. Đây không phải CC0 hoặc bản dịch được một vị thầy xác nhận. Đã bỏ phần ngoài kinh chính và chuẩn hóa khoảng trắng, không viết lại kinh.",
+      "historyUrl": "https://vi.wikisource.org/w/index.php?title=Bi%C3%AAn+d%E1%BB%8Bch%3APh%E1%BA%ADt+Thuy%E1%BA%BFt+A+Di+%C4%90%C3%A0+Kinh&action=history",
+      "sourceSha256": "37c1a54ef7a57e6460ece11e12e28ff75310d281bffcdad9ff11efb3e00eb1d2",
+      "paragraphsSha256": "cbf00ded3ee497fba834be068e05ff76d7c3ed9d604deb85c0d52dd1fd250eb0"
+    },
+    {
+      "id": "pho-mon",
+      "title": "Phẩm Phổ Môn",
+      "translator": "Cộng đồng Wikisource tiếng Việt",
+      "source": "Wikisource tiếng Việt · Bản dịch cộng đồng từ Hán văn",
+      "sourceUrl": "https://vi.wikisource.org/wiki/Bi%C3%AAn_d%E1%BB%8Bch:Di%E1%BB%87u_Ph%C3%A1p_Li%C3%AAn_Hoa_Kinh_Qu%C3%A1n_Th%E1%BA%BF_%C3%82m_B%E1%BB%93_T%C3%A1t_Ph%E1%BB%95_M%C3%B4n_Ph%E1%BA%A9m_Kinh",
+      "revisionUrl": "https://vi.wikisource.org/w/index.php?oldid=204406",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewedAt": "2026-11-13",
+      "description": "Toàn bộ phần văn xuôi và kệ của phẩm Phổ Môn trong bản dịch cộng đồng Wikisource; đây là một phẩm của Kinh Pháp Hoa.",
+      "rightsNote": "Bản dịch cộng đồng được nguồn cấp phép riêng CC BY-SA 4.0: ghi công, liên kết giấy phép và phiên bản nguồn; phần tái phân phối/phái sinh giữ cùng giấy phép. Đây không phải CC0 hoặc bản dịch được một vị thầy xác nhận. Đã bỏ phần ngoài kinh chính và chuẩn hóa khoảng trắng, không viết lại kinh.",
+      "historyUrl": "https://vi.wikisource.org/w/index.php?title=Bi%C3%AAn+d%E1%BB%8Bch%3ADi%E1%BB%87u+Ph%C3%A1p+Li%C3%AAn+Hoa+Kinh+Qu%C3%A1n+Th%E1%BA%BF+%C3%82m+B%E1%BB%93+T%C3%A1t+Ph%E1%BB%95+M%C3%B4n+Ph%E1%BA%A9m+Kinh&action=history",
+      "sourceSha256": "6648ea94aa9201653be7672b65beeef8be3c5ac30e6aeb55e13a97f0ddf6b379",
+      "paragraphsSha256": "9b4d8dae1c4e7cbbb491fc97b5dab05056b6b598ec751227810f47134f024e80"
+    }
+  ],
+  "audio": [
+    {
+      "id": "vietnam-temple-578511",
+      "title": "Tiếng tụng tại chùa ở miền Nam",
+      "src": "/assets/audio/library/vietnam-temple-kevin-luce-578511.mp3",
+      "creator": "Kevin Luce (kevp888)",
+      "sourceUrl": "https://freesound.org/people/kevp888/sounds/578511/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadUrl": "https://cdn.freesound.org/previews/578/578511_9034501-hq.mp3",
+      "sha256": "923ce151a89210872db21eb1e511d6548b41bbf0c72e38d9e895497491fb0fdd",
+      "bytes": 10283893,
+      "durationSeconds": 440.077,
+      "description": "Bản thu hiện trường tháng 10/2008: tiếng tụng, mõ, chuông và người cùng cầu nguyện; có âm thanh đường phố. Không xác định tên bài kinh, không phải bản thu phòng thu.",
+      "changes": "Bản MP3 preview do Freesound cung cấp, giữ nguyên không cắt ghép.",
+      "reviewedAt": "2026-11-13"
+    }
+  ],
+  "notice": "Đã bổ sung hai bản đọc cộng đồng Wikisource CC BY-SA 4.0 vào gói offline. Một bản thu hiện trường Việt Nam CC BY 4.0 được tải riêng theo lựa chọn; không nằm trong gói đọc.",
+  "audit": {
+    "bilaraTreeUrl": "https://api.github.com/repos/suttacentral/bilara-data/git/trees/published?recursive=1",
+    "treeTruncated": false,
+    "vietnameseScriptureFiles": 26,
+    "vietnameseScriptureScope": "translation/vi/phantuananh/sutta/kn/dhp — chỉ Pháp Cú đã nhập trước đó",
+    "legalSourceUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-469197/63745.htm",
+    "legalProvision": "Điều 27, Văn bản hợp nhất 67/VBHN-VPQH ngày 23/03/2026",
+    "doanTrungConDeathYear": 1988,
+    "biographySourceUrl": "https://phatgiao.org.vn/cu-si-doan-trung-con-voi-cong-viec-hoang-duong-chanh-phap-d39844.html",
+    "decision": "Không dùng năm 1969 làm năm mất; không nhập các bản dịch dựa trên giả định hết hạn bảo hộ sai. Không thay bằng bản dịch AI chưa có người chuyên môn xác thực."
+  }
+}

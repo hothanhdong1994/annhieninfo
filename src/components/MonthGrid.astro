@@ -1,0 +1,85 @@
+---
+import {
+  solarToLunar,
+  parseDate,
+  dateKey,
+  todayVietnam,
+} from "../lib/calendar";
+const { date = todayVietnam() } = Astro.props;
+const selected = parseDate(date)!;
+const year = selected.getUTCFullYear(),
+  month = selected.getUTCMonth() + 1;
+const first = new Date(Date.UTC(year, month - 1, 1));
+const start = new Date(
+  first.getTime() - ((first.getUTCDay() + 6) % 7) * 86400000,
+);
+const cells = Array.from({ length: 42 }, (_, i) => {
+  const d = new Date(start.getTime() + i * 86400000);
+  return {
+    key: dateKey(d),
+    entry: solarToLunar(d),
+    inMonth: d.getUTCMonth() === month - 1,
+  };
+});
+---
+
+<section class="card" data-calendar data-selected={date}>
+  <div class="calendar-toolbar">
+    <button
+      class="button-secondary"
+      type="button"
+      data-month-delta="-1"
+      aria-label="Tháng trước"
+    >
+      ‹
+    </button>
+    <h2 id="month-title" aria-live="polite">
+      Tháng {month} năm {year}
+    </h2>
+    <button
+      class="button-secondary"
+      type="button"
+      data-month-delta="1"
+      aria-label="Tháng sau"
+    >
+      ›
+    </button>
+  </div>
+  <div class="weekdays" aria-hidden="true">
+    {["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((d) => (
+      <span>{d}</span>
+    ))}
+  </div>
+  <div
+    class="calendar-grid"
+    aria-label={`Chọn ngày tháng ${month} năm ${year}`}
+  >
+    {cells.map(({ key, entry, inMonth }) => (
+      <button
+        type="button"
+        class:list={[
+          "day-cell",
+          {
+            "is-selected": key === date,
+            "is-muted": !inMonth,
+            "is-today": key === todayVietnam(),
+          },
+        ]}
+        data-date={key}
+        disabled={!entry}
+        aria-pressed={key === date}
+        aria-label={`${key}${entry ? `, ${entry.lunarLabel}` : ""}`}
+      >
+        <strong>{Number(key.slice(8))}</strong>
+        <small>
+          {entry
+            ? entry.lunarDay === 1
+              ? `1/${entry.lunarMonth}${entry.leap ? "n" : ""}`
+              : entry.lunarDay
+            : "—"}
+        </small>
+        {entry?.holiday && <i aria-label={entry.holiday}>•</i>}
+      </button>
+    ))}
+  </div>
+</section>

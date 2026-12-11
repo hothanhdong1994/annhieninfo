@@ -1,0 +1,113 @@
+[
+  {
+    "id": "ngay-gio-thang-thieu-thang-nhuan",
+    "group": "Lịch âm",
+    "title": "Nhớ ngày giỗ khi gặp tháng thiếu hoặc tháng nhuận",
+    "description": "Cách đối chiếu ngày giỗ âm lịch, xử lý ngày 30 trong tháng thiếu và chọn chính sách nhắc ngày trong tháng nhuận trên An Nhiên.",
+    "intro": "Bạn nhớ ngày giỗ là ngày 30 âm lịch, nhưng năm nay tháng đó chỉ có 29 ngày? Điều cần làm trước là kiểm tra lịch, sau đó thống nhất cách thực hiện với gia đình. Công cụ nhắc ngày giúp ghi nhớ lựa chọn của bạn, không quyết định thay nếp nhà.",
+    "tool": {"label": "Mở lịch âm dương", "url": "/lich-viet/"},
+    "sections": [
+      {"heading": "Đối chiếu ngày âm, năm và tháng nhuận", "paragraphs": ["Tra tháng cần xem trong Lịch Việt, chọn ngày để đọc đầy đủ ngày âm và năm âm. Nếu đang đổi ngày âm sang dương, kiểm tra cả lựa chọn tháng nhuận; hai ngày cùng số tháng chưa chắc là cùng một ngày dương.", "Lịch âm dương Việt Nam dùng chu kỳ sóc và trung khí để xác định tháng. An Nhiên tính theo UTC+7 hiện đại cho khoảng 1900–2100; lịch in lịch sử có thể khác vì quy ước múi giờ. Không nên lấy một lịch nước ngoài để thay trực tiếp lịch Việt."]},
+      {"heading": "Ngày 30 không có trong tháng đang xem", "paragraphs": ["Tháng âm có thể có 29 hoặc 30 ngày. Với một tháng chỉ có 29 ngày, không thể chuyển đổi một ngày 30 không tồn tại thành ngày dương rồi coi đó là kết quả hợp lệ.", "Trong phần ngày âm lặp lại ở Cá nhân, chọn cách xử lý ngày 30 theo nhu cầu nhắc: dùng ngày cuối tháng hoặc bỏ qua lần không có ngày. Đây là tùy chọn của công cụ. Việc gia đình làm giỗ ngày nào cần thống nhất với người chủ lễ, không phải một quy tắc bắt buộc mà website áp đặt."]},
+      {"heading": "Một năm có hai tháng cùng số", "paragraphs": ["Khi gặp tháng nhuận, kiểm tra gia đình muốn nhớ tháng thường, tháng nhuận hay cả hai. Thiết lập lời nhắc tương ứng rồi xem lại ngày dương thực tế trước khi gửi cho người thân.", "Ghi chú ngay trong mục đã lưu, chẳng hạn “gia đình chọn tháng thường”, giúp tránh mỗi người hiểu một cách. Nếu đổi thiết bị hoặc xóa dữ liệu trình duyệt, hãy khôi phục bản sao lưu; dữ liệu cá nhân không tự đồng bộ qua tài khoản."]}
+    ],
+    "checklist": ["Xác nhận ngày và tháng âm với gia đình", "Kiểm tra tháng có ngày 30 hay không", "Xác nhận tháng thường hay tháng nhuận", "Lưu ghi chú, kiểm tra ngày dương rồi mới chia sẻ"],
+    "faqs": [{"question": "Có một cách làm giỗ tháng nhuận áp dụng cho mọi nhà không?", "answer": "Bài này không khẳng định một cách chung cho mọi gia đình. Website cung cấp lịch và lựa chọn nhắc ngày; nếp lễ nên thống nhất với người chủ lễ."}, {"question": "Sang năm phải tự đổi lại tất cả ngày giỗ không?", "answer": "Bạn có thể tạo mục ngày âm lặp lại trong Cá nhân để công cụ đối chiếu theo năm. Vẫn nên kiểm tra lần sắp tới, đặc biệt khi có ngày 30 hoặc tháng nhuận."}],
+    "related": [{"label": "Đổi ngày âm sang dương", "url": "/doi-am-duong/"}, {"label": "Tra lịch âm dương", "url": "/lich-viet/"}, {"label": "Chuẩn bị giỗ gia tiên", "url": "/van-khan/gio-gia-tien/"}],
+    "sources": [{"title": "Quy tắc lịch Việt – Hồ Ngọc Đức", "url": "https://www.xemamlich.uhm.vn/calrules_en.html"}, {"title": "Cách tính và giới hạn trên An Nhiên", "url": "/nguon-du-lieu/"}],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "chon-ngay-khai-truong",
+    "group": "Xem ngày tốt",
+    "title": "Cách chọn ngày khai trương và đọc lý do lọc ngày",
+    "description": "Chọn khoảng ngày khai trương, hiểu bộ lọc hoàng đạo, 12 trực và xung chi; kết hợp kết quả với kế hoạch vận hành thực tế.",
+    "intro": "Một danh sách ngày tham khảo hữu ích cần cho bạn biết vì sao ngày đó được chọn. Trên An Nhiên, bạn có thể xem từng tiêu chí thay vì nhận một điểm may mắn không rõ cách tính.",
+    "tool": {"label": "Tìm ngày khai trương", "url": "/ngay-tot/?purpose=khai-truong"},
+    "sections": [
+      {"heading": "Bắt đầu từ khoảng ngày có thể tổ chức", "paragraphs": ["Chốt trước khoảng thời gian cửa hàng đã sẵn sàng: hàng hóa, nhân sự, thanh toán và khả năng đón khách. Chọn việc Khai trương, nhập ngày bắt đầu và kết thúc; chỉ bật cuối tuần nếu đó là điều kiện thực tế của bạn.", "Ngày sinh là tùy chọn. Khi cung cấp, công cụ dùng năm âm để loại đối xung chi; đây không phải phân tích toàn bộ bát tự của người chủ. Không cần nhập tên, địa chỉ hoặc số điện thoại để tra ngày."]},
+      {"heading": "Vì sao một ngày xuất hiện trong kết quả?", "paragraphs": ["Bộ AN-PURPOSE-1 của website dùng quy ước 12 trực từ nguồn công khai Sheng Chi: khai trương nhận các Trực Mãn, Thành hoặc Khai, sau bộ lọc chung. Kết quả nêu trực và căn cứ, không suy rộng lựa chọn này sang mọi giao dịch kinh doanh.", "Bạn có thể chọn loại các ngày âm kiêng Tam nương, Nguyệt kỵ. Bộ lọc này thuộc quy ước dân gian, không phải phép đo khả năng thành công. Đọc nguồn và giới hạn ngay cạnh công cụ để biết những tiêu chí chưa được tính."]},
+      {"heading": "Nếu không còn ngày phù hợp", "paragraphs": ["Kiểm tra lại khoảng tìm kiếm, điều kiện chỉ cuối tuần và các bộ lọc đã chọn. Có thể mở rộng khoảng ngày nếu kế hoạch cho phép; website không nên tự đổi điều kiện hoặc gắn nhãn tốt cho một ngày không đạt chỉ để luôn có kết quả.", "Sau khi chọn được ngày tham khảo, đối chiếu lịch làm việc của khách, nhà cung cấp và đội ngũ. Lưu ngày kèm ghi chú chuẩn bị; xem mâm cúng và lời khấn riêng nếu gia đình có nhu cầu thực hiện nghi lễ."]}
+    ],
+    "checklist": ["Chọn đúng việc Khai trương", "Đặt khoảng ngày thực tế có thể tổ chức", "Đọc căn cứ của từng kết quả", "Xác nhận hàng hóa, nhân sự và lịch khách mời"],
+    "faqs": [{"question": "Ngày tốt có bảo đảm khai trương thành công không?", "answer": "Không. Đây là tham khảo văn hóa theo một bộ quy tắc được công khai. Chất lượng dịch vụ, chi phí, nhu cầu khách và vận hành vẫn cần được chuẩn bị riêng."}, {"question": "Có dùng kết quả khai trương cho động thổ được không?", "answer": "Không nên đổi mục đích như vậy. Công cụ có bộ trực riêng cho từng việc; hãy chọn đúng việc cần xem."}],
+    "related": [{"label": "Mâm cúng và lời khấn khai trương", "url": "/van-khan/khai-truong/"}, {"label": "Xem chi tiết ngày trên lịch", "url": "/lich-viet/"}],
+    "sources": [{"title": "Nguồn quy ước 12 trực – Sheng Chi", "url": "https://www.shengchi.com.au/services/personal-analysis/personal-services"}, {"title": "Căn cứ AN-PURPOSE-1 và giới hạn", "url": "/nguon-du-lieu/"}],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "in-van-khan-luu-pdf",
+    "group": "Văn khấn",
+    "title": "Cách điền, in văn khấn và lưu bản PDF để đọc tại nhà",
+    "description": "Chọn đúng dịp, điền tên và ngày lễ, kiểm tra bản đọc rồi in A4 hoặc lưu PDF. Có hướng dẫn trên điện thoại và cách bảo vệ thông tin cá nhân.",
+    "intro": "Bạn không cần tự chép lại cả bài khấn. Mỗi hướng dẫn trên An Nhiên có phần bản đọc để điền thông tin, xem trước và in; phần chuẩn bị mâm cúng được giữ riêng để bản in dễ sử dụng.",
+    "tool": {"label": "Chọn bài văn khấn", "url": "/van-khan/"},
+    "sections": [
+      {"heading": "Chọn đúng dịp trước khi điền thông tin", "paragraphs": ["Từ mục Văn khấn, tìm ngày rằm, mùng Một, ngày giỗ, nhập trạch hoặc khai trương. Với lễ Tết, mở đúng hướng dẫn tất niên, giao thừa hay từng ngày Tết thay vì dùng một bài cho mọi dịp.", "Đọc nhãn biên soạn ở đầu bài. Lời khấn trên An Nhiên do website biên soạn để tham khảo, không phải bản văn khấn cổ đã khảo chứng. Nếu gia đình có nghi thức hoặc văn bản riêng, ưu tiên thống nhất với người chủ lễ."]},
+      {"heading": "Điền và kiểm tra bản đọc", "paragraphs": ["Chọn phần Đọc và in lời khấn, điền họ tên, địa chỉ và ngày thực hiện theo cách xưng hô phù hợp. Bài giỗ có thêm trường người được tưởng nhớ. Các ô này thay vào bản xem trước, nên hãy đọc lại toàn bộ trước khi in.", "Nếu không muốn ghi đầy đủ địa chỉ hoặc tên, có thể dùng cách diễn đạt gia đình thấy phù hợp. Tránh chụp và đăng công khai bản đã điền thông tin riêng của người thân."]},
+      {"heading": "In trên máy tính hoặc lưu PDF", "paragraphs": ["Bấm nút in của bài để mở hộp thoại trình duyệt. Chọn máy in hoặc Lưu dưới dạng PDF nếu có, dùng giấy A4 và xem trước số trang. Bản in được thiết kế cho nội dung lời khấn, không phải ảnh chụp toàn bộ website.", "Nếu chữ quá nhỏ hoặc bị cắt, kiểm tra khổ giấy và tỷ lệ trong hộp thoại in. Có thể tắt đầu trang/chân trang của trình duyệt nếu chúng thêm URL, ngày in hoặc làm bố cục chật. Khả năng in còn phụ thuộc trình duyệt và máy in."]},
+      {"heading": "Dùng điện thoại và đọc khi không có mạng", "paragraphs": ["Nếu mở trong Facebook hoặc một ứng dụng nhắn tin mà không thấy lệnh in, hãy mở liên kết bằng trình duyệt Chrome hoặc Safari rồi thử lại. Trên điện thoại, tùy hệ điều hành, lệnh In có thể nằm trong menu trình duyệt hoặc menu chia sẻ.", "Bạn có thể lưu PDF nếu thiết bị hỗ trợ, hoặc tải nội dung offline trong mục Dùng khi không có mạng. Nội dung chỉ sẵn sàng offline sau khi công cụ báo tải đủ; âm thanh thư viện được tải riêng. Các ô cá nhân của bản in không tự lưu vào tài khoản hay đồng bộ sang thiết bị khác."]}
+    ],
+    "checklist": ["Chọn đúng dịp lễ", "Đọc nhãn lời khấn biên soạn", "Kiểm tra tên, ngày lễ và cách xưng hô", "Xem trước A4 trước khi in hoặc lưu PDF"],
+    "faqs": [{"question": "Có bắt buộc phải đọc đúng từng chữ không?", "answer": "Không đối với bản lời nguyện tham khảo do An Nhiên biên soạn. Bạn có thể điều chỉnh cho phù hợp nếp nhà; nghi lễ riêng nên hỏi người chủ lễ."}, {"question": "Website có lưu tên và địa chỉ tôi điền vào bản khấn không?", "answer": "Phần điền bản khấn xử lý tại trình duyệt và không có chức năng gửi tên, địa chỉ đó lên máy chủ. File PDF bạn tự lưu vẫn chứa nội dung đã điền, nên cần giữ riêng tư."}],
+    "related": [{"label": "Hướng dẫn tất niên và các ngày Tết", "url": "/tet/"}, {"label": "Quyền riêng tư", "url": "/quyen-rieng-tu/"}],
+    "sources": [{"title": "Cách biên soạn nội dung trên An Nhiên", "url": "/nguon-du-lieu/"}],
+    "updatedAt": "2026-11-13"
+  },
+  {
+    "id": "tu-vi-khong-biet-gio-sinh",
+    "group": "Tử vi",
+    "title": "Không biết giờ sinh có xem tử vi được không?",
+    "description": "Phân biệt thông tin tra bằng năm sinh với lá số cần ngày giờ. Cách dùng tổng quan can chi, con giáp, ngũ hành và tránh tự đoán giờ sinh.",
+    "intro": "Có thể bắt đầu bằng năm sinh, nhưng phần thông tin nhận được có giới hạn. An Nhiên tách tra nhanh theo năm với lập lá số đầy đủ để bạn không phải đoán giờ sinh hoặc nhập nhiều dữ liệu ngay từ đầu.",
+    "tool": {"label": "Tra nhanh theo năm sinh", "url": "/tu-vi/#tra-nhanh"},
+    "sections": [
+      {"heading": "Chỉ có năm sinh: xem được những gì?", "paragraphs": ["Phần tra nhanh cho thông tin chung theo năm âm như can chi, con giáp, ngũ hành nạp âm và các quan hệ địa chi theo quy ước truyền thống. Nhiều người cùng năm sinh sẽ có cùng phần tổng quan; đây không phải lời luận riêng về cuộc đời từng người.", "Nếu sinh vào đầu năm dương lịch, năm âm có thể còn thuộc năm trước. Khi chưa nhớ ngày, hãy coi việc nhập năm âm là điều cần xác nhận; khi có ngày sinh, dùng lịch hoặc công cụ tra tuổi để đối chiếu mốc Tết."]},
+      {"heading": "Thêm giới tính có tạo thành lá số không?", "paragraphs": ["Không. Trên công cụ này, giới tính bổ sung cách gọi âm/dương nam nữ và quy tắc hướng thuận/nghịch liên quan. Nó không thay thế tháng, ngày và giờ sinh để dựng đủ 12 cung.", "Các quan hệ hợp hoặc xung địa chi trong phần tổng quan là mô tả quy ước, không phải kết luận hai người có nên kết hôn, hợp tác hay xa cách. Những quyết định đó cần dựa vào hoàn cảnh và trải nghiệm thực tế."]},
+      {"heading": "Khi nào nên mở phần lập lá số chi tiết?", "paragraphs": ["Khi có ngày và giờ sinh đáng tin cậy, bạn có thể nhập vào phần lá số và đọc từng cung cùng chú giải. Công cụ hiện dùng lịch Việt UTC+7; trường hợp sinh ở múi giờ khác cần đối chiếu trước, không nhập rồi coi ngay là kết quả phù hợp.", "Giờ sinh gần ranh giờ truyền thống, giờ Tý hoặc quy ước tháng nhuận có thể làm kết quả khác giữa các cách lập. Ghi lại dữ liệu và quy ước đang dùng để so sánh, thay vì coi khác biệt là một lỗi đánh máy hoặc một dự báo chắc chắn."]},
+      {"heading": "Không rõ giờ thì để trống, đừng lấy giờ tùy ý", "paragraphs": ["Có thể hỏi lại gia đình hoặc kiểm tra giấy tờ gốc nếu có. Nếu chưa xác nhận được, tiếp tục dùng tổng quan theo năm và phần giải thích 12 cung, 14 chính tinh; website không tự điền một giờ để tạo cảm giác đủ dữ liệu.", "Nhập thêm dữ liệu giúp lập một lá số cụ thể hơn theo quy ước, không chứng minh dự đoán tương lai chính xác hơn. Nội dung này phục vụ tìm hiểu văn hóa; không dùng làm căn cứ duy nhất cho quyết định sức khỏe, tiền bạc hoặc quan hệ."]}
+    ],
+    "checklist": ["Xác nhận năm âm nếu sinh đầu năm dương", "Bắt đầu tra nhanh, giới tính là tùy chọn", "Không tự đoán giờ để hoàn tất biểu mẫu", "Đọc chú giải và quy ước trước khi so sánh lá số"],
+    "faqs": [{"question": "Có thể dùng 12 giờ trưa làm giờ mặc định không?", "answer": "Không nên. Đó là dữ liệu tự chọn, có thể tạo lá số khác với giờ sinh thực. Công cụ để phần lá số riêng và vẫn cho xem tổng quan khi chưa rõ giờ."}, {"question": "Hai người cùng năm sinh có cùng lá số không?", "answer": "Phần tổng quan theo năm có thể giống nhau. Lá số đầy đủ còn phụ thuộc dữ liệu ngày giờ và quy ước lập, nên không thể suy ra cùng lá số chỉ từ năm sinh."}],
+    "related": [{"label": "Tìm hiểu 12 cung", "url": "/tu-vi/#muoi-hai-cung"}, {"label": "Tra tuổi theo ngày sinh", "url": "/tuoi-con-giap/"}, {"label": "Đổi âm dương để kiểm tra ngày sinh", "url": "/doi-am-duong/"}],
+    "sources": [{"title": "Tài liệu cơ sở và quy ước – iztro", "url": "https://docs.iztro.com/learn/basis"}, {"title": "Cách tính và giới hạn của An Nhiên", "url": "/nguon-du-lieu/"}],
+    "updatedAt": "2026-11-13"
+  }
+,
+  {
+    "id":"hieu-ket-qua-ngay-tot",
+    "group":"Xem ngày tốt",
+    "title":"Hoàng đạo và 12 trực: vì sao mỗi việc có ngày phù hợp khác nhau?",
+    "description":"Phân biệt lịch âm thiên văn với quy ước xem ngày, hiểu 12 trực và cách đọc lý do chọn hoặc loại ngày trên An Nhiên.",
+    "intro":"Bạn có thể thấy một ngày được ghi hoàng đạo nhưng vẫn không xuất hiện trong danh sách khai trương. Hai nhãn này không trả lời cùng một câu hỏi: một bên là phân loại ngày theo quy ước, một bên là điều kiện cho công việc đã chọn.",
+    "tool":{"label":"Mở công cụ chọn ngày","url":"/ngay-tot/"},
+    "sections":[
+      {"heading":"Tách kết quả tính lịch và lời khuyên dân gian","paragraphs":["Ngày âm, tháng nhuận và tiết khí trong ứng dụng được đối chiếu từ dữ liệu thiên văn UTC+7. Việc gọi ngày là hoàng đạo, hắc đạo hoặc gán việc nên làm là một lớp quy ước truyền thống riêng; không biến một phép tính lịch thành bằng chứng về may mắn.","Giờ hoàng đạo hiển thị ở chi tiết ngày cũng không phải dự báo rằng mọi việc trong khung giờ đó đều thành công. Hãy đọc nguồn và chọn quy ước gia đình muốn tham khảo."]},
+      {"heading":"12 trực trong bảng đang dùng","paragraphs":["Mười hai tên gọi là Kiến, Trừ, Mãn, Bình, Định, Chấp, Phá, Nguy, Thành, Thu, Khai và Bế. An Nhiên xác định trực từ địa chi ngày và tháng tiết khí; mốc đổi tháng tiết dùng đầu ngày dân sự có tiết theo UTC+7.","Không nên suy nghĩa chỉ từ tên: một trực không được xem là tốt cho mọi việc chỉ vì tên nghe tích cực. Bộ AN-PURPOSE-1 đối chiếu riêng khai trương, cưới hỏi, nhập trạch, động thổ và xuất hành với bảng nguồn đã dẫn."]},
+      {"heading":"Đọc từng điều kiện thay vì một điểm tổng","paragraphs":["Xem việc bạn đã chọn, trực của ngày và lý do được giữ lại. Nếu bật loại Tam nương, Nguyệt kỵ hoặc nhập ngày sinh để loại đối xung chi, đọc cả các điều kiện đó; thông tin ngày sinh không được tự hiểu là đã tính đủ bát tự.","Nhập trạch và động thổ có thể có cùng danh sách vì phiên bản nguồn này cùng chọn Trực Thành. Ứng dụng công khai sự trùng đó thay vì tạo kết quả khác nhau không có căn cứ. Mỗi trường phái có thể dùng bộ tiêu chí khác, nên kết quả ở website khác chưa chắc giống nhau."]}
+    ],
+    "checklist":["Chọn đúng công việc cần xem","Kiểm tra khoảng ngày và điều kiện đã bật","Đọc trực và lý do của ngày được chọn","Đối chiếu lịch thực tế trước khi quyết định"],
+    "faqs":[{"question":"Ngày hắc đạo có nghĩa mọi việc đều không được làm?","answer":"Không nên suy rộng như vậy. Đây là phân loại theo quy ước, không phải cấm đoán sinh hoạt hoặc bằng chứng về hậu quả của một việc."},{"question":"Có dùng một kết quả chung cho cưới và chuyển nhà không?","answer":"Không. Hãy chọn từng công việc trong công cụ để áp dụng bộ tiêu chí tương ứng và đọc giới hạn của bộ lọc."}],
+    "related":[{"label":"Cách chọn ngày khai trương","url":"/huong-dan/chon-ngay-khai-truong/"},{"label":"Tra chi tiết một ngày","url":"/lich-viet/"}],
+    "sources":[{"title":"Bảng 12 trực – Sheng Chi","url":"https://www.shengchi.com.au/services/personal-analysis/personal-services"},{"title":"Quy tắc lịch Việt và AN-PURPOSE-1","url":"/nguon-du-lieu/"}],
+    "updatedAt":"2026-11-14"
+  },
+  {
+    "id":"doc-la-so-tu-vi-cho-nguoi-moi",
+    "group":"Tử vi",
+    "title":"Cách đọc lá số tử vi cho người mới: bắt đầu từ 12 cung",
+    "description":"Hướng dẫn đọc bố cục lá số, tìm cung Mệnh, mở chú giải chính tinh và hiểu giới hạn khi chỉ có thông tin năm sinh.",
+    "intro":"Một lá số có nhiều ký hiệu không có nghĩa bạn cần nhớ hết ngay. Hãy bắt đầu từ thông tin đầu vào và bố cục, sau đó mở từng chú giải thay vì tìm một sao để kết luận về bản thân.",
+    "tool":{"label":"Mở phần lá số chi tiết","url":"/tu-vi/#la-so"},
+    "sections":[
+      {"heading":"Kiểm tra đầu vào trước khi đọc kết quả","paragraphs":["Phần lá số của An Nhiên cần ngày dương và giờ sinh tại Việt Nam theo UTC+7. Đối chiếu lịch nếu gia đình nhớ ngày âm. Nếu chưa rõ giờ, phần tổng quan theo năm vẫn dùng được nhưng không được gọi là lá số 12 cung đầy đủ.","Ghi lại quy ước giờ Tý hoặc tháng nhuận nếu bạn thay đổi phần nâng cao. Kết quả có thể khác khi thư viện và bộ lịch không có cùng quy ước; ứng dụng sẽ từ chối trường hợp chưa đối chiếu được, không tự đổi ngày sinh cho đủ biểu mẫu."]},
+      {"heading":"Đọc tên cung như một mục lục chủ đề","paragraphs":["Mở cung Mệnh để làm quen cấu trúc, rồi lần lượt xem các cung khác trong kết quả. Những tên như Tài Bạch, Quan Lộc hay Phu Thê là các chủ đề trong hệ ký hiệu truyền thống, không phải kết luận tiền bạc, nghề nghiệp hoặc hôn nhân đã được chứng minh.","Ở phần chú giải 12 cung, bạn có thể đọc diễn giải ngắn trước khi quay lại lá số. Đặc biệt không dùng tên cung Tật Ách để tự chẩn đoán bệnh hoặc thay một cuộc khám thực tế."]},
+      {"heading":"Phân biệt tên sao, ký hiệu và lời luận","paragraphs":["Công cụ hiển thị chính tinh, phụ tinh và các ký hiệu theo thư viện đã công khai. Mục 14 chính tinh giải thích cách gọi và chủ đề để người mới nhận biết; đó không phải một bài luận cá nhân chỉ vì sao xuất hiện ở một cung.","Các ký hiệu độ sáng, tứ hóa và đại hạn cần đọc trong cùng quy ước. Đừng lấy một từ như hãm, kỵ hoặc một tên sao để suy ra tai họa chắc chắn. Nếu chỉ muốn tra can chi và con giáp, không cần nhập thêm toàn bộ ngày giờ."]}
+    ],
+    "checklist":["Xác nhận ngày dương và giờ sinh đáng tin cậy","Đọc chú thích quy ước đang dùng","Bắt đầu từ cung Mệnh rồi dùng mục lục cung","Mở chú giải trước khi diễn giải tên sao"],
+    "faqs":[{"question":"Trang có tự luận đoán số phận từ lá số không?","answer":"Ứng dụng cung cấp lá số và chú giải để tìm hiểu văn hóa, không khẳng định các sự kiện tương lai sẽ xảy ra hoặc dùng AI tự bịa lời phán."},{"question":"Nhập càng nhiều có nghĩa dự báo càng chính xác không?","answer":"Thông tin đầy đủ giúp dựng lá số cụ thể hơn theo quy ước. Điều đó không chứng minh khả năng dự báo tương lai chính xác hơn."}],
+    "related":[{"label":"Chú giải 12 cung","url":"/tu-vi/#muoi-hai-cung"},{"label":"Chú giải 14 chính tinh","url":"/tu-vi/#chinh-tinh"},{"label":"Khi chưa biết giờ sinh","url":"/huong-dan/tu-vi-khong-biet-gio-sinh/"}],
+    "sources":[{"title":"Tài liệu iztro về cung","url":"https://docs.iztro.com/learn/palace"},{"title":"Cách tính và giới hạn An Nhiên","url":"/nguon-du-lieu/"}],
+    "updatedAt":"2026-11-14"
+  }
+]

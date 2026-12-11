@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mung-mot",
+    "sourceId": "khan-mung-mot",
+    "title": "Lời khấn gia tiên mùng Một hằng tháng",
+    "group": "Hằng tháng",
+    "description": "Lời tưởng nhớ gia tiên đầu tháng do An Nhiên biên soạn. Điền thông tin, đọc và in để dùng theo nếp nhà.",
+    "lunarTiming": "Mùng 1 âm lịch hằng tháng · Không phải riêng mùng Một Tết",
+    "intro": "Một khoảng lặng đầu tháng để nhớ nguồn cội và tự nhắc mình chăm sóc gia đình. Bạn có thể dùng lời của chính mình hoặc tham khảo bản dưới đây."
+  },
+  {
+    "id": "ngay-ram",
+    "sourceId": "khan-ram",
+    "title": "Lời khấn, lời nguyện ngày rằm",
+    "group": "Hằng tháng",
+    "description": "Lời tưởng nhớ và biết ơn ngày rằm do An Nhiên biên soạn, có phần điền tên, địa chỉ, ngày và bản in.",
+    "lunarTiming": "Ngày rằm, 15 âm lịch hằng tháng",
+    "intro": "Ngày rằm có thể là dịp để chậm lại, tưởng nhớ người thân đã khuất và nhìn lại những việc mình đang làm. Bài này dành cho sinh hoạt gia đình, không thay nghi thức riêng tại cơ sở tôn giáo."
+  },
+  {
+    "id": "dau-nam",
+    "sourceId": "khan-tet",
+    "title": "Lời nguyện đầu năm cho gia đình",
+    "group": "Đầu năm",
+    "description": "Lời tri ân và hứa nguyện đầu năm do An Nhiên biên soạn. Đọc, cá nhân hóa và in; không phải một lễ Tết riêng.",
+    "lunarTiming": "Dịp đầu năm theo lựa chọn của gia đình · Không ấn định ngày hay giờ",
+    "intro": "Một lời nguyện ngắn để ghi nhớ điều đã qua và bắt đầu năm mới bằng việc làm cụ thể. Nếu bạn cần bài cho tất niên, giao thừa hay từng ngày Tết, hãy chọn đúng lễ trong chuyên mục Văn khấn."
+  }
+]

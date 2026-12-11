@@ -1,0 +1,81 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ShareActions from "../components/ShareActions.astro";
+import "../styles/nam-moi.css";
+import { TARGET_YEAR, ageTable } from "../lib/nam-moi";
+
+const rows = ageTable(1960, 2009);
+const good = rows.filter((r) => !r.kimLau && !r.hoangOcBad && !r.tamTai);
+const title = `Xem tuổi làm nhà, cưới hỏi năm ${TARGET_YEAR}: Kim Lâu, Hoang Ốc, Tam Tai`;
+const description = `Bảng tuổi năm ${TARGET_YEAR} theo năm sinh 1960–2009: tuổi nào phạm Kim Lâu, Hoang Ốc, Tam Tai khi làm nhà, cưới hỏi. Tính theo tuổi mụ, quy ước dân gian.`;
+const kimLauYears = rows.filter((r) => r.kimLau).map((r) => r.year);
+const faq = [
+  { q: `Năm ${TARGET_YEAR} tuổi nào phạm Kim Lâu?`, a: `Kim Lâu tính theo tuổi mụ chia 9 dư 1, 3, 6 hoặc 8. Trong khoảng sinh 1960–2009, các năm sinh phạm Kim Lâu năm ${TARGET_YEAR} gồm: ${kimLauYears.join(", ")}.` },
+  { q: "Hoang Ốc tính thế nào?", a: "Lấy tuổi mụ chia 6: dư 1 là Nhất Cát, dư 2 Nhì Nghi, dư 3 Tam Địa Sát, dư 4 Tứ Tấn Tài, dư 5 Ngũ Thọ Tử, chia hết là Lục Hoang Ốc. Các cung Tam Địa Sát, Ngũ Thọ Tử và Lục Hoang Ốc thường được dân gian xem là không hợp để làm nhà." },
+  { q: "Tam Tai năm 2027 là những tuổi nào?", a: "Tuổi Hợi, Mão và Mùi (ba năm tam tai Tỵ, Ngọ, Mùi, năm 2027 là năm cuối)." },
+  { q: "Tuổi mụ là gì và tính thế nào?", a: `Tuổi mụ (tuổi ta) = năm âm lịch hiện tại trừ năm sinh cộng 1. Ví dụ sinh 1990, năm ${TARGET_YEAR} là ${TARGET_YEAR - 1990 + 1} tuổi mụ.` },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="planning" structuredData={structuredData} shareImagePath="/assets/social/cards/lam-nha-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/ngay-tot/">Xem ngày tốt</a> / Tuổi làm nhà, cưới hỏi {TARGET_YEAR}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">NĂM ĐINH MÙI {TARGET_YEAR}</p>
+    <h1>Xem tuổi làm nhà, cưới hỏi {TARGET_YEAR}</h1>
+    <p>Tra nhanh năm sinh của bạn có phạm Kim Lâu, Hoang Ốc hay Tam Tai trong năm {TARGET_YEAR} hay không.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Cách đọc bảng</h2>
+    <p>Bảng tính theo tuổi mụ (tuổi ta) năm {TARGET_YEAR}. Chữ in đậm là tuổi phạm theo quy ước dân gian. Có {good.length} trong {rows.length} năm sinh dưới đây không phạm cả ba điều.</p>
+    <p class="source-note">Quy ước thường dùng: làm nhà xem Kim Lâu, Hoang Ốc, Tam Tai; cưới hỏi thường xem Kim Lâu (của cô dâu), Tam Tai. Các nhà có thể theo cách xem khác, hãy hỏi người lớn trong nhà.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Bảng tuổi theo năm sinh</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Năm sinh</th><th>Can chi</th><th>Tuổi mụ</th><th>Kim Lâu</th><th>Hoang Ốc</th><th>Tam Tai</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <td>{r.year}</td><td>{r.canChi}</td><td>{r.age}</td>
+              <td>{r.kimLau ? <strong>Phạm</strong> : "Không"}</td>
+              <td>{r.hoangOcBad ? <strong>{r.hoangOc}</strong> : r.hoangOc}</td>
+              <td>{r.tamTai ? <strong>Có</strong> : "Không"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Người sinh từ tháng Giêng dương lịch đến trước Tết thuộc năm âm lịch trước. <a href="/tuoi-con-giap/">Tra chính xác theo ngày sinh</a>.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Chọn ngày sau khi có tuổi</h2>
+    <p>Khi đã rõ tuổi, hãy chọn ngày tốt cho việc của bạn trong năm {TARGET_YEAR}.</p>
+    <div class="row">
+      <a class="button" href="/ngay-tot/cuoi-hoi-thang-2-2027/">Ngày cưới hỏi tháng 2/2027</a>
+      <a class="button-secondary" href="/ngay-tot/nhap-trach-thang-2-2027/">Ngày nhập trạch tháng 2/2027</a>
+      <a class="button-secondary" href="/ngay-tot/">Lọc theo tuổi của bạn</a>
+      <a class="button-secondary" href="/tu-vi-2027/">Tử vi 2027 theo tuổi</a>
+    </div>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+
+  <section class="card stack">
+    <h2>Giới hạn và nguồn</h2>
+    <p>Kim Lâu, Hoang Ốc, Tam Tai là quy ước văn hóa dân gian, không dự báo kết quả. Quyết định xây nhà hay cưới hỏi nên dựa vào điều kiện thực tế và sự đồng thuận của gia đình.</p>
+    <p class="source-note"><a href="/nguon-du-lieu/">Xem cách tính và nguồn dữ liệu</a>.</p>
+  </section>
+</Layout>

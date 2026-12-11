@@ -1,0 +1,27 @@
+{
+  "name": "an-nhien-web",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 8888",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 8888",
+    "check": "astro check",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test --config tests/playwright.config.ts"
+  },
+  "dependencies": {
+    "astro": "7.4.11",
+    "iztro": "2.6.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "latest",
+    "@playwright/test": "latest",
+    "@types/node": "^26.6.6",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

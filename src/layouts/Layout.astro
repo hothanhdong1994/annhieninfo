@@ -1,0 +1,286 @@
+---
+import "../styles/global.css";
+import "../styles/reading-design.css";
+import "../styles/approved-board.css";
+interface Props {
+  title: string;
+  description: string;
+  page?: string;
+  noindex?: boolean;
+  canonicalPath?: string;
+  structuredData?: Record<string, unknown>;
+  shareImagePath?: string;
+}
+const {
+  title,
+  description,
+  page = "",
+  noindex = false,
+  canonicalPath = Astro.url.pathname,
+  structuredData,
+  shareImagePath,
+} = Astro.props;
+const canonical = Astro.site
+  ? new URL(canonicalPath, Astro.site).href
+  : undefined;
+const shareImage = Astro.site ? new URL(shareImagePath || '/assets/social/an-nhien-v2.jpg', Astro.site).href : undefined;
+const brandIcon = Astro.site ? new URL('/favicon-512.png', Astro.site).href : undefined;
+const breadcrumbLabels: Record<string, string> = {
+  'lich-viet': 'Lịch Việt', 'ngay-tot': 'Ngày tốt', 'van-khan': 'Văn khấn',
+  'kinh-phat': 'Kinh Phật', 'tu-vi': 'Tử vi', 'tuoi-con-giap': 'Tuổi & con giáp',
+  'tet': 'Chuẩn bị Tết', 'tet-2027': 'Tết 2027', 'xem-tuoi-lam-nha-cuoi-hoi-2027': 'Tuổi làm nhà, cưới hỏi 2027', 'tu-vi-2027': 'Tử vi 2027', 'huong-dan': 'Hướng dẫn', 'doi-am-duong': 'Đổi âm dương',
+};
+const breadcrumbPaths = canonicalPath.split('/').filter(Boolean);
+const breadcrumb = Astro.site && breadcrumbPaths.length
+  ? {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: Astro.site.href },
+        ...breadcrumbPaths.map((part, index) => ({
+          '@type': 'ListItem',
+          position: index + 2,
+          name: breadcrumbLabels[part] || part.replace(/-/g, ' '),
+          item: new URL('/' + breadcrumbPaths.slice(0, index + 1).join('/') + '/', Astro.site).href,
+        })),
+      ],
+    }
+  : null;
+const schema =
+  Astro.site && !noindex
+    ? {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": new URL("/#organization", Astro.site).href,
+            name: "AN NHIÊN",
+            url: Astro.site.href,
+            ...(brandIcon ? { logo: { '@type': 'ImageObject', url: brandIcon, width: 512, height: 512 } } : {}),
+          },
+          {
+            "@type": "WebSite",
+            "@id": new URL("/#website", Astro.site).href,
+            url: Astro.site.href,
+            name: "AN NHIÊN",
+            description: "Lịch âm dương Việt Nam, văn khấn, tử vi và xem ngày tốt có giải thích căn cứ.",
+            inLanguage: "vi",
+            publisher: { "@id": new URL("/#organization", Astro.site).href },
+          },
+          {
+            "@type": "WebPage",
+            "@id": canonical,
+            url: canonical,
+            name: title,
+            description,
+            ...(shareImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: shareImage, width: 1200, height: 630 } } : {}),
+            inLanguage: "vi",
+            isPartOf: { "@id": new URL("/#website", Astro.site).href },
+            ...(breadcrumb ? { breadcrumb } : {}),
+            ...(structuredData ? { mainEntity: structuredData } : {}),
+          },
+        ],
+      }
+    : null;
+const nav = [
+  ["/lich-viet/", "Lịch Việt", "calendar"],
+  ["/ngay-tot/", "Ngày tốt", "goodDay"],
+  ["/van-khan/", "Văn khấn", "book"],
+  ["/kinh-phat/", "Kinh Phật", "buddha"],
+  ["/tu-vi/", "Tử vi", "star"],
+  ["/tro-ly/", "Trợ lý", "chat"],
+];
+const mobile = [
+  ["/", "Trang chủ", "home"],
+  ["/lich-viet/", "Lịch Việt", "calendar"],
+  ["/kinh-phat/", "Kinh Phật", "buddha"],
+  ["/van-khan/", "Văn khấn", "book"],
+];
+const explore = [
+  ["/tu-vi/", "Tử vi của bạn", "Lập lá số và tìm hiểu từng cung", "star"],
+  ["/ngay-tot/", "Xem ngày tốt", "Chọn ngày cho từng việc", "goodDay"],
+  ["/tro-ly/", "Trợ lý An Nhiên", "Hỏi lịch, tuổi và phong tục", "chat"],
+  ["/nghe-kinh/", "Nghe tụng và tiếng mõ", "Một khoảng lặng để lắng nghe", "headphones"],
+  ["/doi-am-duong/", "Đổi âm – dương", "Tra cứu hai chiều", "calendar"],
+  ["/tuoi-con-giap/", "Tuổi và con giáp", "Tra cứu theo ngày sinh", "dragon"],
+];
+const active = (href: string) =>
+  href === "/"
+    ? Astro.url.pathname === "/"
+    : Astro.url.pathname.startsWith(href);
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#713D2C" />
+    <meta name="description" content={description} />
+    {Astro.site && !noindex && <meta name="googlebot" content="max-image-preview:large" />}
+    <meta
+      name="robots"
+      content={noindex || !Astro.site ? "noindex,follow" : "index,follow"}
+    />
+    <title>{title} | AN NHIÊN</title>
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:title" content={`${title} | AN NHIÊN`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={structuredData?.['@type'] === 'Article' ? 'article' : 'website'} />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:site_name" content="AN NHIÊN" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {shareImage && <>
+      <meta property="og:image" content={shareImage} />
+      <meta property="og:image:secure_url" content={shareImage} />
+      <meta property="og:image:type" content="image/jpeg" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={shareImagePath ? `${title} | AN NHIÊN` : "AN NHIÊN – Giữ nét xưa, sống an nhiên. Lịch âm dương, văn khấn, tử vi và xem ngày tốt."} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={`${title} | AN NHIÊN`} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={shareImage} />
+      <meta name="twitter:image:alt" content="AN NHIÊN – Lịch âm dương, văn khấn, tử vi và xem ngày tốt" />
+    </>}
+    <!-- ICO là fallback cho bot; PNG vuông là bản ưu tiên cho Google Search. -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png" />
+    <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" href="/assets/fonts/BeVietnamPro-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    {['home', 'prayers'].includes(page) && <link rel="preload" href="/assets/design/approved-header-art.webp" as="image" fetchpriority="high" />}
+    {schema && (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
+      />
+    )}
+  </head>
+  <body data-page={page}>
+    <a class="skip-link" href="#main-content">
+      Bỏ qua điều hướng, đến nội dung
+    </a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <img
+            class="brand-mark"
+            src="/assets/icons/lotus.svg"
+            alt=""
+            width="54"
+            height="54"
+          />
+          <span class="brand-copy">
+            <strong>AN NHIÊN</strong>
+            <small>Giữ nét xưa – Sống an nhiên.</small>
+          </span>
+        </a>
+        <div class="header-actions">
+          <nav class="site-nav" aria-label="Điều hướng chính">
+            {nav.map(([href, text, icon]) => (
+              <a
+                class="nav-link"
+                href={href}
+                aria-current={active(href) ? "page" : undefined}
+              >
+                <img
+                  src={`/assets/icons/${icon}.svg`}
+                  alt=""
+                  width="20"
+                  height="20"
+                />
+                {text}
+              </a>
+            ))}
+          </nav>
+          <a
+            class="icon-button"
+            href="/tim-kiem/"
+            aria-label="Tìm kiếm toàn website"
+            aria-keyshortcuts="/"
+          >
+            <img src="/assets/icons/search.svg" alt="" width="24" height="24" />
+          </a>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" class="page-shell">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        <strong>AN NHIÊN</strong> · Lịch Việt, kinh văn và nếp sống an lành.
+      </p>
+      <p>
+        <a href="/tim-kiem/">Tìm kiếm</a> ·{" "}
+        <a href="/nguon-du-lieu/">Nguồn dữ liệu & cách tính</a> ·{" "}
+        <a href="/quyen-rieng-tu/">Quyền riêng tư</a>
+      </p>
+      <small>
+        Lịch theo UTC+7. Ngày giờ tốt là quy ước văn hóa tham khảo, không dự báo
+        kết quả.
+      </small>
+    </footer>
+    <nav class="mobile-nav" aria-label="Điều hướng nhanh">
+      {mobile.map(([href, text, icon]) => (
+        <a href={href} aria-current={active(href) ? "page" : undefined}>
+          <img
+            src={`/assets/icons/${icon}.svg`}
+            alt=""
+            width="24"
+            height="24"
+          />
+          <span>{text}</span>
+        </a>
+      ))}
+      <button type="button" id="open-navigation" disabled aria-haspopup="dialog" aria-controls="navigation-dialog" class:list={{"is-active": explore.some(([href]) => active(href))}}>
+        <img src="/assets/icons/more.svg" alt="" width="24" height="24" />
+        <span>Thêm</span>
+      </button>
+    </nav>
+    <dialog id="navigation-dialog" class="navigation-sheet" aria-labelledby="navigation-title">
+      <div class="navigation-sheet-heading"><div><p class="eyebrow">AN NHIÊN</p><h2 id="navigation-title">Bạn muốn tìm gì?</h2></div><button class="icon-button" type="button" id="close-navigation" aria-label="Đóng menu"><img src="/assets/icons/close.svg" alt="" width="24" height="24" /></button></div>
+      <nav class="explore-links" aria-label="Các chức năng khác">{explore.map(([href,title,description,icon]) => <a href={href} aria-current={active(href) ? 'page' : undefined}><span class="icon-tile"><img src={`/assets/icons/${icon}.svg`} alt="" width="24" height="24" /></span><span><strong>{title}</strong><small>{description}</small></span><span aria-hidden="true">›</span></a>)}</nav>
+    </dialog>
+    <noscript><nav class="container" aria-label="Khám phá An Nhiên">{explore.map(([href,title]) => <p><a href={href}>{title}</a></p>)}</nav></noscript>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <dialog id="save-dialog">
+      <form id="save-form" class="stack">
+        <h2>Lưu ngày của bạn</h2>
+        <p id="save-date-label"></p>
+        <input name="date" type="hidden" />
+        <label class="field">
+          Tên cuộc hẹn
+          <input name="title" required maxlength="80" autocomplete="off" />
+        </label>
+        <label class="field">
+          Ghi chú<textarea name="note" maxlength="1000" rows="3"></textarea>
+        </label>
+        <p class="muted">
+          Lưu trong trình duyệt này. Bạn có thể tải tệp lịch để thêm vào ứng
+          dụng lịch của điện thoại.
+        </p>
+        <div class="row">
+          <button class="button" type="submit">
+            Lưu ngày
+          </button>
+          <button class="button-secondary" type="button" data-close-dialog>
+            Đóng
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <noscript>
+      <p class="source-note">
+        Bạn đang xem nội dung HTML tĩnh. Bật JavaScript để đổi ngày, tra cứu và
+        lưu dữ liệu trong trình duyệt. Lịch trên trang thể hiện mốc ngày đã ghi,
+        không tự cập nhật khi tắt JavaScript.
+      </p>
+    </noscript>
+    <script>
+      import "../scripts/app";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import TetGuideContent from "../../components/TetGuideContent.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import guides from "../../data/tet-guides.json";
+export function getStaticPaths() {
+  return guides.map((guide) => ({
+    params: { id: guide.id },
+    props: { guide },
+  }));
+}
+const { guide } = Astro.props;
+const article = {
+  "@type": "Article",
+  headline: guide.title,
+  description: guide.description,
+  inLanguage: "vi",
+  dateModified: guide.updatedAt,
+  author: { "@type": "Organization", name: "An Nhiên" },
+  ...(Astro.site
+    ? { mainEntityOfPage: new URL(`/tet/${guide.id}/`, Astro.site).href }
+    : {}),
+};
+---
+
+<Layout
+  title={`${guide.title} · Bản in A4`}
+  description={guide.description}
+  page="tet-guide"
+  structuredData={article}
+>
+  <nav aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a> / <a href="/tet/">Văn khấn Tết & mâm cúng</a> /{" "}
+    {guide.title}
+  </nav>
+  <div class="page-heading">
+    <p class="eyebrow">CHUẨN BỊ TẾT CÙNG GIA ĐÌNH</p>
+    <h1>{guide.title}</h1>
+    <p>{guide.description}</p>
+  </div>
+  <TetGuideContent guide={guide} />
+  <ShareActions title={guide.title} description={guide.description} />
+  <section class="tet-related">
+    <h2>Chuẩn bị cho lễ tiếp theo</h2>
+    <div class="chips">
+      {guides
+        .filter((other) => other.id !== guide.id)
+        .map((other) => (
+          <a class="chip" href={`/tet/${other.id}/`}>
+            {other.title}
+          </a>
+        ))}
+    </div>
+    <p>
+      <a href="/tet/">← Tất cả hướng dẫn Tết</a>
+    </p>
+  </section>
+</Layout>

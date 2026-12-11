@@ -1,0 +1,210 @@
+---
+import "../styles/tet.css";
+interface Guide {
+  id: string;
+  title: string;
+  description: string;
+  lunarTiming: string;
+  intro: string;
+  sections: { heading: string; paragraphs: string[] }[];
+  offerings: { id: string; label: string }[];
+  regionalNotes: string[];
+  prayerTitle: string;
+  prayer: string[];
+  faqs: { question: string; answer: string }[];
+  sources: { title: string; url: string }[];
+  updatedAt: string;
+  memorialField?: boolean;
+}
+interface Props {
+  guide: Guide;
+}
+const { guide } = Astro.props;
+const placeholders: Record<string, string> = {
+  ten: "[Họ và tên]",
+  diaChi: "[Địa chỉ]",
+  ngayLe: "[Ngày lễ]",
+  nguoiMat: "[Họ tên người được tưởng nhớ]",
+};
+const preview = (line: string) =>
+  line.replace(/\{(ten|diaChi|ngayLe|nguoiMat)\}/g, (_, key) => placeholders[key]);
+---
+
+<article class="tet-guide stack" data-tet-guide={guide.id}>
+  <p class="eyebrow">{guide.lunarTiming}</p>
+  <p class="tet-intro">{guide.intro}</p>
+  <div class="row tet-entry-actions"><a class="button" href="#tet-prayer">Đọc và in lời khấn</a><a class="button-secondary" href="#tet-offerings">Xem danh sách chuẩn bị</a></div>
+  <nav class="tet-toc card" aria-label="Mục lục bài hướng dẫn">
+    <strong>Trong bài này</strong>
+    <ul>
+      {guide.sections.map((section, i) => (
+        <li>
+          <a href={`#tet-section-${i}`}>{section.heading}</a>
+        </li>
+      ))}
+      <li>
+        <a href="#tet-offerings">Mâm cúng và danh sách chuẩn bị</a>
+      </li>
+      <li>
+        <a href="#tet-prayer">Lời khấn tham khảo, bản in</a>
+      </li>
+      <li>
+        <a href="#tet-faq">Câu hỏi thường gặp</a>
+      </li>
+    </ul>
+  </nav>
+  <div class="tet-reading prose">
+    {guide.sections.map((section, i) => (
+      <section id={`tet-section-${i}`}>
+        <h2>{section.heading}</h2>
+        {section.paragraphs.map((p) => (
+          <p>{p}</p>
+        ))}
+      </section>
+    ))}
+  </div>
+  <section
+    id="tet-offerings"
+    class="card stack"
+    aria-labelledby="tet-offerings-heading"
+  >
+    <div class="tet-print-region" data-tet-offerings-print>
+      <p class="eyebrow">AN NHIÊN · {guide.title}</p>
+      <h2 id="tet-offerings-heading">Mâm cúng và danh sách chuẩn bị</h2>
+      <p>
+        Gợi ý để gia đình lựa chọn theo điều kiện và phong tục; không phải danh
+        sách lễ vật bắt buộc.
+      </p>
+      <ul class="tet-checklist">
+        {guide.offerings.map((item) => (
+          <li>
+            <label>
+              <input type="checkbox" data-tet-offering={item.id} disabled />
+              <span>{item.label}</span>
+            </label>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <p
+      class="source-note"
+      data-tet-checklist-status
+      role="status"
+      aria-live="polite"
+    >
+      Bật JavaScript để đánh dấu và lưu tiến độ riêng cho bài này trên trình
+      duyệt.
+    </p>
+    <div class="row tet-controls">
+      <button class="button-secondary" type="button" data-tet-reset disabled>
+        Bỏ tất cả dấu đã chọn
+      </button>
+      <button class="button" type="button" data-tet-print="offerings" disabled>
+        In danh sách chuẩn bị
+      </button>
+    </div>
+  </section>
+  <aside class="tet-regional card stack">
+    <h2>Điều chỉnh theo gia đình, vùng miền</h2>
+    {guide.regionalNotes.map((note) => (
+      <p>{note}</p>
+    ))}
+  </aside>
+  <section
+    id="tet-prayer"
+    class="card stack"
+    aria-labelledby="tet-prayer-heading"
+  >
+    <h2 id="tet-prayer-heading">Lời khấn tham khảo</h2>
+    <p class="source-note">
+      An Nhiên tự biên soạn để tham khảo, không phải bản văn cổ hay nghi thức
+      bắt buộc. Gia đình có thể điều chỉnh cách xưng hô và nội dung cho phù hợp.
+    </p>
+    <div class="tet-controls stack">
+      <div class="form-grid">
+        <label class="field">
+          Họ và tên
+          <input
+            data-tet-person="ten"
+            maxlength="120"
+            autocomplete="off"
+            disabled
+          />
+        </label>
+        <label class="field">
+          Địa chỉ
+          <input
+            data-tet-person="diaChi"
+            maxlength="240"
+            autocomplete="off"
+            disabled
+          />
+        </label>
+        <label class="field">
+          Ngày lễ (ghi theo cách gia đình sử dụng)
+          <input
+            data-tet-person="ngayLe"
+            maxlength="120"
+            placeholder="Ví dụ: ngày cuối tháng Chạp năm…"
+            autocomplete="off"
+            disabled
+          />
+        </label>
+      </div>
+      {guide.memorialField && <label class="field">Họ tên người được tưởng nhớ<input data-tet-person="nguoiMat" maxlength="160" autocomplete="off" disabled /></label>}
+      <p class="source-note">
+        Thông tin điền chỉ nằm trong bộ nhớ trang đang mở, không gửi đi, không
+        lưu vào địa chỉ trang hay bản sao lưu. Tải lại trang sẽ xóa. Kiểm tra
+        bản xem trước rồi in.
+      </p>
+      <button class="button" type="button" data-tet-print="prayer" disabled>
+        In bài khấn
+      </button>
+      <p class="source-note">
+        Trong hộp thoại in, chọn A4 và tắt “Đầu trang và chân trang” nếu trình
+        duyệt đang bật để không in URL, ngày giờ.
+      </p>
+    </div>
+    <div class="tet-prayer-sheet tet-print-region" data-tet-prayer-print>
+      <p class="eyebrow">AN NHIÊN · {guide.title}</p>
+      <h3>{guide.prayerTitle}</h3>
+      <p class="tet-attribution">
+        Lời khấn tham khảo do An Nhiên biên soạn. Gia đình tùy nghi điều chỉnh.
+      </p>
+      {guide.prayer.map((line) => (
+        <p data-tet-prayer-line data-template={line}>
+          {preview(line)}
+        </p>
+      ))}
+    </div>
+  </section>
+  <section id="tet-faq" class="tet-faq stack" aria-labelledby="tet-faq-heading">
+    <h2 id="tet-faq-heading">Câu hỏi thường gặp</h2>
+    {guide.faqs.map((faq) => (
+      <details class="card">
+        <summary>{faq.question}</summary>
+        <p>{faq.answer}</p>
+      </details>
+    ))}
+  </section>
+  <footer class="source-note tet-sources">
+    <h2>Nguồn tham khảo và biên soạn</h2>
+    <p>
+      Nội dung được An Nhiên diễn giải, biên soạn; phong tục có thể khác theo
+      địa phương và gia đình.
+    </p>
+    <ul>
+      {guide.sources.map((source) => (
+        <li>
+          <a href={source.url} target="_blank" rel="noopener noreferrer">
+            {source.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p>
+      Cập nhật nội dung:{" "}
+      <time datetime={guide.updatedAt}>{guide.updatedAt}</time>
+    </p>
+  </footer>
+</article>

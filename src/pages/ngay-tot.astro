@@ -1,0 +1,124 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PracticalGuides from "../components/PracticalGuides.astro";
+import { todayVietnam, plusDays } from "../lib/calendar";
+import "../styles/page-layouts.css";
+const today = todayVietnam();
+---
+
+<Layout
+  title="Xem ngày tốt · Khai trương, cưới hỏi, nhập trạch"
+  description="Lọc ngày hoàng đạo theo khoảng thời gian, loại Tam nương, Nguyệt kỵ và xung chi năm sinh. Kết quả giải thích rõ từng tiêu chí, không chấm điểm may mắn."
+  page="planning"
+>
+  <div class="page-heading">
+    <p class="eyebrow">THU XẾP VIỆC LỚN</p>
+    <h1>Chọn ngày tham khảo</h1>
+    <p>Chọn khoảng thời gian phù hợp với kế hoạch của bạn.</p>
+  </div>
+  <section class="card stack">
+    <h2>Tuổi làm nhà, cưới hỏi 2027</h2>
+    <p>Tra năm sinh có phạm Kim Lâu, Hoang Ốc, Tam Tai trong năm 2027.</p>
+    <a class="button" href="/xem-tuoi-lam-nha-cuoi-hoi-2027/">Xem bảng tuổi 2027</a>
+  </section>
+  <section class="card stack">
+    <h2>Ngày tốt theo tháng</h2>
+    <div class="chips">
+      {[[2026,12],[2027,1],[2027,2],[2027,3],[2027,4],[2027,5],[2027,6]].map(([y,m]) => <a class="chip" href={`/ngay-tot/thang-${m}-${y}/`}>Tháng {m}/{y}</a>)}
+    </div>
+  </section>
+  <div class="content-layout planner-flow-layout">
+    <div class="planner-main stack">
+      <form id="planning-form" class="card stack">
+        <label class="field">
+          Việc dự định
+          <select name="purpose">
+            {[
+              "Khai trương",
+              "Cưới hỏi",
+              "Nhập trạch",
+              "Động thổ",
+              "Xuất hành",
+            ].map((p) => (
+              <option>{p}</option>
+            ))}
+          </select>
+        </label>
+        <div class="form-grid">
+          <label class="field">
+            Từ ngày
+            <input
+              name="start"
+              type="date"
+              value={today}
+              min="1900-01-01"
+              max="2100-12-31"
+              required
+            />
+          </label>
+          <label class="field">
+            Đến ngày
+            <input
+              name="end"
+              type="date"
+              value={plusDays(today, 30)}
+              min="1900-01-01"
+              max="2100-12-31"
+              required
+            />
+          </label>
+        </div>
+        <label>
+          <input name="taboo" type="checkbox" checked /> Loại Tam nương và
+          Nguyệt kỵ
+        </label>
+        <label>
+          <input name="weekends" type="checkbox" /> Chỉ thứ Bảy, Chủ nhật
+        </label>
+        <label class="field">
+          Ngày sinh để loại xung chi (không bắt buộc)
+          <input name="birthday" type="date" min="1900-01-01" max={today} />
+        </label>
+        <label class="field" id="planning-partner-field" hidden>
+          Ngày sinh người còn lại (cưới hỏi, không bắt buộc)
+          <input
+            name="partnerBirthday"
+            type="date"
+            min="1900-01-01"
+            max={today}
+          />
+        </label>
+        <button class="button" type="submit">
+          Tìm ngày phù hợp bộ lọc
+        </button>
+      </form>
+      <section id="planning-results" class="stack" aria-live="polite"></section>
+    </div>
+    <section class="card prose planner-help">
+      <h2>Hiểu kết quả trước khi chọn</h2>
+      <p>
+        Mỗi việc dùng tập trực phù hợp riêng theo quy ước 12 trực, kết hợp hoàng
+        đạo, ngày âm kiêng và đối xung chi năm sinh nếu chọn. Cưới hỏi có thể
+        xét ngày sinh hai người. Không tính tứ trụ hoặc chấm điểm may mắn.
+      </p>
+      <p>
+        Nhập trạch và động thổ có thể cùng kết quả vì nguồn chọn cùng Trực
+        Thành; không tạo khác biệt giả. Tiệc tân gia không đồng nghĩa chuyển vào
+        ở. Trường phái có thể khác nhau; kết quả không bảo đảm thành công.
+      </p>
+      <a href="/nguon-du-lieu/">Căn cứ và giới hạn</a>
+      <p class="source-note">
+        AN-PURPOSE-1 ·{" "}
+        <a
+          href="https://www.shengchi.com.au/services/personal-analysis/personal-services"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Bảng 12 trực · Sheng Chi
+        </a>
+        . Tháng tiết và ngày dân sự UTC+7.
+      </p>
+    </section>
+  </div>
+  <PracticalGuides group="Xem ngày tốt" />
+</Layout>

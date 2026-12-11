@@ -1,0 +1,115 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import MonthGrid from "../../../components/MonthGrid.astro";
+import DateCard from "../../../components/DateCard.astro";
+import Activities from "../../../components/Activities.astro";
+import { todayVietnam, solarToLunar } from "../../../lib/calendar";
+export function getStaticPaths() {
+  const year = Number(todayVietnam().slice(0, 4));
+  return [year - 1, year, year + 1].flatMap((y) =>
+    Array.from({ length: 12 }, (_, i) => ({
+      params: { year: String(y), month: String(i + 1) },
+      props: { year: y, month: i + 1 },
+    })),
+  );
+}
+const { year, month } = Astro.props;
+const date = `${year}-${String(month).padStart(2, "0")}-01`;
+const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
+const entries = Array.from({ length: days }, (_, i) =>
+  solarToLunar(
+    `${year}-${String(month).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`,
+  )!,
+);
+const holidays = entries.filter((e) => e.holiday);
+---
+
+<Layout
+  title={`Lịch âm tháng ${month} năm ${year} · Lịch Việt UTC+7`}
+  description={`Lịch âm dương tháng ${month}/${year}, ngày lễ, can chi và giờ truyền thống. Chọn từng ngày để xem việc nên làm, nên tránh và lưu ghi chú cá nhân.`}
+  page="calendar"
+>
+  <nav aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a> / <a href="/lich-viet/">Lịch Việt</a>
+  </nav>
+  <div class="page-heading">
+    <p class="eyebrow">LỊCH THÁNG CÓ DỮ LIỆU THỰC</p>
+    <h1>
+      Lịch âm tháng {month} năm {year}
+    </h1>
+    <p>
+      {days} ngày dương lịch. Ngày âm nhỏ phía dưới; chữ “n” chỉ tháng nhuận.
+    </p>
+  </div>
+  <div class="row calendar-date-controls">
+    <label class="field">
+      Chọn ngày dương
+      <input
+        id="calendar-date"
+        aria-describedby="calendar-date-hint"
+        type="date"
+        value={date}
+        min="1900-01-01"
+        max="2100-12-31"
+      />
+    </label>
+    <button class="button-secondary" data-action="today">
+      Về hôm nay
+    </button>
+    <a class="button-secondary" href="/doi-am-duong/">
+      Đổi âm – dương
+    </a>
+  </div>
+  <p id="calendar-date-hint" class="source-note calendar-date-hint" aria-live="polite">Ngày đang chọn: 1/{month}/{year} (ngày/tháng/năm)</p>
+  <div class="home-grid">
+    <div class="main-column stack">
+      <MonthGrid date={date} />
+      <section class="card">
+        <h2>Ngày lễ và dịp kỷ niệm trong tháng</h2>
+        {holidays.length ? (
+          <ul>
+            {holidays.map((e) => (
+              <li>
+                <a href={`/lich-viet/?date=${e.date}`}>
+                  {e.day}/{month}: {e.holiday}
+                </a>{" "}
+                · {e.lunarLabel}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>
+            Không có nhãn lễ trong bộ dữ liệu tháng này. Bạn có thể tự lưu cuộc
+            hẹn và ngày gia đình.
+          </p>
+        )}
+        <p>
+          Đầu tháng dương: {entries[0].lunarLabel}. Cuối tháng dương:{" "}
+          {entries.at(-1)!.lunarLabel}.
+        </p>
+      </section>
+    </div>
+    <aside class="side-column stack">
+      <DateCard date={date} />
+      <Activities date={date} />
+      <button class="button" data-action="save-date" data-date={date}>
+        Lưu ngày & ghi chú
+      </button>
+    </aside>
+  </div>
+  <section class="card">
+    <h2>Các tháng năm {year}</h2>
+    <div class="chips">
+      {Array.from({ length: 12 }, (_, i) => (
+        <a
+          class="chip"
+          aria-current={i + 1 === month ? "page" : undefined}
+          href={`/lich-viet/${year}/${i + 1}/`}
+        >
+          Tháng {i + 1}
+        </a>
+      ))}
+    </div>
+    <a href="/nguon-du-lieu/">Cách tính lịch và giới hạn dữ liệu</a>
+  </section>
+</Layout>

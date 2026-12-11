@@ -1,0 +1,171 @@
+<section
+  id="ngay-am-lap"
+  class="card stack"
+  data-recurring
+  aria-labelledby="recurring-heading"
+>
+  <h2 id="recurring-heading">Ngày âm cần nhớ</h2>
+  <p>
+    Ngày giỗ, sinh nhật và mùng Một, ngày rằm. Tính theo lịch Việt UTC+7, lưu
+    riêng trên trình duyệt này.
+  </p>
+  <div class="row">
+    <button
+      id="recurring-preset-one"
+      class="button-secondary"
+      type="button"
+      disabled
+    >
+      Thêm mùng Một
+    </button>
+    <button
+      id="recurring-preset-full"
+      class="button-secondary"
+      type="button"
+      disabled
+    >
+      Thêm ngày rằm
+    </button>
+  </div>
+  <details id="recurring-editor">
+    <summary id="recurring-form-title">Thêm ngày âm lặp</summary>
+    <form id="recurring-form">
+      <fieldset id="recurring-fields" class="stack" disabled>
+        <legend>Quy tắc lặp theo âm lịch</legend>
+        <label class="field">
+          Tên ngày cần nhớ
+          <input
+            id="recurring-title"
+            name="title"
+            required
+            maxlength="80"
+            autocomplete="off"
+          />
+        </label>
+        <div class="form-grid">
+          <label class="field">
+            Loại ngày
+            <select id="recurring-kind" name="kind">
+              <option value="anniversary">Ngày giỗ</option>
+              <option value="birthday">Sinh nhật âm lịch</option>
+              <option value="other">Ngày cần nhớ</option>
+            </select>
+          </label>
+          <label class="field">
+            Lặp lại
+            <select id="recurring-frequency" name="frequency">
+              <option value="annual">Hằng năm âm lịch</option>
+              <option value="monthly">Hằng tháng âm lịch</option>
+            </select>
+          </label>
+          <label class="field">
+            Ngày âm
+            <input
+              id="recurring-day"
+              name="lunarDay"
+              type="number"
+              min="1"
+              max="30"
+              step="1"
+              required
+              value="1"
+            />
+          </label>
+          <label id="recurring-month-field" class="field">
+            Tháng âm
+            <select id="recurring-month" name="lunarMonth">
+              {Array.from({ length: 12 }, (_, i) => (
+                <option value={i + 1}>Tháng {i + 1}</option>
+              ))}
+            </select>
+          </label>
+          <label class="field">
+            Quy ước tháng nhuận
+            <select id="recurring-leap" name="leapPolicy">
+              <option value="ordinary">Chỉ tháng thường</option>
+              <option value="leap">Chỉ tháng nhuận</option>
+              <option value="both">Cả tháng thường và tháng nhuận</option>
+            </select>
+          </label>
+          <label class="field">
+            Nếu tháng không có ngày 30
+            <select id="recurring-missing" name="missingDayPolicy">
+              <option value="skip">Bỏ lần không có ngày 30</option>
+              <option value="last-day">Dùng ngày cuối tháng (ngày 29)</option>
+            </select>
+          </label>
+          <label class="field">
+            Năm âm bắt đầu (tùy chọn)
+            <input
+              id="recurring-start-year"
+              name="startYear"
+              type="number"
+              min="1900"
+              max="2100"
+              step="1"
+            />
+          </label>
+        </div>
+        <label class="field">
+          Ghi chú (tùy chọn)
+          <textarea
+            id="recurring-note"
+            name="note"
+            maxlength="1000"
+            rows="2"
+          ></textarea>
+        </label>
+        <p class="source-note">
+          Tháng nhuận là một tháng riêng. Chỉ chọn tháng nhuận có thể cách nhiều
+          năm mới có lần tiếp theo. Dữ liệu tính ngày dương từ 1900 đến 2100.
+        </p>
+        <div class="row">
+          <button id="recurring-save" class="button" type="submit">
+            Lưu ngày âm
+          </button>
+          <button
+            id="recurring-cancel"
+            class="button-secondary"
+            type="button"
+            hidden
+          >
+            Hủy sửa
+          </button>
+        </div>
+      </fieldset>
+    </form>
+  </details>
+  <p id="recurring-message" role="status" aria-live="polite" hidden></p>
+  <button id="recurring-retry" class="button-secondary" type="button" hidden>
+    Thử đọc lại dữ liệu
+  </button>
+  <div id="recurring-list" class="stack">
+    <p class="empty-state">Đang đọc ngày âm đã lưu…</p>
+  </div>
+  <details>
+    <summary>Sao lưu và khôi phục ngày âm</summary>
+    <div class="stack">
+      <p class="source-note">
+        Bản sao lưu này chỉ chứa ngày âm lặp, tách riêng bản sao lưu cá nhân.
+        Khôi phục sẽ thay toàn bộ danh sách ngày âm sau khi bạn xác nhận.
+      </p>
+      <button id="recurring-export-json" type="button" class="button-secondary">
+        Tải bản sao lưu ngày âm (JSON)
+      </button>
+      <label class="field">
+        Khôi phục bản sao lưu ngày âm
+        <input
+          id="recurring-import-json"
+          type="file"
+          accept="application/json,.json"
+        />
+      </label>
+    </div>
+  </details>
+  <p class="source-note">
+    Tải lịch (.ics) chỉ xuất một lần tới đã tính sang ngày dương, không tự lặp
+    năm dương. Hãy đặt lời nhắc trong ứng dụng lịch của bạn. Website không tự
+    thông báo khi đã đóng; dữ liệu có thể mất khi xóa dữ liệu trình duyệt.
+  </p>
+  <noscript>Bật JavaScript để thêm, xem và sao lưu ngày âm cần nhớ.</noscript>
+</section>

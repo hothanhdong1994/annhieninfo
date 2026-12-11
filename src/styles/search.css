@@ -1,0 +1,75 @@
+.search-panel {
+  max-width: 58rem;
+  margin-block: 1.75rem;
+}
+.search-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.8rem;
+}
+.search-filter-row > .field {
+  flex: 1 1 16rem;
+  max-width: 28rem;
+}
+.search-filter-row > button {
+  flex: 0 1 auto;
+  max-width: 100%;
+  white-space: normal;
+}
+.search-results-section,
+.search-suggestions,
+.search-browse {
+  margin-block: 2rem;
+}
+.search-results-section {
+  max-width: 58rem;
+}
+.search-results-section > h2 {
+  margin-bottom: 0.6rem;
+}
+.search-result {
+  overflow-wrap: anywhere;
+}
+.search-result > p:last-child {
+  margin-bottom: 0;
+}
+.search-result h3 {
+  font-family: var(--font-ui);
+  font-size: 1.2rem;
+  line-height: 1.55;
+  margin-bottom: 0.6rem;
+}
+.search-result h3 a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.search-excerpt {
+  line-height: 1.8;
+}
+.search-external {
+  color: var(--wood);
+  border-inline-start: 2px solid var(--gold);
+  padding-inline-start: 0.7rem;
+}
+.search-suggestions .chip {
+  cursor: pointer;
+}
+.search-browse > .source-note {
+  margin-top: 1rem;
+}
+@media (max-width: 40rem) {
+  .search-filter-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .search-filter-row > .field {
+    max-width: none;
+  }
+  .search-filter-row > button {
+    width: 100%;
+  }
+  .search-panel {
+    padding: 1rem;
+  }
+}

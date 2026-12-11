@@ -1,0 +1,622 @@
+[
+    {
+        "id":  "ong-cong-ong-tao",
+        "title":  "Cúng ông Công ông Táo: mâm lễ và lời khấn để in",
+        "description":  "Chuẩn bị lễ ngày 23 tháng Chạp gọn gàng, có danh sách lễ vật và lời khấn tham khảo tự biên soạn.",
+        "lunarTiming":  "Ngày 23 tháng Chạp; sắp xếp theo nếp gia đình, không có giờ tốt bắt buộc trong hướng dẫn này.",
+        "intro":  "Trong tín ngưỡng dân gian, lễ tiễn Táo quân gắn với việc khép lại sinh hoạt của một năm. Bạn có thể bắt đầu bằng việc hỏi người lớn trong nhà về nếp cúng, rồi chuẩn bị phần lễ vừa sức.",
+        "sections":  [
+                         {
+                             "heading":  "Hiểu đúng phạm vi",
+                             "paragraphs":  [
+                                                "Tư liệu Tuổi Trẻ ghi nhận lễ ngày 23 tháng Chạp và một cách sửa lễ của gia đình Hà Nội. Đây là ví dụ địa phương, không phải danh sách bắt buộc cho mọi nhà.",
+                                                "Các gợi ý chuẩn bị bên dưới do An Nhiên biên tập cho sinh hoạt gia đình; không phải nghi thức riêng của một tông phái Phật giáo."
+                                            ]
+                         },
+                         {
+                             "heading":  "Chuẩn bị từng việc",
+                             "paragraphs":  [
+                                                "Thống nhất nơi đặt lễ, người đại diện và thời gian thuận tiện. Lau sạch chỗ bày, kiểm tra chân nến hoặc đèn và chuẩn bị lời khấn trước khi bắt đầu.",
+                                                "Chọn một mâm nhỏ: nước sạch, hoa quả đang có và món ăn gia đình dùng được. Nếu làm chay, có thể chọn cơm hoặc xôi, đậu và rau; nếu làm mặn, chọn món đã nấu sẵn, không cần sát sinh riêng cho lễ."
+                                            ]
+                         },
+                         {
+                             "heading":  "Sau lễ",
+                             "paragraphs":  [
+                                                "Thu dọn gọn và dùng thức ăn phù hợp, tránh mua quá nhiều rồi bỏ. Không bắt buộc có rượu, giấy tiền hoặc đồ mã.",
+                                                "Nếu gia đình giữ tục thả cá, nên tìm hiểu nơi tiếp nhận phù hợp; không quăng cá từ trên cao, không thả túi nhựa và không xả tro xuống nguồn nước. Đây là gợi ý thực hành có trách nhiệm, không phải điều kiện của lời khấn."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "nuoc",
+                              "label":  "Nước sạch và chén đã rửa"
+                          },
+                          {
+                              "id":  "hoa-qua",
+                              "label":  "Hoa hoặc quả theo mùa, vừa đủ"
+                          },
+                          {
+                              "id":  "mam-com",
+                              "label":  "Mâm cơm nhỏ chay hoặc mặn theo nếp nhà"
+                          },
+                          {
+                              "id":  "cho-bay",
+                              "label":  "Chỗ bày lễ sạch, đèn và hương nếu gia đình sử dụng"
+                          },
+                          {
+                              "id":  "loi-khan",
+                              "label":  "Bản in lời khấn đã điền tên, địa chỉ và ngày lễ"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Tên gọi, lễ vật và cách tiễn Táo quân khác nhau giữa các địa phương. Nên hỏi người lớn trong gia đình thay vì coi mẫu trên mạng là một chuẩn duy nhất.",
+                              "Cá chép hoặc đồ mã là tập tục ở một số nơi; không được xem là nghĩa vụ mua sắm trong danh sách gợi ý này."
+                          ],
+        "prayerTitle":  "Lời khấn ông Công ông Táo tham khảo",
+        "prayer":  [
+                       "Hôm nay, {ngayLe}, tôi là {ten}, cùng gia đình tại {diaChi}, thành tâm sửa soạn lễ nhỏ kính cáo các vị Táo quân theo tín ngưỡng của gia đình.",
+                       "Nhìn lại năm qua, chúng tôi biết ơn mái nhà, bữa cơm và công sức của những người đã chăm lo cho gia đình. Có điều chưa phải, chúng tôi xin tự nhìn nhận để sửa mình.",
+                       "Kính mong gia đình được bình an, mọi người biết gìn giữ bếp nhà, sống ngay thẳng, chia sẻ và thương yêu nhau. Chúng tôi nguyện không vì cầu may mà gây tổn hại cho người hay vật.",
+                       "Phần tưởng nhớ gia tiên, nếu gia đình cùng thực hiện: chúng con kính nhớ ông bà, tổ tiên, biết ơn nguồn cội và xin giữ nếp nhà hòa thuận. Thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Có nhất thiết phải chuẩn bị cá chép và bộ đồ mã không?",
+                         "answer":  "Không có một danh sách áp dụng cho mọi gia đình. Hãy theo nếp nhà và điều kiện thực tế; hướng dẫn này không bắt buộc mua cá hoặc đồ mã."
+                     },
+                     {
+                         "question":  "Có thể dùng mâm chay không?",
+                         "answer":  "Có thể chọn mâm chay theo tín ngưỡng và nếp gia đình. Lời khấn tham khảo không yêu cầu một món mặn cụ thể."
+                     },
+                     {
+                         "question":  "Bản khấn này có phải bản cổ truyền không?",
+                         "answer":  "Không. Đây là bản diễn đạt mới của An Nhiên để gia đình tham khảo và in; nếu nhà đã có văn bản nghi lễ riêng, nên ưu tiên thống nhất với người lớn trong nhà."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Tuổi Trẻ — Làm cỗ cúng ông Công ông Táo: Khởi đầu kỳ Tết Cả lớn nhất năm",
+                            "url":  "https://tuoitre.vn/lam-co-cung-ong-cong-ong-tao-khoi-dau-ky-tet-ca-lon-nhat-nam-20210131081705541.htm"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    },
+    {
+        "id":  "tat-nien",
+        "title":  "Văn khấn tất niên và mâm cúng gia tiên để in",
+        "description":  "Một kế hoạch tất niên dễ làm: chọn ngày, chia việc, chuẩn bị mâm cơm và in lời khấn gia tiên.",
+        "lunarTiming":  "Cuối tháng Chạp, thường vào ngày cuối năm âm lịch; có thể thu xếp sớm theo điều kiện gia đình. Tháng thiếu kết thúc ở ngày 29.",
+        "intro":  "Tất niên là dịp nhìn lại năm cũ và mời gia đình quây quần. Bài này giúp bạn chuẩn bị phần cúng gia tiên cùng bữa cơm sum họp, không đồng nhất tất niên với lễ giao thừa.",
+        "sections":  [
+                         {
+                             "heading":  "Ý nghĩa và thời điểm",
+                             "paragraphs":  [
+                                                "Tư liệu báo chí mô tả bữa cơm tất niên gắn với việc kính cáo tổ tiên khi năm cũ kết thúc, rồi cả nhà đoàn tụ. Mâm lễ có khác biệt theo địa phương và điều kiện từng nhà.",
+                                                "Bạn nên chốt ngày có mặt của người thân trước khi mua đồ. Không cần chờ đúng ngày 30 nếu tháng Chạp chỉ có 29 ngày; cũng không có giờ tốt được ấn định trong bài này."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm mặn cụ thể để bạn chọn món",
+                             "paragraphs":  [
+                                                "Gợi ý phối món của An Nhiên cho một gia đình: xôi gấc, gà luộc, giò lụa, canh rau củ và bánh chưng hoặc bánh tét. Có thể đổi gà, giò thành thịt kho trứng theo khẩu vị; chọn một nhóm món, không cần làm tất cả.",
+                                                "Báo Chính phủ giới thiệu bánh chưng, bánh tét, gà luộc, giò chả, canh bóng và nem rán trong ẩm thực dâng cúng Tết. Đây là các món tham khảo, không phải thực đơn bắt buộc riêng cho tất niên."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm chay riêng — gợi ý An Nhiên",
+                             "paragraphs":  [
+                                                "Có thể chuẩn bị xôi đậu xanh, đậu phụ sốt nấm, canh rau củ, rau luộc và quả tươi. Muốn thêm bánh, chọn bánh chưng hoặc bánh tét nhân đậu không có thịt; kiểm tra cả gia vị nếu nhà ăn chay.",
+                                                "Chốt số người ăn rồi chia lượng vừa đủ. Mâm chay là lựa chọn trọn vẹn, không phải phần bổ sung phải làm bên cạnh mâm mặn."
+                                            ]
+                         },
+                         {
+                             "heading":  "Thứ tự chuẩn bị và sum họp",
+                             "paragraphs":  [
+                                                "Trước buổi lễ, lau chỗ thờ, thay nước, kiểm tra đồ đựng và điền bản khấn. Chia người nấu, người bày và người đón ông bà để một người không phải lo toàn bộ.",
+                                                "Khi gia đình đã sẵn sàng, người đại diện đọc phần kính nhớ gia tiên theo nếp nhà. Sau lễ, cùng dùng bữa, hỏi thăm người lớn và dành một lời cảm ơn cho người đã chăm lo cả năm."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "thong-nhat",
+                              "label":  "Chốt ngày, số người ăn và phân công chuẩn bị"
+                          },
+                          {
+                              "id":  "nuoc-hoa",
+                              "label":  "Nước sạch, hoa hoặc quả vừa đủ"
+                          },
+                          {
+                              "id":  "xoi",
+                              "label":  "Xôi gấc hoặc xôi đậu xanh: chọn một món"
+                          },
+                          {
+                              "id":  "mon-chinh",
+                              "label":  "Gà luộc hoặc thịt kho trứng; mâm chay chọn đậu phụ sốt nấm"
+                          },
+                          {
+                              "id":  "gio",
+                              "label":  "Giò lụa hoặc nem rán nếu muốn thêm món, không cần cả hai"
+                          },
+                          {
+                              "id":  "canh-rau",
+                              "label":  "Canh rau củ và một đĩa rau luộc vừa đủ"
+                          },
+                          {
+                              "id":  "banh",
+                              "label":  "Bánh chưng hoặc bánh tét; chọn nhân chay nếu làm mâm chay"
+                          },
+                          {
+                              "id":  "ban-in",
+                              "label":  "Bản lời khấn gia tiên đã điền thông tin và kiểm tra chữ"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Bánh chưng, bánh tét và các món đi kèm có thể thay đổi theo nơi ở và nếp gia đình; không cần gom đủ món của cả ba miền.",
+                              "Nếu nhà có lễ thần linh và lễ gia tiên riêng, nên hỏi người phụ trách thờ cúng về cách bố trí. Bản khấn dưới đây dành cho gia tiên."
+                          ],
+        "prayerTitle":  "Lời khấn gia tiên tất niên tham khảo",
+        "prayer":  [
+                       "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm sửa soạn mâm cơm cuối năm, kính nhớ ông bà, tổ tiên và những người thân đã khuất.",
+                       "Năm cũ sắp qua, chúng con xin ghi nhớ công sinh thành, dưỡng dục và những gì các thế hệ trước đã vun đắp cho gia đình. Kính mời ông bà, tổ tiên về cùng con cháu đón Tết theo nếp nhà.",
+                       "Có những điều làm được và những việc còn thiếu sót, chúng con xin cùng nhìn lại, biết nhận lỗi, bỏ điều hơn thua và chăm sóc nhau tốt hơn.",
+                       "Kính mong năm mới mọi người được bình an, người già được chăm nom, con trẻ được yêu thương, người đi xa có nơi trở về. Chúng con nguyện sống tử tế, làm ăn chân chính và giữ nghĩa tình với họ hàng, xóm giềng.",
+                       "Lễ vật giản dị, lòng biết ơn chân thành. Gia đình chúng con thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Tất niên và giao thừa có phải một lễ không?",
+                         "answer":  "Không nên nhập làm một. Tất niên gắn với kết thúc năm và bữa cơm sum họp; giao thừa gắn với thời điểm chuyển sang năm mới. Gia đình có thể sắp xếp phần lễ tùy nếp nhà."
+                     },
+                     {
+                         "question":  "Không có ngày 30 tháng Chạp thì cúng tất niên ngày nào?",
+                         "answer":  "Ngày cuối tháng Chạp của năm đó là ngày 29. Hãy xem lịch năm đang chuẩn bị; không mặc định năm nào cũng có ngày 30."
+                     },
+                     {
+                         "question":  "Ở trọ hoặc ít người có cần mâm cỗ lớn không?",
+                         "answer":  "Không cần. Có thể chuẩn bị phần lễ nhỏ và bữa cơm phù hợp không gian, số người; không nên vay mượn hay mua quá mức để theo một ảnh mâm cỗ mẫu."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Tuổi Trẻ / Phụ Nữ — Phong tục cúng Tất niên, giao thừa, mùng 1 Tết",
+                            "url":  "https://tuoitre.vn/phunuonline/phong-tuc-cung-tat-nien-giao-thua-mung-1-tet-cua-nguoi-viet-nhu-the-nao-la-chuan--110138454.htm"
+                        },
+                        {
+                            "title":  "Báo Chính phủ — Traditional foods offering to ancestors on Tet festival",
+                            "url":  "https://en.baochinhphu.vn/traditional-foods-offering-to-ancestors-on-tet-festival-11140429.htm"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    },
+    {
+        "id":  "giao-thua",
+        "title":  "Cúng giao thừa: phân biệt ngoài trời, trong nhà và lời khấn",
+        "description":  "Chuẩn bị giao thừa gọn gàng, phân biệt phần ngoài trời với phần gia tiên trong nhà; có lời khấn để in.",
+        "lunarTiming":  "Thời điểm chuyển từ ngày cuối tháng Chạp sang mùng Một tháng Giêng; đêm cuối năm có thể là ngày 29 hoặc 30.",
+        "intro":  "Giao thừa đánh dấu lúc năm cũ chuyển sang năm mới. Nếu gia đình có hai phần lễ, cần tách rõ phần ngoài trời theo tín ngưỡng dân gian và phần kính nhớ gia tiên trong nhà.",
+        "sections":  [
+                         {
+                             "heading":  "Hai phần lễ khác nhau",
+                             "paragraphs":  [
+                                                "Cục Du lịch Quốc gia mô tả lễ trừ tịch và bàn lễ ngoài sân hoặc trước cửa, gắn với quan niệm tiễn năm cũ, đón năm mới. Đây là mô tả tín ngưỡng, không phải một khẳng định có thể kiểm chứng về thần linh.",
+                                                "Phần gia tiên thực hiện tại nơi thờ của gia đình, hướng về ông bà và người thân đã khuất. Bài này không tự gán danh hiệu quan hành khiển theo năm và không yêu cầu gia đình nào cũng phải làm đủ hai phần."
+                                            ]
+                         },
+                         {
+                             "heading":  "Gợi ý món và cách tách hai khay lễ",
+                             "paragraphs":  [
+                                                "Gợi ý An Nhiên: nếu làm mâm mặn ngoài trời, chọn xôi gấc, gà luộc và hoa quả, nước sạch. Phần trong nhà có thể dùng bánh chưng hoặc bánh tét, một đĩa giò và món canh gia đình. Đây là phương án phối món để dễ chuẩn bị, không phải quy tắc buộc làm hai mâm đủ món.",
+                                                "Mâm chay riêng có thể gồm xôi đậu, đậu phụ hấp nấm, canh rau củ và quả tươi; chia khay theo phần lễ gia đình thực hiện. Món chay và mặn là hai phương án để chọn, không phải hai danh sách cùng phải mua.",
+                                                "Ở chung cư, hỏi nơi đặt lễ phù hợp; không bày đồ chắn lối đi hoặc ngoài lan can. Có thể tưởng niệm không đốt hương nếu nơi ở không cho dùng lửa."
+                                            ]
+                         },
+                         {
+                             "heading":  "Chuẩn bị lời đọc trước",
+                             "paragraphs":  [
+                                                "Đọc thử bản in, điền tên và ngày lễ, đánh dấu phần mà nhà mình thực hiện. Nếu chỉ cúng gia tiên, dùng riêng phần trong nhà, không đọc liền hai phần như một bài chung.",
+                                                "Giao thừa là thời điểm chuyển năm, không phải cam kết rằng mọi việc sau đó sẽ may mắn. Có thể dành phút đầu năm để hỏi thăm, chúc sức khỏe và hẹn nhau những việc tốt thực tế."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "phan-le",
+                              "label":  "Xác định thực hiện phần ngoài trời, trong nhà hoặc cả hai"
+                          },
+                          {
+                              "id":  "khay-rieng",
+                              "label":  "Khay và chén riêng cho từng phần nếu có hai phần lễ"
+                          },
+                          {
+                              "id":  "hoa-nuoc",
+                              "label":  "Hoa hoặc quả, nước sạch theo khả năng"
+                          },
+                          {
+                              "id":  "xoi",
+                              "label":  "Xôi gấc hoặc xôi đậu cho phần lễ được chọn"
+                          },
+                          {
+                              "id":  "mon-chinh",
+                              "label":  "Gà luộc nếu làm mặn; đậu phụ hấp nấm nếu làm chay"
+                          },
+                          {
+                              "id":  "banh",
+                              "label":  "Bánh chưng hoặc bánh tét; chọn nhân phù hợp mâm chay/mặn"
+                          },
+                          {
+                              "id":  "canh",
+                              "label":  "Một bát canh rau củ cho phần cơm trong nhà nếu có"
+                          },
+                          {
+                              "id":  "ban-in",
+                              "label":  "Bản in đã đánh dấu rõ ngoài trời / gia tiên trong nhà"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Trình tự và lễ vật có khác biệt theo địa phương, tín ngưỡng và không gian ở. Nên thống nhất với người lớn, không lấy mẫu này thay mọi nghi thức của gia đình.",
+                              "Không dùng tên quan hành khiển tìm được của một năm khác để điền vào bản khấn. Mẫu tự biên soạn này chủ động không ghi danh hiệu theo năm."
+                          ],
+        "prayerTitle":  "Lời khấn giao thừa hai phần tham khảo",
+        "prayer":  [
+                       "PHẦN NGOÀI TRỜI — nếu gia đình thực hiện: Hôm nay, {ngayLe}, tôi là {ten}, cùng gia đình tại {diaChi}, thành tâm kính cáo trời đất và các vị thần linh theo tín ngưỡng của gia đình, trong thời khắc tiễn năm cũ, đón năm mới.",
+                       "Chúng tôi biết ơn những điều lành đã nhận trong năm qua, xin tự sửa những việc chưa tốt. Nguyện sống hòa thuận, làm việc ngay thẳng, gìn giữ nơi ở và biết giúp người khó khăn. Kính mong năm mới bình an cho gia đình và mọi người. Thành tâm kính lễ.",
+                       "PHẦN TRONG NHÀ — kính gia tiên: Trong thời khắc đầu năm, con là {ten}, cùng gia đình tại {diaChi}, kính nhớ ông bà, tổ tiên và người thân đã khuất.",
+                       "Chúng con sửa lễ nhỏ, kính mời ông bà, tổ tiên cùng con cháu đón xuân theo nếp nhà. Công ơn nguồn cội chúng con xin ghi nhớ; điều tốt của gia đình chúng con xin tiếp nối.",
+                       "Kính mong người già mạnh khỏe, con trẻ an vui, những người đi xa được bình an. Chúng con nguyện yêu thương nhau, giữ lòng hiếu kính và sống có trách nhiệm trong năm mới. Thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Có thể đọc một bài chung cho ngoài trời và gia tiên không?",
+                         "answer":  "Hai phần hướng đến đối tượng khác nhau. Mẫu này đánh dấu rõ để bạn chọn đúng phần hoặc đọc tách riêng, không ghép mọi danh xưng vào một đoạn."
+                     },
+                     {
+                         "question":  "Chung cư không cho đốt hương thì làm thế nào?",
+                         "answer":  "Tôn trọng quy định tòa nhà và chọn cách tưởng niệm không dùng lửa. Không bày lễ trên lan can hay cản lối thoát; hình thức có thể giản tiện theo điều kiện nhà ở."
+                     },
+                     {
+                         "question":  "Bài này có cung cấp giờ tốt hoặc danh hiệu hành khiển không?",
+                         "answer":  "Không. Bài giải thích thời điểm chuyển năm và chuẩn bị lễ; không đưa giờ tốt hay tự suy đoán danh hiệu thần linh theo năm."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Cục Du lịch Quốc gia Việt Nam — Lễ tết, phần Giao thừa",
+                            "url":  "https://vietnamtourism.vn/index.php/about/items/2453/1"
+                        },
+                        {
+                            "title":  "Báo Chính phủ — Các món ăn dâng cúng dịp Tết",
+                            "url":  "https://en.baochinhphu.vn/traditional-foods-offering-to-ancestors-on-tet-festival-11140429.htm"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    },
+    {
+        "id":  "mung-mot-tet",
+        "title":  "Cúng mùng Một Tết: mâm cơm gia tiên và lời khấn đầu năm",
+        "description":  "Gợi ý chuẩn bị ngày mùng Một Tết nhẹ nhàng, có mâm cơm gia tiên và lời khấn đầu năm để in.",
+        "lunarTiming":  "Ngày mùng 1 tháng Giêng âm lịch; chọn buổi phù hợp nếp nhà và sức khỏe của người tham dự.",
+        "intro":  "Mùng Một mở đầu năm mới. Bạn có thể dành một khoảng yên tĩnh để tưởng nhớ gia tiên, rồi chúc Tết người thân; không cần biến ngày đầu xuân thành cuộc chạy đua chuẩn bị mâm cỗ.",
+        "sections":  [
+                         {
+                             "heading":  "Giữ phần cốt lõi",
+                             "paragraphs":  [
+                                                "Tư liệu Cục Du lịch Quốc gia xác định Tết Nguyên đán bắt đầu mùng Một tháng Giêng, đồng thời nhấn mạnh ý nghĩa nhớ nguồn và tình nghĩa cộng đồng. Hướng dẫn này phát triển thành kế hoạch gia đình, không sao chép một bộ nghi lễ.",
+                                                "Trước khi bày, kiểm tra hoa, nước và thức ăn còn dùng tốt. Không mặc định phải nấu lại toàn bộ món mới chỉ vì sang ngày đầu năm."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm mặn đầu năm — gợi ý An Nhiên",
+                             "paragraphs":  [
+                                                "Một cách phối gọn: bánh chưng hoặc bánh tét, gà luộc hoặc thịt kho trứng, canh rau củ và rau luộc. Nếu nhà thích giò chả, có thể thay món chính bằng một phần giò, không cần cộng thêm mọi món.",
+                                                "Vietnam Tourism giới thiệu thịt kho hột vịt trong bữa Tết miền Nam, cùng bánh Tết và xôi gấc trong ẩm thực ngày xuân. Việc phối thành mâm mùng Một ở đây là gợi ý biên tập của An Nhiên, không phải chuẩn chung."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm chay riêng và cách chia việc",
+                             "paragraphs":  [
+                                                "Gợi ý An Nhiên: xôi đậu xanh, nấm kho, đậu phụ hấp, canh bí hoặc canh rau củ; thêm một đĩa quả nếu nhà có dùng. Có thể thay xôi bằng bánh nhân đậu thuần chay.",
+                                                "Nếu có người cao tuổi hoặc con nhỏ, chia việc từ trước và chọn thời điểm mọi người thoải mái. Sau phần tưởng nhớ gia tiên, dành thời gian chúc sức khỏe và hỏi xem ai cần được giúp đỡ."
+                                            ]
+                         },
+                         {
+                             "heading":  "Khi đi chúc Tết",
+                             "paragraphs":  [
+                                                "Hẹn trước với người thân, không áp một lịch thăm hỏi cố định cho tất cả. Một cuộc gọi hoặc lời hỏi thăm cũng có ý nghĩa khi không thể về nhà.",
+                                                "Giữ bản khấn đã in ở nơi sạch, không để sát đèn hoặc hương đang cháy. Bài dưới là lời nguyện đời thường; không đưa ra điều kiêng kỵ như một nguyên nhân chắc chắn gây may rủi."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "nuoc-hoa",
+                              "label":  "Kiểm tra và thay nước, chỉnh hoa quả nếu cần"
+                          },
+                          {
+                              "id":  "com-xoi",
+                              "label":  "Cơm hoặc xôi đậu xanh vừa đủ"
+                          },
+                          {
+                              "id":  "mon-chinh",
+                              "label":  "Gà luộc hoặc thịt kho trứng; chọn nấm kho nếu làm chay"
+                          },
+                          {
+                              "id":  "dau-gio",
+                              "label":  "Đậu phụ hấp cho mâm chay; giò chả nếu mâm mặn có dùng"
+                          },
+                          {
+                              "id":  "canh",
+                              "label":  "Canh bí hoặc canh rau củ"
+                          },
+                          {
+                              "id":  "rau",
+                              "label":  "Một đĩa rau luộc"
+                          },
+                          {
+                              "id":  "banh-trai",
+                              "label":  "Bánh chưng hoặc bánh tét, quả tươi còn dùng tốt"
+                          },
+                          {
+                              "id":  "ban-in",
+                              "label":  "Lời khấn đầu năm đã điền thông tin"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Nếp cúng sáng, trưa hoặc cách bày món có thể khác nhau giữa các gia đình; hãy hỏi người phụ trách thờ cúng của nhà mình.",
+                              "Mẫu hướng về gia tiên, không thay thế nghi thức riêng tại chùa, đình, đền hoặc cơ sở tôn giáo."
+                          ],
+        "prayerTitle":  "Lời khấn gia tiên mùng Một Tết tham khảo",
+        "prayer":  [
+                       "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm dâng lễ nhỏ trong ngày đầu năm, kính nhớ ông bà, tổ tiên và người thân đã khuất.",
+                       "Chúng con biết ơn công sinh thành và nếp sống tốt đẹp được trao truyền. Kính mời gia tiên cùng con cháu đón xuân theo nếp nhà.",
+                       "Bước sang năm mới, chúng con nguyện giữ lòng hiếu thảo, nói lời hòa nhã, chăm sóc người thân và làm việc chân chính. Kính mong mỗi người có sức khỏe, đủ kiên nhẫn trước khó khăn và biết nương tựa nhau.",
+                       "Xin cho lòng biết ơn không chỉ ở mâm lễ hôm nay mà còn trong việc chúng con làm mỗi ngày. Gia đình chúng con thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Mùng Một có bắt buộc một số lượng món cúng không?",
+                         "answer":  "Hướng dẫn này không ấn định số món. Chọn món theo nếp nhà, số người và khả năng; mâm lễ nhỏ không đồng nghĩa thiếu thành kính."
+                     },
+                     {
+                         "question":  "Có cần dùng rượu không?",
+                         "answer":  "Không bắt buộc trong mẫu gợi ý này. Có thể dùng nước sạch hoặc trà nếu phù hợp với gia đình."
+                     },
+                     {
+                         "question":  "Có thể in lời khấn rồi sửa cho hợp gia đình không?",
+                         "answer":  "Có. Đây là bản tự biên soạn để tham khảo, bạn nên kiểm tra thông tin và điều chỉnh cách xưng hô trước khi in."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Cục Du lịch Quốc gia Việt Nam — Lễ tết, ý nghĩa Tết Nguyên đán",
+                            "url":  "https://vietnamtourism.vn/index.php/about/items/2453/1"
+                        },
+                        {
+                            "title":  "Vietnam Tourism — Tet: Tradition, Reunion \u0026 Taste",
+                            "url":  "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    },
+    {
+        "id":  "mung-hai-tet",
+        "title":  "Mâm cúng mùng Hai Tết và lời khấn gia tiên để in",
+        "description":  "Chuẩn bị mùng Hai Tết vừa đủ, tiếp nối nếp cúng gia tiên và sắp xếp thăm hỏi người thân.",
+        "lunarTiming":  "Ngày mùng 2 tháng Giêng âm lịch; thời gian cúng và thăm hỏi do gia đình thu xếp.",
+        "intro":  "Mùng Hai vẫn là những ngày sum họp đầu năm. Nếu nhà giữ nếp dâng cơm gia tiên, có thể chuẩn bị gọn để còn thời gian thăm hỏi; không có một lịch trình bắt buộc giống nhau cho mọi gia đình.",
+        "sections":  [
+                         {
+                             "heading":  "Một ngày Tết theo hoàn cảnh nhà mình",
+                             "paragraphs":  [
+                                                "Phóng sự Báo Gia Lai ghi nhận gia đình chọn mùng Hai để du xuân hoặc về chúc Tết nhà ngoại. Những ví dụ này cho thấy cách sắp xếp khác nhau, không phải quy định ai cũng phải làm một việc vào cùng ngày.",
+                                                "Hãy hỏi trước ai ở nhà, ai đi xa và có giữ bữa cúng gia tiên hay không. Mâm cơm mùng Hai trong bài là gợi ý thực hành nếu phù hợp nếp nhà, không phải một nghi lễ thống nhất toàn quốc."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm mặn gọn cho ngày đi thăm hỏi",
+                             "paragraphs":  [
+                                                "Gợi ý phối món của An Nhiên: cơm trắng, thịt kho trứng, canh rau củ và rau luộc; thêm phần bánh tét nếu gia đình đã có. Có thể đổi thịt kho thành gà luộc hoặc giò lụa theo món sẵn trong nhà.",
+                                                "Đây là một thực đơn thực hành, không phải mâm nghi lễ riêng được ấn định cho mùng Hai. Kiểm tra thức ăn còn dùng tốt trước khi mua thêm và chia lượng vừa số người."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm chay riêng — gợi ý An Nhiên",
+                             "paragraphs":  [
+                                                "Chọn cơm hoặc xôi đậu, đậu phụ sốt cà chua, nấm xào và canh rau củ. Chuẩn bị chung nguyên liệu rau, nấm từ trước giúp bữa ăn gọn hơn; kiểm tra gia vị phù hợp nếp ăn chay của nhà.",
+                                                "Nếu đi chúc Tết, hẹn giờ với người được thăm và chia việc thu dọn trước khi rời nhà. Không để người lớn tuổi phải lo trọn việc bếp vì mọi người đã đi chơi."
+                                            ]
+                         },
+                         {
+                             "heading":  "Lời khấn tiếp nối việc nhớ nguồn",
+                             "paragraphs":  [
+                                                "Có thể đọc lời tưởng nhớ giản dị dưới đây hoặc dùng văn bản gia đình đã thống nhất. Bản này không gắn mùng Hai với cầu tài, giải hạn hay một giờ xuất hành riêng.",
+                                                "Nếu nhà đã chọn một ngày tiễn gia tiên khác, không tự chuyển sang hóa vàng vào mùng Hai chỉ vì đọc một bài trên mạng. Ngày lễ kết thúc Tết cần thống nhất riêng với gia đình."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "kiem-tra",
+                              "label":  "Kiểm tra số người ăn và lịch thăm hỏi trong ngày"
+                          },
+                          {
+                              "id":  "nuoc",
+                              "label":  "Nước sạch, chén đĩa gọn gàng"
+                          },
+                          {
+                              "id":  "com",
+                              "label":  "Cơm trắng hoặc xôi đậu vừa đủ"
+                          },
+                          {
+                              "id":  "mon-chinh",
+                              "label":  "Thịt kho trứng hoặc gà luộc; chay chọn đậu phụ sốt cà chua"
+                          },
+                          {
+                              "id":  "nam-rau",
+                              "label":  "Nấm xào hoặc rau luộc"
+                          },
+                          {
+                              "id":  "canh",
+                              "label":  "Canh rau củ"
+                          },
+                          {
+                              "id":  "banh",
+                              "label":  "Bánh tét hoặc bánh chưng nếu nhà có dùng"
+                          },
+                          {
+                              "id":  "ban-in",
+                              "label":  "Bản khấn gia tiên đã đọc lại trước khi in"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Câu nói về ngày Tết bên nội, bên ngoại là cách nhắc tình thân; không nên biến thành lịch bắt buộc khi gia đình ở xa hoặc có nhu cầu chăm sóc khác nhau.",
+                              "Có nhà dâng cơm gia tiên trong nhiều ngày, có nhà giản tiện. Bài không khẳng định mọi nơi đều có một lễ mùng Hai riêng."
+                          ],
+        "prayerTitle":  "Lời khấn gia tiên mùng Hai Tết tham khảo",
+        "prayer":  [
+                       "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, sửa soạn phần cơm đầu xuân, kính nhớ ông bà, tổ tiên và người thân đã khuất.",
+                       "Những ngày Tết còn sum vầy, chúng con xin tiếp tục ghi nhớ nguồn cội, kính mời gia tiên cùng con cháu hưởng tình thân theo nếp nhà.",
+                       "Chúng con nguyện quan tâm cả người ở gần lẫn người ở xa, giữ sự hòa thuận giữa các bên gia đình, biết lắng nghe và đỡ đần nhau trong việc nhỏ.",
+                       "Kính mong ông bà, cha mẹ được chăm sóc, con cháu biết hiếu kính, mọi người đi lại bình an và trở về trong niềm vui. Lễ nhỏ, lòng thành, gia đình chúng con thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Có bắt buộc mùng Hai phải về nhà ngoại không?",
+                         "answer":  "Không nên xem đó là lịch bắt buộc. Hai bên gia đình có thể thống nhất thời gian dựa trên khoảng cách, sức khỏe và điều kiện của mọi người."
+                     },
+                     {
+                         "question":  "Mùng Hai có nhất thiết cúng một mâm riêng không?",
+                         "answer":  "Tùy nếp nhà. Bài chỉ hỗ trợ những gia đình muốn tiếp tục dâng cơm gia tiên, không khẳng định đây là nghi thức bắt buộc toàn quốc."
+                     },
+                     {
+                         "question":  "Có thể dùng bản khấn mùng Một thay thế không?",
+                         "answer":  "Có thể điều chỉnh lời tưởng nhớ theo ngày và nếp nhà. Hai bản đều do An Nhiên tự biên soạn, không phải công thức nghi lễ có hiệu lực bắt buộc."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Báo Gia Lai — Mùng 2 Tết: Người dân Gia Lai nô nức xuất hành, du xuân",
+                            "url":  "https://baogialai.com.vn/mung-2-tet-nguoi-dan-gia-lai-no-nuc-xuat-hanh-du-xuan-post309698.html"
+                        },
+                        {
+                            "title":  "Vietnam Tourism — Ẩm thực và sum họp ngày Tết",
+                            "url":  "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    },
+    {
+        "id":  "hoa-vang",
+        "title":  "Lễ hóa vàng, tiễn gia tiên: mâm cơm và lời khấn để in",
+        "description":  "Chuẩn bị lễ tiễn gia tiên sau Tết, giải thích mùng Ba không phải ngày bắt buộc và có lời khấn để in.",
+        "lunarTiming":  "Sau những ngày đón Tết; nhiều nhà chọn mùng 3, nơi khác chọn ngày khác như mùng 7 hoặc mùng 10 tháng Giêng, tùy nếp nhà.",
+        "intro":  "Lễ thường gọi là hóa vàng gắn với việc tiễn gia tiên sau những ngày sum họp. Mùng Ba là một lựa chọn phổ biến, không phải ngày bắt buộc cho tất cả gia đình.",
+        "sections":  [
+                         {
+                             "heading":  "Chốt ngày theo nếp gia đình",
+                             "paragraphs":  [
+                                                "Báo Ảnh Việt Nam ghi nhận ngày lễ có thể là mùng Ba, mùng Bảy hoặc mùng Mười tùy địa phương. Vì vậy không nên lấy một ngày duy nhất để nhận xét nhà khác làm đúng hay sai.",
+                                                "Trước khi chuẩn bị, hỏi người phụ trách thờ cúng về ngày tiễn gia tiên, người tham dự và những phần nghi thức gia đình muốn giữ. Hướng dẫn này không chọn giờ tốt hay hứa kết quả tài lộc."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm mặn tiễn gia tiên — gợi ý An Nhiên",
+                             "paragraphs":  [
+                                                "Có thể phối xôi gấc, gà luộc, một đĩa giò lụa, canh rau củ và bánh chưng hoặc bánh tét. Gia đình ít người chỉ chọn xôi, một món chính và canh; không phải làm đủ mọi món được kể.",
+                                                "Đây là cách phối từ món Tết quen thuộc, không phải thực đơn hóa vàng thống nhất. Đếm số người ăn, chọn lượng vừa đủ và chuẩn bị thêm nước sạch, quả tươi theo nếp nhà."
+                                            ]
+                         },
+                         {
+                             "heading":  "Mâm chay riêng — gợi ý An Nhiên",
+                             "paragraphs":  [
+                                                "Một phương án là xôi đậu xanh, đậu phụ kho nấm, canh rau củ, rau luộc và bánh nhân đậu không thịt. Nếu đã có xôi thì phần bánh có thể nhỏ hoặc bỏ bớt để mâm không dư nhiều tinh bột.",
+                                                "Mâm chay là lựa chọn thay mâm mặn. Không cần mua thêm rượu hoặc đồ mã để bù cho việc không có thịt."
+                                            ]
+                         },
+                         {
+                             "heading":  "Không đồng nhất lòng thành với việc đốt nhiều",
+                             "paragraphs":  [
+                                                "Tên gọi hóa vàng không có nghĩa danh sách chuẩn bị của bài buộc phải mua đồ mã. Nếu gia đình không đốt, vẫn có thể dùng lời tưởng nhớ và phần cơm tiễn theo cách đã thống nhất.",
+                                                "Nếu nhà giữ tục đốt, hãy tuân thủ quy định nơi ở, dùng nơi cho phép và có người trông coi; không đốt trong căn hộ hay lối đi. Sau lễ, dọn gọn và không đổ tro xuống sông hồ. Đây là gợi ý an toàn sinh hoạt của An Nhiên."
+                                            ]
+                         }
+                     ],
+        "offerings":  [
+                          {
+                              "id":  "ngay",
+                              "label":  "Thống nhất ngày tiễn gia tiên với người lớn trong nhà"
+                          },
+                          {
+                              "id":  "nuoc-hoa",
+                              "label":  "Nước sạch, hoa hoặc quả theo điều kiện"
+                          },
+                          {
+                              "id":  "xoi",
+                              "label":  "Xôi gấc hoặc xôi đậu xanh"
+                          },
+                          {
+                              "id":  "mon-chinh",
+                              "label":  "Gà luộc và giò lụa nếu làm mặn; đậu phụ kho nấm nếu làm chay"
+                          },
+                          {
+                              "id":  "canh",
+                              "label":  "Canh rau củ"
+                          },
+                          {
+                              "id":  "rau",
+                              "label":  "Một đĩa rau luộc nếu gia đình có dùng"
+                          },
+                          {
+                              "id":  "banh",
+                              "label":  "Bánh chưng hoặc bánh tét, chọn nhân phù hợp mâm đã chọn"
+                          },
+                          {
+                              "id":  "ban-in",
+                              "label":  "Bản lời khấn tiễn gia tiên đã điền ngày được chọn"
+                          },
+                          {
+                              "id":  "thu-don",
+                              "label":  "Chuẩn bị thu dọn sau lễ, không bắt buộc mua đồ mã"
+                          }
+                      ],
+        "regionalNotes":  [
+                              "Mùng Ba thường gắn với lễ tiễn gia tiên ở một số nhà, nhưng không phải quy định chung. Ngày hóa vàng và ngày hạ nêu không tự động là một ngày.",
+                              "Cách gọi và cách kết thúc những ngày Tết khác nhau theo địa phương, tín ngưỡng và từng gia đình. Có thể giữ phần tri ân mà giản tiện hình thức.",
+                              "Văn khấn là lời kính cáo, cầu nguyện trong lễ; văn tế thường là bài đọc nghi lễ có hình thức và hoàn cảnh riêng. Bộ hướng dẫn này cung cấp lời khấn gia đình, không giả làm văn tế cổ hoặc nghi thức chuyên biệt của dòng họ."
+                          ],
+        "prayerTitle":  "Lời khấn tiễn gia tiên sau Tết tham khảo",
+        "prayer":  [
+                       "Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm sửa lễ nhỏ, kính nhớ ông bà, tổ tiên và những người thân đã khuất.",
+                       "Những ngày xuân sum họp đã qua, chúng con xin kính cáo lễ tiễn gia tiên theo nếp nhà, biết ơn nguồn cội và những điều tốt đẹp các thế hệ trước để lại.",
+                       "Nếu trong những ngày Tết việc chăm lo còn thiếu sót, chúng con xin tự nhận và sửa đổi. Chúng con nguyện giữ lòng hiếu kính sau ngày lễ, không chỉ khi có mâm cơm hay hương hoa.",
+                       "Kính mong gia đình bình an khi trở lại công việc, người đi xa được thuận đường, người ở nhà được chăm sóc. Chúng con xin sống tử tế, làm ăn chân chính và gìn giữ tình thân. Thành tâm kính lễ."
+                   ],
+        "faqs":  [
+                     {
+                         "question":  "Có bắt buộc hóa vàng vào mùng Ba Tết không?",
+                         "answer":  "Không. Nguồn báo chí ghi nhận nhiều ngày khác nhau như mùng Ba, mùng Bảy hoặc mùng Mười. Hãy thống nhất theo nếp gia đình và điều kiện tham dự."
+                     },
+                     {
+                         "question":  "Không đốt đồ mã thì có thể làm lễ tiễn gia tiên không?",
+                         "answer":  "Bài này gợi ý phần cơm và lời tri ân không bắt buộc đồ mã. Gia đình nên thống nhất hình thức phù hợp tín ngưỡng, quy định nơi ở và cách thực hành của mình."
+                     },
+                     {
+                         "question":  "Bản này có dùng thay văn tế của dòng họ không?",
+                         "answer":  "Không nên coi đây là văn bản nghi lễ của dòng họ. Đây là lời khấn gia đình tự biên soạn để tham khảo; văn tế hoặc nghi thức riêng cần trao đổi với người phụ trách trong họ."
+                     }
+                 ],
+        "sources":  [
+                        {
+                            "title":  "Báo Ảnh Việt Nam / TTXVN — Những phong tục văn hóa đẹp ngày Tết Nguyên đán của người Việt",
+                            "url":  "https://vietnam.vnanet.vn/vietnamese/vietnamese/tin-tuc/nhung-phong-tuc-van-hoa-dep-ngay-tet-nguyen-dan-cua-nguoi-viet-429377.html"
+                        },
+                        {
+                            "title":  "Báo Chính phủ — Các món ăn dâng cúng dịp Tết",
+                            "url":  "https://en.baochinhphu.vn/traditional-foods-offering-to-ancestors-on-tet-festival-11140429.htm"
+                        }
+                    ],
+        "updatedAt":  "2026-11-13"
+    }
+]

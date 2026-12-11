@@ -1,0 +1,25 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PracticalGuides from '../../components/PracticalGuides.astro';
+import {prayerLabel,prayerSummary} from '../../lib/prayer-catalog';
+import prayers from '../../data/prayers.json';
+import guides from '../../data/prayer-guides.json';
+import tet from '../../data/tet-guides.json';
+import '../../styles/prayers.css';
+const entries=[...prayers.map(p=>({...p,url:`/van-khan/${p.id}/`,timing:p.lunarTiming})),...guides.map(p=>({...p,url:`/van-khan/${p.id}/`,timing:p.lunarTiming})),...tet.map(p=>({...p,group:'Lễ Tết',url:`/tet/${p.id}/#tet-prayer`,timing:p.lunarTiming}))];
+const groups=[{id:'hang-thang',title:'Hằng tháng',description:'Mùng Một và ngày rằm, gìn giữ một nếp nhà.'},{id:'le-tet',title:'Lễ Tết',description:'Chuẩn bị từng phần cho những ngày sum họp.'},{id:'gia-dinh',title:'Gia đình',description:'Ngày giỗ, nhà mới và những dịp của người thân.'},{id:'cong-viec',title:'Công việc',description:'Bắt đầu công việc với lòng biết ơn và chữ tín.'},{id:'le-trong-nam',title:'Lễ trong năm',description:'Tưởng nhớ nguồn cội, thực hành lòng hiếu kính.'},{id:'dau-nam',title:'Đầu năm',description:'Lời tri ân cho một khởi đầu bình an.'}];
+---
+<Layout title="Văn khấn gia tiên, ngày rằm và lễ Tết · Đọc và in" description="Tìm lời khấn theo dịp, xem cách chuẩn bị mâm cúng, điền thông tin và in bản đọc tại nhà. Phân biệt rõ lời nguyện biên soạn với văn tế và nghi thức riêng." page="prayers">
+ <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Văn khấn</nav>
+ <header class="page-heading prayers-heading board-page-heading"><div><h1>Văn khấn</h1><p>Chọn lời khấn cho dịp bạn cần.</p></div><span class="approved-header-art approved-header-incense" aria-hidden="true"></span></header>
+ <div class="prayer-search-area">
+  <label class="field prayer-search"><span class="sr-only">Tìm bài khấn</span><input type="search" id="prayer-search" placeholder="Tìm ngày giỗ, ngày rằm, tất niên…" maxlength="160" disabled /></label>
+  <div class="prayer-filter-chips" aria-label="Lọc theo dịp"><button type="button" class="chip" data-prayer-group="Tất cả" aria-pressed="true" disabled>Tất cả</button>{groups.map(g=><button type="button" class="chip" data-prayer-group={g.title} aria-pressed="false" disabled>{g.title}</button>)}</div>
+ </div>
+ <section class="prayer-feature" aria-labelledby="prayers-start"><img class="prayer-feature-photo" src="/assets/design/approved-mai-photo.webp" alt="" width="90" height="100" loading="lazy" /><div><span class="badge badge-neutral">Nổi bật</span><h2 id="prayers-start">Văn khấn tất niên</h2><p>Mâm cơm cuối năm, tưởng nhớ gia tiên và đón một khởi đầu an lành.</p><a href="/tet/">Xem hướng dẫn Tết <span aria-hidden="true">→</span></a></div></section>
+ <p id="prayer-results-status" class="source-note" role="status">{entries.length} bài tham khảo · Có phần điền thông tin và bản in</p>
+ <div class="prayers-catalog">{groups.map(group=><section id={group.id} data-prayer-section class="prayers-section" aria-labelledby={`heading-${group.id}`}><div class="section-heading"><div><h2 id={`heading-${group.id}`}>{group.title}</h2><p>{group.description}</p></div></div><div class="prayers-grid">{entries.filter(e=>e.group===group.title).map(entry=><article class="prayer-entry" data-prayer-entry data-group={entry.group} data-search={`${entry.title} ${entry.description} ${entry.timing}`}><span class="icon-tile"><img src="/assets/icons/book.svg" width="24" height="24" alt="" /></span><div><h3><a href={entry.url}>{prayerLabel(entry.id,entry.title)}</a></h3><p>{prayerSummary(entry.id,entry.description)}</p><span class="badge">Có bản in</span><span class="prayer-entry-timing">{entry.timing}</span></div><a class="prayer-entry-open" href={entry.url} aria-label={`Đọc và in: ${entry.title}`}><span aria-hidden="true">›</span></a></article>)}</div></section>)}</div>
+ <div class="card" id="prayer-empty" hidden><h2>Chưa tìm thấy bài phù hợp</h2><p>Thử một từ ngắn hơn hoặc chọn tất cả các dịp.</p><button type="button" class="button-secondary" id="prayer-clear">Xóa bộ lọc</button></div>
+ <aside class="prayers-note"><img src="/assets/icons/info.svg" width="20" height="20" alt="" /><p>Lời khấn do An Nhiên biên soạn để tham khảo, không phải văn khấn cổ đã khảo chứng. Văn tế và nghi thức riêng cần theo người chủ lễ. <a href="/nguon-du-lieu/">Cách biên soạn và nguồn nội dung</a>.</p></aside>
+ <PracticalGuides group="Văn khấn" />
+</Layout>

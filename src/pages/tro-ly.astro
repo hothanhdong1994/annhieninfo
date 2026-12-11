@@ -1,0 +1,62 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Trợ lý An Nhiên · Tra cứu từ dữ liệu trong máy"
+  description="Hỏi bằng tiếng Việt về ngày âm, tuổi, giờ hoàng đạo, việc nên làm và văn hóa. Trợ lý tra cứu nội bộ, không cần API AI hay tài khoản."
+  page="assistant"
+  noindex
+>
+  <div class="page-heading">
+    <p class="eyebrow">MỘT NGƯỜI BẠN TRA CỨU</p>
+    <h1>Trợ lý An Nhiên</h1>
+    <p>
+      Trả lời từ thuật toán và dữ liệu nội bộ. Đây là trợ lý ý định, chưa phải
+      AI trò chuyện tổng quát.
+    </p>
+  </div>
+  <section class="card">
+    <div
+      id="chat-list"
+      class="chat-list"
+      role="log"
+      aria-live="polite"
+      aria-label="Lịch sử trò chuyện"
+    >
+      <p class="chat-bubble">
+        Xin chào! Bạn muốn tra ngày âm, tuổi, phong tục hay Kinh Pháp Cú?
+      </p>
+    </div>
+    <div class="chips">
+      {[
+        "Ngày mai âm lịch?",
+        "Hôm nay nên làm gì, nên tránh gì?",
+        "Tôi sinh ngày 1/1/1990, tuổi con gì?",
+        "Vu Lan là gì?",
+      ].map((q) => (
+        <button type="button" class="chip" data-prompt={q}>
+          {q}
+        </button>
+      ))}
+    </div>
+    <form id="chat-form" class="chat-form">
+      <label class="field">
+        Câu hỏi
+        <textarea
+          name="question"
+          maxlength="2000"
+          rows="2"
+          placeholder="Hỏi An Nhiên…"
+          required
+        ></textarea>
+      </label>
+      <button class="button" type="submit">
+        Gửi câu hỏi
+      </button>
+    </form>
+    <button class="button-secondary" id="clear-chat" type="button">
+      Xóa lịch sử
+    </button>
+  </section>
+</Layout>

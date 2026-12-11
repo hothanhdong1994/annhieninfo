@@ -1,0 +1,17 @@
+# Build lại site mỗi ngày lúc 00:05 giờ Việt Nam (17:05 UTC) để ngày trong HTML luôn đúng.
+# Cần secret NETLIFY_BUILD_HOOK_URL = URL Build Hook tạo trong Netlify (Site configuration → Build & deploy → Build hooks).
+name: Daily Netlify rebuild
+on:
+  schedule:
+    - cron: "5 17 * * *"
+  workflow_dispatch:
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build hook
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK_URL }}
+        run: |
+          test -n "$HOOK" || { echo "Missing NETLIFY_BUILD_HOOK_URL secret"; exit 1; }
+          curl -fsS -X POST -d '{}' "$HOOK"

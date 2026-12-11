@@ -1,0 +1,122 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import book from "../../data/phap-cu.json";
+export function getStaticPaths() {
+  return book.chapters.map((chapter, index) => ({
+    params: { id: chapter.id },
+    props: { chapter, index },
+  }));
+}
+const { chapter, index } = Astro.props;
+---
+
+<Layout
+  title={`${chapter.title} · Kinh Pháp Cú`}
+  description={`Đọc ${chapter.title}, ${chapter.id.replace("dhp", "kệ ")} trong Kinh Pháp Cú. Bản dịch Hòa thượng Thích Minh Châu, nguồn SuttaCentral CC0.`}
+  page="reader"
+>
+  <nav aria-label="Đường dẫn">
+    <a href="/kinh-phat/">Kinh Pháp Cú</a> / {chapter.title}
+  </nav>
+  <article class="card reader" data-reading={chapter.id}>
+    <p class="eyebrow">KINH PHÁP CÚ · PHẨM {index + 1}</p>
+    <h1>{chapter.title}</h1>
+    <p>Dịch: {book.translator}</p>
+    <div class="row">
+      <label class="field">
+        Cỡ chữ khi đọc
+        <input
+          type="range"
+          id="reader-size"
+          min="16"
+          max="32"
+          step="1"
+          value="20"
+        />
+      </label>
+      <button
+        class="button-secondary"
+        data-bookmark={chapter.id}
+        aria-pressed="false"
+      >
+        Đánh dấu phẩm
+      </button>
+    </div>
+    <details class="verse-share-panel">
+      <summary>Chia sẻ một bài kệ</summary>
+      <div class="row">
+        <label class="field">
+          Chọn bài kệ
+          <select id="share-verse">
+            {[
+              ...new Set(
+                chapter.segments
+                  .filter((s) => !s.id.includes(":0"))
+                  .map((s) => s.id.split(":")[0]),
+              ),
+            ].map((id) => (
+              <option value={id}>Kệ {id.replace("dhp", "")}</option>
+            ))}
+          </select>
+        </label>
+        <button type="button" class="button-secondary" id="share-verse-button">
+          Chia sẻ bài kệ
+        </button>
+      </div>
+      <p id="verse-share-status" class="source-note" role="status">
+        Liên kết mở đúng bài kệ trong phẩm, kèm tên kinh và bản dịch.
+      </p>
+      <input
+        id="verse-share-link"
+        type="url"
+        aria-label="Liên kết bài kệ để sao chép"
+        readonly
+        hidden
+      />
+    </details>
+    <div class="reader-text">
+      {chapter.segments
+        .filter((s) => !s.id.includes(":0"))
+        .map((s, i, all) => (
+          <p
+            id={s.id.replace(":", "-")}
+            class="verse-line"
+            data-verse={s.id.split(":")[0]}
+          >
+            {(i === 0 ||
+              all[i - 1].id.split(":")[0] !== s.id.split(":")[0]) && (
+              <small class="verse-number">
+                {s.id.split(":")[0].replace("dhp", "")}
+              </small>
+            )}
+            {s.text}
+          </p>
+        ))}
+    </div>
+    <hr />
+    <p class="source-note">
+      {book.source} · {book.license} ·{" "}
+      <a href={chapter.sourceUrl} target="_blank" rel="noopener noreferrer">
+        Đối chiếu bản gốc ↗
+      </a>
+    </p>
+    <div class="row">
+      {index > 0 && (
+        <a
+          class="button-secondary"
+          href={`/kinh-phat/${book.chapters[index - 1].id}/`}
+        >
+          ← Phẩm trước
+        </a>
+      )}
+      {index + 1 < book.chapters.length && (
+        <a
+          class="button-secondary"
+          href={`/kinh-phat/${book.chapters[index + 1].id}/`}
+        >
+          Phẩm sau →
+        </a>
+      )}
+    </div>
+  </article>
+</Layout>

@@ -1,0 +1,39 @@
+.prayers-heading{max-width:52rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.prayers-heading>div{min-width:0;flex:1}
+.prayers-heading .eyebrow{font-size:.75rem;line-height:1.7;margin-bottom:.5rem;max-width:28rem}
+.prayers-heading p:last-child{margin:0;color:var(--muted)}
+.prayer-hero-mark{width:6rem;max-width:25%;height:auto;flex:none;opacity:.9}
+.prayer-search-area{max-width:52rem;margin-block:1.5rem}
+.prayer-search input{background-image:url('/assets/icons/search.svg');background-repeat:no-repeat;background-size:1.25rem;background-position:1rem center;padding-inline-start:3rem!important;background-color:#fffaf2e0!important}
+.prayer-filter-chips{display:flex;gap:.5rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-top:1rem;padding-block:.3rem}
+.prayer-filter-chips .chip{flex:none}
+.prayer-filter-chips .chip{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;font-size:.8125rem;line-height:1.5;padding:.55rem 1rem}
+.prayer-filter-chips .chip[aria-pressed="true"]{background:var(--wood);border-color:var(--wood);color:var(--white)}
+.prayer-feature{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;max-width:52rem;background:linear-gradient(105deg,#f3e8d2bb,#fffaf2cc);border:1px solid var(--line);border-radius:1rem;padding:1.25rem 1.5rem;margin-block:1.5rem}
+.prayer-feature>div{flex:1 1 12rem;min-width:0;overflow-wrap:anywhere}
+.prayer-feature>.icon-tile{width:4.5rem;height:5rem;background:#c6a66b1c}
+.prayer-feature>.icon-tile img{width:2.5rem;height:2.5rem}
+.prayer-feature h2{font-size:1.125rem;margin:.4rem 0}
+.prayer-feature p{font-size:.875rem;margin:0 0 .5rem;color:var(--muted)}
+.prayer-feature a{font-size:.875rem}
+.prayers-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3rem;align-items:start}
+.prayers-section{margin-block:1.5rem;scroll-margin-top:3rem;min-width:0}
+.prayers-section .section-heading h2{font-size:1.25rem}
+.prayers-section .section-heading p{font-size:.875rem;color:var(--muted);margin:0}
+.prayers-grid{display:flex;flex-direction:column;min-width:0}
+.prayer-entry{display:flex;align-items:center;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line);min-width:0}
+.prayer-entry>div{flex:1;min-width:0}
+.prayer-entry h3{font-size:1rem;line-height:1.6;margin:0 0 .35rem}
+.prayer-entry h3 a{text-decoration:none}
+.prayer-entry h3 a:hover{text-decoration:underline}
+.prayer-entry p{font-size:.875rem;line-height:1.7;color:var(--muted);margin:0 0 .65rem}
+.prayer-entry-timing{display:block;font-size:.75rem;line-height:1.65;color:var(--muted);margin-top:.4rem}
+.prayer-entry-open{display:grid;place-items:center;min-width:2.75rem;min-height:2.75rem;text-decoration:none;font-size:1.5rem;flex:none;border-radius:.65rem}
+.prayer-entry-open:hover{background:#713d2c08}
+.prayers-note{display:flex;align-items:flex-start;gap:.75rem;margin-block:2rem;padding:1.25rem 0;border-top:1px solid var(--line);max-width:52rem}
+.prayers-note>img{flex:none;margin-top:.2rem}
+.prayers-note p{font-size:.8125rem;color:var(--muted);line-height:1.8;margin:0}
+@media(max-width:48rem){.prayers-catalog{grid-template-columns:minmax(0,1fr)}.prayer-feature{padding:1.1rem;gap:.9rem}.prayer-entry{gap:.75rem}.prayer-entry>.icon-tile{width:2.75rem;height:2.75rem}.prayer-entry-timing{display:none}.prayers-section{margin-block:1.25rem}}
+/* Gợi ý còn chip phía sau: mờ dần ở mép phải và chip cuối không dính mép */
+.prayer-filter-chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent);padding-inline-end:2.5rem;scroll-snap-type:x proximity}
+.prayer-filter-chips .chip{flex:none;scroll-snap-align:start;min-height:44px}

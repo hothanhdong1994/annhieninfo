@@ -1,0 +1,22 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import guides from '../../data/practical-guides.json';
+import ShareActions from '../../components/ShareActions.astro';
+export function getStaticPaths(){return guides.map(guide=>({params:{id:guide.id},props:{guide}}))}
+const {guide}=Astro.props;
+const article={"@type":"Article",headline:guide.title,description:guide.description,inLanguage:'vi',datePublished:guide.updatedAt,dateModified:guide.updatedAt,author:{'@type':'Organization',name:'An Nhiên'},...(Astro.site?{mainEntityOfPage:new URL(`/huong-dan/${guide.id}/`,Astro.site).href}:{})};
+---
+<Layout title={guide.title} description={guide.description} structuredData={article}>
+ <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/huong-dan/">Hướng dẫn</a> / {guide.group}</nav>
+ <article class="practical-article">
+  <header class="page-heading"><p class="eyebrow">{guide.group}</p><h1>{guide.title}</h1><p>{guide.intro}</p><p class="source-note">An Nhiên biên soạn · Cập nhật <time datetime={guide.updatedAt}>{guide.updatedAt.split('-').reverse().join('/')}</time></p></header>
+  <a class="button guide-action" href={guide.tool.url}>{guide.tool.label} →</a>
+  <nav class="card guide-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol>{guide.sections.map((s,i)=><li><a href={`#phan-${i+1}`}>{s.heading}</a></li>)}<li><a href="#chuan-bi">Kiểm tra nhanh</a></li><li><a href="#giai-dap">Câu hỏi thường gặp</a></li></ol></nav>
+  <div class="card prose">{guide.sections.map((s,i)=><section id={`phan-${i+1}`}><h2>{s.heading}</h2>{s.paragraphs.map(p=><p>{p}</p>)}</section>)}</div>
+  <section class="card" id="chuan-bi"><h2>Kiểm tra nhanh</h2><ol>{guide.checklist.map(item=><li>{item}</li>)}</ol></section>
+  <section class="card" id="giai-dap"><h2>Câu hỏi thường gặp</h2>{guide.faqs.map(f=><details><summary>{f.question}</summary><p>{f.answer}</p></details>)}</section>
+  <aside class="card"><h2>Đọc tiếp và thực hiện</h2><ul>{guide.related.map(r=><li><a href={r.url}>{r.label}</a></li>)}</ul><h3>Căn cứ và phạm vi</h3><p class="source-note">Bài hướng dẫn do An Nhiên biên soạn theo chức năng hiện có. Nguồn dưới đây giúp đối chiếu quy tắc; không hàm ý tác giả nguồn đã thẩm định bài viết này.</p><ul>{guide.sources.map(s=><li><a href={s.url} {...s.url.startsWith('https:')?{target:'_blank',rel:'noopener noreferrer'}:{}}>{s.title}</a></li>)}</ul></aside>
+ <ShareActions title={guide.title} description={guide.description} />
+ </article>
+</Layout>
+<style>.practical-article{max-width:50rem;margin-inline:auto;min-width:0}.practical-article>.card{margin-block:1.5rem}.guide-action{margin-bottom:.5rem}.guide-toc h2{font-size:1.15rem}.practical-article li+li{margin-top:.65rem}.practical-article p{line-height:1.85}.practical-article section[id]{scroll-margin-top:7rem}.practical-article details{padding-block:.8rem}.practical-article summary{cursor:pointer;font-weight:600;line-height:1.6}.practical-article a{overflow-wrap:anywhere}.practical-article ul,.practical-article ol{padding-left:1.3rem}</style>

@@ -1,0 +1,43 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Quyền riêng tư và dữ liệu trên trình duyệt"
+  description="An Nhiên không cần tài khoản. Hồ sơ, ghi chú, dấu trang và hội thoại lưu trong trình duyệt; âm thanh cá nhân lưu IndexedDB. YouTube chỉ tải khi bạn bấm phát."
+>
+  <article class="card prose">
+    <h1>Quyền riêng tư</h1>
+    <p>
+      Website hiện không tạo tài khoản và chưa đồng bộ máy chủ. Tên, ngày sinh,
+      ngày đã lưu, hội thoại, dấu trang, yêu thích và tùy chỉnh lưu trong
+      localStorage của trình duyệt này. Bản thu bạn thêm lưu trong IndexedDB.
+      Tiến độ đánh dấu danh sách chuẩn bị Tết cũng lưu trong localStorage, tách
+      riêng theo từng lễ. Tên, địa chỉ và ngày lễ điền trên bản in Tết chỉ dùng
+      để tạo bản xem trước trong tab, không được website gửi lên máy chủ hay đưa
+      vào địa chỉ trang. Thông tin ngày giờ sinh để lập lá số chỉ lưu khi bạn
+      chọn ghi nhớ; có nút xóa và sao lưu riêng tại trang lá số. Bộ tải offline
+      dùng Cache Storage cho trang và tài nguyên tĩnh. Xóa bản tải offline không
+      xóa localStorage hoặc tệp âm thanh trong IndexedDB.
+    </p>
+    <h2>Dịch vụ bên ngoài</h2>
+    <p>
+      YouTube được tải khi bạn bấm phát video hoặc bài tụng có nguồn YouTube và
+      có thể xử lý dữ liệu theo chính sách Google. Mở nguồn tham khảo sẽ đưa bạn
+      đến website khác. Nhà cung cấp lưu trữ có thể ghi nhật ký truy cập kỹ
+      thuật theo chính sách riêng.
+    </p>
+    <h2>Kiểm soát của bạn</h2>
+    <p>
+      Bạn có thể sửa hồ sơ, bỏ lưu ngày, bỏ đánh dấu, xóa hội thoại hoặc xuất
+      bản sao lưu. Xóa dữ liệu website trong cài đặt trình duyệt sẽ xóa toàn bộ
+      dữ liệu cá nhân tại đây. Bản sao JSON không chứa tệp âm thanh.
+    </p>
+    <h2>Giới hạn web</h2>
+    <p>
+      Website không hứa nhắc việc khi bạn đóng trình duyệt. Với ngày đã lưu, bạn
+      có thể tải tệp .ics để thêm vào ứng dụng lịch và tự đặt nhắc tại đó. Chưa
+      cài quảng cáo hoặc công cụ phân tích hành vi trong phiên bản này.
+    </p>
+  </article>
+</Layout>

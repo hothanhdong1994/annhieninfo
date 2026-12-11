@@ -1,0 +1,64 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ShareActions from '../../components/ShareActions.astro';
+import { animals, branches, yearCanChi } from '../../lib/calendar';
+
+export function getStaticPaths() {
+  return [
+    { slug: 'ty', branch: 'Tý' }, { slug: 'suu', branch: 'Sửu' },
+    { slug: 'dan', branch: 'Dần' }, { slug: 'mao', branch: 'Mão' },
+    { slug: 'thin', branch: 'Thìn' }, { slug: 'ty-ran', branch: 'Tỵ' },
+    { slug: 'ngo', branch: 'Ngọ' }, { slug: 'mui', branch: 'Mùi' },
+    { slug: 'than', branch: 'Thân' }, { slug: 'dau', branch: 'Dậu' },
+    { slug: 'tuat', branch: 'Tuất' }, { slug: 'hoi', branch: 'Hợi' },
+  ].map((item) => ({ params: { animal: item.slug }, props: item }));
+}
+
+const { branch } = Astro.props;
+const index = branches.indexOf(branch);
+const animal = animals[index];
+const years = Array.from({ length: 17 }, (_, position) => 1900 + index - ((1900 + index - 4) % 12) + position * 12)
+  .filter((year) => year >= 1900 && year <= 2100);
+const triad = [index, (index + 4) % 12, (index + 8) % 12].map((item) => branches[item]);
+const harmony = branches[((1 - index) % 12 + 12) % 12];
+const opposition = branches[(index + 6) % 12];
+const title = 'Tuổi ' + branch + ' là những năm nào? Tra con giáp ' + animal;
+const description = 'Tra các năm tuổi ' + branch + ' (' + animal + '), can chi, tam hợp, lục hợp và đối xung theo quy ước truyền thống. Sinh đầu năm cần đối chiếu Tết âm lịch.';
+---
+
+<Layout title={title} description={description} page="zodiac">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/tuoi-con-giap/">Tuổi & 12 con giáp</a> / Tuổi {branch}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">TRA CỨU THEO NĂM SINH</p>
+    <h1>Tuổi {branch} · {animal}</h1>
+    <p>Những năm nào thuộc tuổi {branch}, và cần lưu ý gì khi tra theo năm sinh dương lịch?</p>
+  </header>
+  <section class="card stack">
+    <h2>Tuổi {branch} là những năm nào?</h2>
+    <p>Các năm dương lịch dưới đây có địa chi {branch} khi đã qua Tết Nguyên Đán. Can chi hiển thị theo chu kỳ 60 năm.</p>
+    <div class="chips" aria-label={'Các năm tuổi ' + branch}>
+      {years.map((year) => <span class="chip">{year} · {yearCanChi(year)}</span>)}
+    </div>
+    <p class="source-note">Nếu sinh trong khoảng đầu năm dương lịch, năm âm có thể vẫn là năm trước. Hãy nhập ngày sinh đầy đủ ở công cụ tra cứu để đối chiếu mốc Tết.</p>
+    <a class="button" href="/tuoi-con-giap/">Nhập ngày sinh để tra chính xác</a>
+  </section>
+  <ShareActions title={title} description={description} />
+  <section class="astrology-learning" aria-labelledby="relations-heading">
+    <div class="section-heading"><div><p class="eyebrow">QUY ƯỚC TRUYỀN THỐNG</p><h2 id="relations-heading">Quan hệ địa chi tuổi {branch}</h2></div></div>
+    <div class="astrology-reading-cards">
+      <article><h3>Tam hợp</h3><p>{triad.join(' – ')}. Đây là nhóm ba địa chi trong cách phân loại dân gian.</p></article>
+      <article><h3>Lục hợp</h3><p>{branch} và {harmony} theo cặp lục hợp truyền thống.</p></article>
+      <article><h3>Đối xung</h3><p>{branch} và {opposition} nằm ở vị trí xung đối trong vòng 12 chi.</p></article>
+    </div>
+  </section>
+  <section class="card stack">
+    <h2>Tra tuổi {branch} có xem được tử vi riêng không?</h2>
+    <p>Chỉ từ năm sinh, An Nhiên hiển thị thông tin chung: can chi, con giáp, ngũ hành nạp âm và các quan hệ địa chi. Lá số Tử Vi cá nhân cần ngày sinh, giờ sinh và giới tính theo quy ước an sao.</p>
+    <div class="row"><a class="button-secondary" href="/tu-vi/#tra-nhanh">Xem tổng quan theo năm sinh</a><a class="button-secondary" href="/tu-vi/#la-so">Lập lá số khi có ngày giờ sinh</a></div>
+  </section>
+  <section class="card stack">
+    <h2>Giới hạn và nguồn</h2>
+    <p>Con giáp và các nhóm tam hợp, lục hợp, xung chi là quy ước văn hóa truyền thống, không dùng để đánh giá tính cách, quyết định hôn nhân hay dự báo kết quả công việc.</p>
+    <p class="source-note">Can chi và nạp âm tra theo chu kỳ 60 năm từ <a href="https://github.com/6tail/lunar-typescript" target="_blank" rel="noopener noreferrer">lunar-typescript</a> (MIT); việc đổi ngày sinh Việt Nam dùng lịch UTC+7 của An Nhiên. <a href="/nguon-du-lieu/">Xem cách tính và nguồn dữ liệu</a>.</p>
+  </section>
+</Layout>

@@ -1,0 +1,53 @@
+{
+  "sourceTitle": "Tài liệu chính thức iztro · Diễn giải ngắn do An Nhiên biên tập",
+  "sourceUrl": "https://iztro.com/",
+  "reviewedAt": "2026-11-13",
+  "editorialNote": "Các mô tả giải thích tên gọi trong hệ ký hiệu truyền thống, không phải kết luận về người xem hoặc dự báo sự kiện. Giấy phép MIT của mã iztro không được gán thay cho các bài viết tài liệu.",
+  "sectionSources": {
+    "palaces": { "title": "iztro · Mười hai cung", "url": "https://iztro.com/learn/palace" },
+    "stars": { "title": "iztro · Mười bốn chính tinh", "url": "https://iztro.com/learn/major-star" },
+    "starSystem": { "title": "iztro · Phân nhóm sao và độ sáng", "url": "https://iztro.com/learn/star" },
+    "inputNotes": { "title": "Quy ước nhập liệu của An Nhiên và tài liệu iztro", "url": "https://iztro.com/posts/astrolabe" }
+  },
+  "palaces": [
+    { "name": "Mệnh", "title": "Bản thân", "description": "Chủ đề bản thân và cách nhìn về cuộc sống." },
+    { "name": "Huynh Đệ", "title": "Anh chị em", "description": "Chủ đề anh chị em và quan hệ ngang hàng." },
+    { "name": "Phu Thê", "title": "Quan hệ đôi lứa", "description": "Chủ đề hôn nhân và cách gắn bó đôi lứa." },
+    { "name": "Tử Nữ", "title": "Con cái", "description": "Chủ đề con cái và sự tiếp nối thế hệ." },
+    { "name": "Tài Bạch", "title": "Nguồn lực", "description": "Chủ đề tiền bạc và cách sử dụng nguồn lực." },
+    { "name": "Tật Ách", "title": "Thân và tâm", "description": "Chủ đề thân thể, không dùng để chẩn đoán bệnh." },
+    { "name": "Thiên Di", "title": "Bên ngoài", "description": "Chủ đề môi trường bên ngoài và sự giao tiếp." },
+    { "name": "Nô Bộc", "title": "Bạn bè", "description": "Chủ đề bạn bè, cộng sự và quan hệ xã hội." },
+    { "name": "Quan Lộc", "title": "Công việc", "description": "Chủ đề công việc và vai trò trong tập thể." },
+    { "name": "Điền Trạch", "title": "Nơi ở", "description": "Chủ đề nhà cửa và không gian sinh hoạt." },
+    { "name": "Phúc Đức", "title": "Đời sống tinh thần", "description": "Chủ đề tinh thần và những điều đem lại niềm vui." },
+    { "name": "Phụ Mẫu", "title": "Cha mẹ", "description": "Chủ đề cha mẹ và quan hệ với thế hệ trước." }
+  ],
+  "stars": [
+    { "name": "Tử Vi", "description": "Biểu tượng điều phối, tổ chức và tầm nhìn chung." },
+    { "name": "Thiên Cơ", "description": "Biểu tượng suy tính, linh hoạt và tìm cách giải quyết." },
+    { "name": "Thái Dương", "description": "Biểu tượng ánh sáng, sự thể hiện và cho đi." },
+    { "name": "Vũ Khúc", "description": "Biểu tượng thực tế, nguyên tắc và quản lý nguồn lực." },
+    { "name": "Thiên Đồng", "description": "Biểu tượng hòa dịu, sự thoải mái và thích nghi." },
+    { "name": "Liêm Trinh", "description": "Biểu tượng khuôn phép, ranh giới và sự tự chủ." },
+    { "name": "Thiên Phủ", "description": "Biểu tượng gìn giữ, tích lũy và sự ổn định." },
+    { "name": "Thái Âm", "description": "Biểu tượng nội tâm, sự tinh tế và chăm sóc." },
+    { "name": "Tham Lang", "description": "Biểu tượng ham tìm hiểu, giao tiếp và sở thích." },
+    { "name": "Cự Môn", "description": "Biểu tượng lời nói, đặt câu hỏi và tranh luận." },
+    { "name": "Thiên Tướng", "description": "Biểu tượng hỗ trợ, phối hợp và giữ sự cân bằng." },
+    { "name": "Thiên Lương", "description": "Biểu tượng che chở, nguyên tắc và sự từng trải." },
+    { "name": "Thất Sát", "description": "Biểu tượng quyết liệt, độc lập và hành động." },
+    { "name": "Phá Quân", "description": "Biểu tượng đổi thay, phá khuôn và làm lại." }
+  ],
+  "inputNotes": [
+    "Nhập ngày dương lịch và giờ trên đồng hồ tại Việt Nam, UTC+7. Công cụ hiện chưa hiệu chỉnh giờ mặt trời hoặc múi giờ lịch sử.",
+    "Nếu không rõ giờ sinh, hãy tìm lại giấy tờ hoặc hỏi người thân; không chọn một giờ đoán rồi coi đó là lá số của mình. Bạn vẫn có thể đọc phần giải thích và tra tuổi theo ngày sinh.",
+    "Giới tính ở đây là đầu vào của quy tắc an sao mà thư viện hỗ trợ, không dùng để đánh giá bản dạng hoặc vai trò của bạn.",
+    "Với tháng nhuận, chọn rõ giữ số tháng hoặc chia nửa tháng. Công cụ kiểm tra ngày âm Việt; nếu thư viện không biểu diễn được ngày tương ứng, sẽ báo chưa hỗ trợ thay vì tự đổi ngày.",
+    "Giờ Tý muộn 23:00–23:59 có hai lựa chọn giữ ngày hoặc chuyển ngày kế. Hãy giữ cùng quy ước khi đối chiếu hai lá số.",
+    "Vô chính diệu nghĩa là cung không có chính tinh tại chỗ; không có nghĩa là cung bị thiếu dữ liệu hay mặc định xấu.",
+    "Miếu, Vượng, Đắc, Lợi, Bình, Bất, Hãm là nhãn độ sáng trong hệ an sao. Tứ hóa là các nhãn Lộc, Quyền, Khoa, Kỵ theo can năm; không phải điểm thành bại.",
+    "Đại hạn và tiểu hạn là mốc tuổi trong hệ tính, không phải thời gian sống còn lại. Không dùng chúng thay tư vấn y tế, tài chính hoặc quyết định quan hệ.",
+    "Thông tin sinh mặc định chỉ dùng để tính trên trang. Chỉ lưu khi bạn chọn ghi nhớ; dữ liệu ở trình duyệt này, chưa đồng bộ giữa thiết bị."
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "source": "lunar-typescript 1.8.7 · LunarUtil.JIA_ZI / NAYIN",
+  "sourceUrl": "https://github.com/6tail/lunar-typescript",
+  "license": "MIT",
+  "licenseUrl": "/licenses/lunar-typescript.txt",
+  "cycleStartsAt": 1984,
+  "values": [
+    {
+      "sourceName": "海中金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "海中金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "炉中火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "炉中火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "大林木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "大林木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "路旁土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "路旁土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "剑锋金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "剑锋金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "山头火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "山头火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "涧下水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "涧下水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "城头土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "城头土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "白蜡金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "白蜡金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "杨柳木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "杨柳木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "泉中水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "泉中水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "屋上土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "屋上土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "霹雳火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "霹雳火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "松柏木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "松柏木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "长流水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "长流水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "沙中金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "沙中金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "山下火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "山下火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "平地木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "平地木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "壁上土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "壁上土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "金箔金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "金箔金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "覆灯火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "覆灯火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "天河水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "天河水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "大驿土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "大驿土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "钗钏金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "钗钏金",
+      "element": "Kim"
+    },
+    {
+      "sourceName": "桑柘木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "桑柘木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "大溪水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "大溪水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "沙中土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "沙中土",
+      "element": "Thổ"
+    },
+    {
+      "sourceName": "天上火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "天上火",
+      "element": "Hỏa"
+    },
+    {
+      "sourceName": "石榴木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "石榴木",
+      "element": "Mộc"
+    },
+    {
+      "sourceName": "大海水",
+      "element": "Thủy"
+    },
+    {
+      "sourceName": "大海水",
+      "element": "Thủy"
+    }
+  ]
+}

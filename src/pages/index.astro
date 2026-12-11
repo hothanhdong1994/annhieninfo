@@ -1,0 +1,109 @@
+---
+import Layout from "../layouts/Layout.astro";
+import DateCard from "../components/DateCard.astro";
+import Activities from "../components/Activities.astro";
+import { todayVietnam } from "../lib/calendar";
+import book from "../data/phap-cu.json";
+import UpcomingEvents from "../components/UpcomingEvents.astro";
+import "../styles/page-layouts.css";
+const today = todayVietnam();
+const currentYear = Number(today.slice(0, 4));
+const chapter = book.chapters[0];
+const verse = chapter.segments
+  .filter((s) => s.id.startsWith("dhp1:") && !s.id.includes(":0"))
+  .map((s) => s.text)
+  .join("\n");
+---
+
+<Layout
+  title={"Lịch Âm Hôm Nay " + currentYear + " – Lịch Vạn Niên, Ngày Tốt"}
+  description="Tra cứu lịch âm dương hôm nay, ngày tốt xấu, giờ hoàng đạo, ngày lễ và tử vi. Xem lịch Việt Nam chính xác theo múi giờ UTC+7."
+  page="home"
+>
+  <div class="page-heading home-board-heading">
+    <span class="approved-header-art approved-header-lotus" aria-hidden="true"></span>
+    <h1>Lịch Âm Hôm Nay – Lịch Vạn Niên Việt Nam</h1>
+    <p data-greeting>Tra ngày âm, giờ hoàng đạo và những việc cần ghi nhớ theo lịch Việt UTC+7.</p>
+  </div>
+  <div class="home-grid home-flow-layout">
+    <div class="main-column stack">
+      <DateCard date={today} />
+      <Activities date={today} />
+      <div class="quick-grid">
+        {[
+          ["/lich-viet/", "calendar", "Xem lịch"],
+          ["/kinh-phat/", "buddha", "Kinh Phật"],
+          ["/van-khan/", "book", "Văn khấn"],
+          ["/ngay-tot/", "goodDay", "Ngày tốt"],
+        ].map(([href, icon, text]) => (
+          <a class="feature-link" href={href}>
+            <img
+              src={`/assets/icons/${icon}.svg`}
+              alt=""
+              width="34"
+              height="34"
+            />
+            <strong>{text}</strong>
+          </a>
+        ))}
+      </div>
+      <section class="card quote-card" data-quote>
+        <p class="eyebrow">Đọc mỗi ngày</p>
+        <h2>Kinh Pháp Cú</h2>
+        <blockquote style="white-space:pre-line">{verse}</blockquote>
+        <a href={`/kinh-phat/${chapter.id}/`}>Kinh Pháp Cú · {chapter.title}</a>
+        <small>Dịch: {book.translator}</small>
+      </section>
+      <section class="home-culture" aria-labelledby="home-culture-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Hiểu từng cung, đọc từng sao</p>
+            <h2 id="home-culture-heading">Khám phá tử vi</h2>
+          </div>
+          <a href="/tu-vi/">Lập lá số →</a>
+        </div>
+        <div class="article-grid">
+          {[
+            {url:'/tu-vi/',icon:'star',title:'Lá số của bạn',summary:'Nhập ngày giờ sinh, xem đủ 12 cung và các sao.'},
+            {url:'/tu-vi/#cach-doc',icon:'book',title:'Bắt đầu đọc lá số',summary:'Hướng dẫn dễ hiểu, dành cho người mới.'},
+            {url:'/tu-vi/#chinh-tinh',icon:'lotus',title:'14 chính tinh',summary:'Tìm hiểu các biểu tượng và chú giải có nguồn.'},
+          ].map(item=><a class="card article-card" href={item.url}><img src={`/assets/icons/${item.icon}.svg`} alt="" width="24" height="24" /><h3>{item.title}</h3><p>{item.summary}</p><span>Tìm hiểu →</span></a>)}
+        </div>
+      </section>
+      <UpcomingEvents />
+    </div>
+    <aside class="side-column stack" aria-label="Nội dung trong ngày">
+      <section class="card">
+        <p class="eyebrow">CHUẨN BỊ TẾT</p>
+        <h2>Tất niên & những ngày Tết</h2>
+        <p>Mâm cúng cần gì? Điền thông tin và in lời khấn để dùng tại nhà.</p>
+        <a href="/tet/">Xem hướng dẫn và bản in →</a>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow">NĂM ĐINH MÙI 2027</p>
+        <h2>Tết 2027 & tử vi 12 con giáp</h2>
+        <p>Mùng 1 Tết là ngày nào? Tuổi nào phạm Thái Tuế, tam tai?</p>
+        <a href="/tet-2027/">Lịch Tết 2027 →</a><br />
+        <a href="/tu-vi-2027/">Tử vi 2027 theo tuổi →</a>
+      </section>
+
+      <section class="card">
+        <h2>Cần tìm điều gì?</h2>
+        <p>Hỏi lịch âm, tuổi và phong tục từ dữ liệu trong máy.</p>
+        <a class="button" href="/tro-ly/">
+          Trò chuyện với An Nhiên
+        </a>
+      </section>
+    </aside>
+  </div>
+  <p class="source-note">
+    Lịch Việt UTC+7 · Tra cứu 1900–2100 · Dữ liệu và nguồn được công khai.
+  </p>
+  <noscript>
+    <p class="source-note">
+      Mốc lịch trên trang này: {today}. Bật JavaScript để tự cập nhật ngày hiện
+      tại.
+    </p>
+  </noscript>
+</Layout>

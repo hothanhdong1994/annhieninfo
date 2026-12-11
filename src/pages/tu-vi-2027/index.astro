@@ -1,0 +1,80 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import { branches, animals } from "../../lib/calendar";
+import { TARGET_YEAR, zodiacSlugs, relationsToYear, isThaiTue, isTamTai, yearBranchIndex, elementOfYear } from "../../lib/nam-moi";
+
+const yb = yearBranchIndex();
+const yearName = "Đinh " + branches[yb];
+const rows = zodiacSlugs.map((slug, i) => {
+  const relations = relationsToYear(i, yb);
+  return { slug, i, relations, thaiTue: isThaiTue(relations), tamTai: isTamTai(i, yb) };
+});
+const thaiTueList = rows.filter((r) => r.thaiTue).map((r) => branches[r.i]);
+const tamTaiList = rows.filter((r) => r.tamTai).map((r) => branches[r.i]);
+const title = `Tử vi ${TARGET_YEAR} ${yearName} 12 con giáp: tuổi phạm Thái Tuế, tam tai`;
+const description = `Năm ${TARGET_YEAR} là năm ${yearName}, tuổi phạm Thái Tuế gồm ${thaiTueList.join(", ")}; tam tai gồm ${tamTaiList.join(", ")}. Xem từng con giáp, bảng tuổi mụ và Kim Lâu.`;
+const faq = [
+  { q: `Năm ${TARGET_YEAR} là năm con gì?`, a: `Năm ${TARGET_YEAR} là năm ${yearName}, con giáp ${animals[yb]}, mệnh ${elementOfYear(TARGET_YEAR)} (nạp âm Thiên Hà Thủy).` },
+  { q: `Tuổi nào phạm Thái Tuế năm ${TARGET_YEAR}?`, a: `Theo quy ước dân gian gồm ${thaiTueList.join(", ")}: trị, xung, hình, hại, phá với chi ${branches[yb]} của năm.` },
+  { q: `Tuổi nào bị tam tai năm ${TARGET_YEAR}?`, a: `Các tuổi ${tamTaiList.join(", ")} thuộc nhóm tam tai năm ${yearName}, theo cách tính theo nhóm tam hợp.` },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="zodiac" structuredData={structuredData} shareImagePath="/assets/social/cards/tu-vi-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Tử vi {TARGET_YEAR}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">NĂM {yearName.toUpperCase()} · {TARGET_YEAR}</p>
+    <h1>Tử vi {TARGET_YEAR} cho 12 con giáp</h1>
+    <p>Năm {yearName}: tuổi nào phạm Thái Tuế, tuổi nào tam tai, và bảng tuổi mụ theo năm sinh. Mỗi con giáp có một trang riêng.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Tổng quan năm {yearName}</h2>
+    <p>Năm {TARGET_YEAR} là năm <strong>{yearName}</strong>, con giáp {animals[yb]}, mệnh {elementOfYear(TARGET_YEAR)} (Thiên Hà Thủy). <a href="/tet-2027/">Xem lịch Tết {TARGET_YEAR}</a>.</p>
+    <p><strong>Tuổi phạm Thái Tuế:</strong> {thaiTueList.join(", ")}.<br /><strong>Tuổi tam tai:</strong> {tamTaiList.join(", ")}.</p>
+    <p class="source-note">Đây là quy ước văn hóa dân gian, không phải dự báo chắc chắn về công việc, tiền bạc hay hôn nhân.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Chọn tuổi của bạn</h2>
+    <div class="nm-grid">
+      {rows.map((r) => (
+        <a href={`/tu-vi-2027/${r.slug}/`}>
+          <strong>Tuổi {branches[r.i]}</strong>
+          <span>{animals[r.i]} · {r.thaiTue ? "Phạm Thái Tuế" : "Không phạm Thái Tuế"}{r.tamTai ? " · Tam tai" : ""}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="card stack">
+    <h2>Bảng quan hệ 12 con giáp với năm {yearName}</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Tuổi</th><th>Quan hệ với năm</th><th>Tam tai</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <td><a href={`/tu-vi-2027/${r.slug}/`}>{branches[r.i]}</a></td>
+              <td>{r.relations.length ? r.relations.map((x) => x.label).join(", ") : "Bình thường"}</td>
+              <td>{r.tamTai ? "Có" : "Không"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

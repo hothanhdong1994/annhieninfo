@@ -1,0 +1,11 @@
+import { chromium } from '@playwright/test';
+const browser=await chromium.launch({executablePath:'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:390,height:844}});
+await page.goto('http://127.0.0.1:8888/video/');
+await page.locator('#video-play').click();
+await page.waitForTimeout(10000);
+const frames=page.frames().filter(frame=>frame.url().includes('youtube-nocookie.com/embed/'));
+const result={checkedAt:new Date().toISOString(),frameCount:frames.length,url:frames[0]?.url(),playerText:frames[0]?await frames[0].locator('body').innerText({timeout:10000}).then(text=>text.slice(0,1200)).catch(error=>`Unable to inspect player: ${error.message}`):'No frame'};
+console.log(JSON.stringify(result,null,2));
+await page.screenshot({path:'artifacts/live-youtube.png'});
+await browser.close();

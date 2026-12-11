@@ -1,0 +1,14 @@
+.nm-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.nm-table { width: 100%; border-collapse: collapse; min-width: 28rem; font-size: 1rem; }
+.nm-table th, .nm-table td { padding: 0.7rem 0.6rem; text-align: left; border-bottom: 1px solid var(--line); }
+.nm-table th { font-weight: 700; }
+.nm-badge { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 999px; background: #f1e6d5; color: #713d2c; font-weight: 700; font-size: 0.95rem; margin: 0.15rem 0.3rem 0.15rem 0; }
+.nm-badge.warn { background: #f6dccf; }
+.nm-badge.good { background: #e0ead6; color: #3f5a2e; }
+.nm-faq details { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+.nm-faq summary { font-weight: 700; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.nm-faq p { margin-top: 0.5rem; }
+.nm-grid { display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+.nm-grid a { display: block; padding: 1rem; border: 1px solid var(--line); border-radius: 16px; text-decoration: none; min-height: 44px; }
+.nm-grid a strong { display: block; font-size: 1.15rem; }
+.nm-grid a span { font-size: 0.95rem; }

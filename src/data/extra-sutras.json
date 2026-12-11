@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "books": [],
+  "externalReferences": [
+    {
+      "id": "snp1.8",
+      "title": "Kinh Lòng Từ",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Mettasutta",
+      "editorialKeywords": [
+        "từ bi",
+        "metta"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/snp1.8/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/snp1.8/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "0167973078c337198b93c502ee6862c09506ddb184671f5e310ead720c7e7bc1",
+      "sourceHtmlSha256": "fd93f61c76c012f3952772da4cc176636085e9429b5d48fde7cb727a613ace6e",
+      "paragraphCount": 12,
+      "footerNotice": "Translated by Thích Minh Châu . Prepared for SuttaCentral by Ven. Vimala .",
+      "rightsFlags": []
+    },
+    {
+      "id": "kp6",
+      "title": "Kinh Châu Báu",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Ratanasutta",
+      "editorialKeywords": [
+        "ratana",
+        "tam bảo"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/kp6/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/kp6/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "f9236d3093515482c044d1a1f012c33aca1818e316667d27245daf6af2b2bf45",
+      "sourceHtmlSha256": "dad4047e3dbd31f4ef5ed4524ee08c7081cceef35eef999bea701180b48aafe3",
+      "paragraphCount": 19,
+      "footerNotice": "Translated by Thích Minh Châu . Prepared for SuttaCentral by Ven. Vimala .",
+      "rightsFlags": []
+    },
+    {
+      "id": "snp2.4",
+      "title": "Kinh Ðiềm Lành",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Maṅgalasutta",
+      "editorialKeywords": [
+        "hạnh phúc",
+        "mangala"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/snp2.4/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/snp2.4/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "28711d84961ad280a937fade166695f57529657227dc302c66ddfad61b7c0fc8",
+      "sourceHtmlSha256": "4d82d0fef371cf457b25d00fbd0c5f1623cf6e6a180de21e5c80db23961fc10e",
+      "paragraphCount": 16,
+      "footerNotice": "Translated by Thích Minh Châu . Prepared for SuttaCentral by Ven. Vimala .",
+      "rightsFlags": []
+    },
+    {
+      "id": "sn56.11",
+      "title": "Như Lai Thuyết (1)",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Dhammacakkappavattanasutta",
+      "editorialKeywords": [
+        "chuyển pháp luân",
+        "dhammacakkappavattana"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/sn56.11/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/sn56.11/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "cc63aa4c581d9dcbbe00e52ea65adb2aa02d357f244d7048ea0bb6a98b156edb",
+      "sourceHtmlSha256": "8784ae2d3abfcda10b4f48665b98112711f2b0eef1a13882050570f4089f8750",
+      "paragraphCount": 25,
+      "footerNotice": "Bộ kinh đã được Hòa thượng Thích Minh Châu dịch sang Việt ngữ và Thiền viện Vạn Hạnh phát hành trong đầu thập niên 1980 . Sau đó, trong chương trình phiên dịch và ấn hành Ðại tạng kinh Việt Nam, bộ kinh được tái bản năm 1993 và có số thứ tự từ 12 đến 16. Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "sn22.59",
+      "title": "Năm Vị (Vô ngã tưởng)",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Anattalakkhaṇasutta",
+      "editorialKeywords": [
+        "vô ngã tướng",
+        "anattalakkhana"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/sn22.59/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/sn22.59/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "955d28204189b17e9e43fcd54b85003a3a48087b933c8629ed2e436b91009945",
+      "sourceHtmlSha256": "7bf0c6f53894e99f20a24b38f05219a59e54d5686ff6beef299ded958786334f",
+      "paragraphCount": 33,
+      "footerNotice": "Bộ kinh đã được Hòa thượng Thích Minh Châu dịch sang Việt ngữ và Thiền viện Vạn Hạnh phát hành trong đầu thập niên 1980 . Sau đó, trong chương trình phiên dịch và ấn hành Ðại tạng kinh Việt Nam, bộ kinh được tái bản năm 1993 và có số thứ tự từ 12 đến 16. Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "mn10",
+      "title": "Kinh Niệm xứ",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Satipaṭṭhānasutta",
+      "editorialKeywords": [
+        "tứ niệm xứ",
+        "satipatthana"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/mn10/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/mn10/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "53861b9918399e75e0718641298de3471b57daf68d9118856cfc339a515e4e72",
+      "sourceHtmlSha256": "7d6189d8df0f544e8ead17aa6e92a9d5b58db80420b6fa94089bca3587d683ae",
+      "paragraphCount": 47,
+      "footerNotice": "Hòa thượng Thích Minh Châu dịch Việt Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử. (Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995). Hiệu đính: 24–08-2003 Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "dn31",
+      "title": "Kinh Giáo thọ Thi-ca-la-việt",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Siṅgālasutta",
+      "editorialKeywords": [
+        "thi ca la việt",
+        "sigalovada",
+        "gia đình"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/dn31/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/dn31/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "2f15cfb00fb9556b90631066a36555f8649a9c319d14b0c3713907997fe2cfbc",
+      "sourceHtmlSha256": "bda4c8f2aa28a882477e9b6d8a006db436c2c9a8d48550f88baf3be2725c40ea",
+      "paragraphCount": 66,
+      "footerNotice": "Hòa thượng Thích Minh Châu dịch Việt [ Xem bản dịch Anh ngữ ] Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử. (Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Long Discourses of the Buddha”, Maurice Walshe dịch, 1987). Hiệu đính: 16–06–2007 Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "mn131",
+      "title": "Kinh Nhất dạ hiền giả",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Bhaddekarattasutta",
+      "editorialKeywords": [
+        "nhất dạ hiền giả",
+        "baddhekaratta"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/mn131/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/mn131/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "690164f3bfd9eb4510b2d0ebad199195bdd01d4dab9878bb950770f2734dd473",
+      "sourceHtmlSha256": "055f6ccad9d5d7d146c63a0838ae23fb23d88fe51d5b06ff6a6b526a26bd51d1",
+      "paragraphCount": 18,
+      "footerNotice": "Hòa thượng Thích Minh Châu dịch Việt Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử. (Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995). 15–07–2004 Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "mn118",
+      "title": "Kinh Nhập tức, Xuất tức niệm\n(Kinh Quán niệm hơi thở)",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Ānāpānassatisutta",
+      "editorialKeywords": [
+        "hơi thở",
+        "anapanasati"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/mn118/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/mn118/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "015185a47b7aa991f12aa8a3a6406c9e5b2879d19c1cb9c6fe6cbcee83ce61f9",
+      "sourceHtmlSha256": "c917c98ff092080cd4a736907874ae80332d2399bc801bb17b13027df78f6782",
+      "paragraphCount": 47,
+      "footerNotice": "Hòa thượng Thích Minh Châu dịch Việt Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử. (Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995). 10–03–2005 Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    },
+    {
+      "id": "mn61",
+      "title": "Kinh Giáo giới La-hầu-la ở rừng Āmala",
+      "translator": "Thích Minh Châu",
+      "originalTitle": "Ambalaṭṭhikarāhulovādasutta",
+      "editorialKeywords": [
+        "la hầu la",
+        "ambalatthika rahulovada"
+      ],
+      "language": "vi",
+      "source": "SuttaCentral",
+      "sourceUrl": "https://suttacentral.net/mn61/vi/minh_chau",
+      "apiUrl": "https://suttacentral.net/api/suttas/mn61/minh_chau?lang=vi",
+      "rightsStatus": "unverified-redistribution",
+      "availableOffline": false,
+      "readingMode": "external-source",
+      "apiSha256": "7e2e66ec16cc5c58484aa4afbc0e10fb3439294622de26aa18ba46fe748d82c3",
+      "sourceHtmlSha256": "9ae5ecd84d07946d026b55b32d4c887291a6bcaf41f5756ebaf45fdd3414f780",
+      "paragraphCount": 38,
+      "footerNotice": "Hòa thượng Thích Minh Châu dịch Việt Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử. (Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995). Hiệu đính: 16–06-2004 Prepared for SuttaCentral by Blake Walsh .",
+      "rightsFlags": []
+    }
+  ],
+  "notice": "Các liên kết mở bản dịch tiếng Việt tại SuttaCentral. Chưa sao chép toàn văn hoặc gán CC0 cho các bản legacy chưa xác minh quyền phân phối. Kinh Pháp Cú CC0 đang được đóng gói riêng.",
+  "audit": {
+    "checkedAt": "2026-11-12T09:47:03.202019+00:00",
+    "policyUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/en/site/licensing_root-en-site.json",
+    "policySha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187",
+    "publicationMetadataUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/_publication.json",
+    "publicationMetadataSha256": "e904dc46eb1e99b3981af2cb8b71d5335713f38dc5a4a1bd8c97eaf398b4ddf1",
+    "legacyMaterialRequiresIndividualRightsReview": true,
+    "vietnamesePublicationRecords": [
+      {
+        "publicationId": "scpub43",
+        "textUid": "dhp",
+        "authorUid": "phantuananh",
+        "authorName": "Bhikkhu Thích Minh Châu",
+        "sourceUrl": "https://github.com/suttacentral/bilara-data/tree/published/translation/vi/phantuananh/sutta/kn/dhp",
+        "published": true,
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "candidateCount": 10,
+    "verifiedExternalReferenceCount": 10,
+    "redistributionApprovedBookCount": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-11-12T09:47:03.202019+00:00",
+  "policyUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/en/site/licensing_root-en-site.json",
+  "policySha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187",
+  "publicationMetadataUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/_publication.json",
+  "publicationMetadataSha256": "e904dc46eb1e99b3981af2cb8b71d5335713f38dc5a4a1bd8c97eaf398b4ddf1",
+  "legacyMaterialRequiresIndividualRightsReview": true,
+  "vietnamesePublicationRecords": [
+    {
+      "publicationId": "scpub43",
+      "textUid": "dhp",
+      "authorUid": "phantuananh",
+      "authorName": "Bhikkhu Thích Minh Châu",
+      "sourceUrl": "https://github.com/suttacentral/bilara-data/tree/published/translation/vi/phantuananh/sutta/kn/dhp",
+      "published": true,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "candidateCount": 10,
+  "verifiedExternalReferenceCount": 10,
+  "redistributionApprovedBookCount": 0,
+  "errors": []
+}

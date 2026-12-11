@@ -1,0 +1,18 @@
+---
+import Layout from '../layouts/Layout.astro';
+import verified from '../data/verified-sutras.json';
+interface Props {id:string}
+const entry=verified.books.find(b=>b.id===Astro.props.id)!;
+---
+<Layout title={`${entry.title} · Bản đọc tiếng Việt`} description={`${entry.description} Bản dịch cộng đồng Wikisource tiếng Việt, ghi rõ nguồn và giấy phép CC BY-SA 4.0.`} page="verified-reader">
+ <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/kinh-phat/">Kinh Phật</a> / {entry.title}</nav>
+ <article class="reader card verified-reader" data-sutra-reading={entry.id}>
+  <p class="eyebrow">Đọc kinh · Bản dịch cộng đồng</p><h1>{entry.title}</h1>
+  <p class="source-note">{entry.translator} · {entry.license}</p>
+  <div class="row reader-tools"><label class="field">Cỡ chữ khi đọc<input type="range" id="verified-reader-size" min="16" max="32" step="1" value="20" disabled /></label><button type="button" class="button-secondary" data-bookmark={`sutra-${entry.id}`} data-bookmark-kind="sutra" aria-pressed="false">Đánh dấu kinh</button><a class="button-secondary" href={`/data/sutras/${entry.id}.txt`} download>Tải bản văn</a></div>
+  <details class="source-disclosure"><summary>Bản dịch và nguồn văn bản</summary><p class="source-note">{entry.rightsNote}</p><p class="source-note">Giữ nguyên nội dung và thứ tự đoạn của phần kinh tại phiên bản được dẫn; phụ lục và chú giải ngoài kinh không đưa vào bản đọc. Đây là bản dịch cộng đồng, không gắn tên một vị dịch giả khác hoặc tuyên bố đã được chuyên gia hiệu đính.</p><p class="source-note"><a href={entry.revisionUrl} target="_blank" rel="noopener noreferrer">Đối chiếu phiên bản nguồn ↗</a> · <a href={entry.historyUrl} target="_blank" rel="noopener noreferrer">Lịch sử và người đóng góp</a> · <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a></p></details>
+  <div class="reader-text">{entry.paragraphs.map((text,i)=><p class="sutra-paragraph" id={`doan-${i+1}`}>{text}</p>)}</div>
+  <footer class="reader-attribution"><p>Ghi công: {entry.translator} · {entry.title}.</p><p><a href={entry.revisionUrl} target="_blank" rel="noopener noreferrer">Wikisource, phiên bản nguồn</a> · <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a>. Kinh văn không sửa đổi; chỉ chuyển cách trình bày và tách khỏi phụ lục nguồn.</p></footer>
+  <div class="row"><a class="button-secondary" href="/kinh-phat/">← Thư viện kinh</a><a class="button-secondary" href="/nghe-kinh/">Nghe tụng và tiếng mõ →</a></div>
+ </article>
+</Layout>

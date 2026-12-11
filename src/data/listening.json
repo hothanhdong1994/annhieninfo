@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-12",
+  "sounds": [
+    {
+      "id": "mokugyo",
+      "title": "Tiếng mõ mộc",
+      "src": "/assets/audio/mokugyo-jonopodmore-607215.mp3",
+      "creator": "jonopodmore",
+      "sourceUrl": "https://freesound.org/people/jonopodmore/sounds/607215/",
+      "downloadUrl": "https://cdn.freesound.org/previews/607/607215_541139-hq.mp3",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "1d9ff75843635b1d5cc1b3e446e6e350eaa65faa33a2423dbd42bd5e75124cc9",
+      "description": "Mẫu mõ gỗ Mokugyo thu tại Nhật Bản, phát lặp. Không có lời tụng."
+    }
+  ],
+  "chants": [
+    {
+      "id": "quy-nguyen",
+      "youtubeId": "xFmodE79fU4",
+      "title": "Quy Nguyện",
+      "performer": "TT. Thích Tịnh Quang",
+      "channel": "Làng Mai Official",
+      "sourceUrl": "https://langmai.org/phat-duong/tung-kinh/tung-kinh/"
+    },
+    {
+      "id": "sam-nguyen",
+      "youtubeId": "CZs4z2thrh4",
+      "title": "Sám Nguyện",
+      "performer": "TT. Thích Tịnh Quang",
+      "channel": "Làng Mai Official",
+      "sourceUrl": "https://langmai.org/phat-duong/tung-kinh/tung-kinh/"
+    },
+    {
+      "id": "huong-ve-kinh-lay",
+      "youtubeId": "EijOdUi8erk",
+      "title": "Hướng Về Kính Lạy",
+      "performer": "TT. Thích Tịnh Quang",
+      "channel": "Làng Mai Official",
+      "sourceUrl": "https://langmai.org/phat-duong/tung-kinh/tung-kinh/"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "vietnam-temple-578511",
+      "title": "Tiếng tụng tại chùa ở miền Nam",
+      "src": "/assets/audio/library/vietnam-temple-kevin-luce-578511.mp3",
+      "creator": "Kevin Luce (kevp888)",
+      "sourceUrl": "https://freesound.org/people/kevp888/sounds/578511/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadUrl": "https://cdn.freesound.org/previews/578/578511_9034501-hq.mp3",
+      "sha256": "923ce151a89210872db21eb1e511d6548b41bbf0c72e38d9e895497491fb0fdd",
+      "bytes": 10283893,
+      "durationSeconds": 440.077,
+      "description": "Bản thu hiện trường tháng 10/2008: tiếng tụng, mõ, chuông và người cùng cầu nguyện; có âm thanh đường phố. Không xác định tên bài kinh, không phải bản thu phòng thu.",
+      "changes": "Bản MP3 preview do Freesound cung cấp, giữ nguyên không cắt ghép.",
+      "reviewedAt": "2026-11-13"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+---
+import { solarToLunar, todayVietnam } from "../lib/calendar";
+const { date = todayVietnam() } = Astro.props;
+const e = solarToLunar(date)!;
+---
+
+<section
+  class="card calendar-card"
+  data-date-card
+  data-date={date}
+  aria-label="Lịch âm dương"
+>
+  <img
+    class="calendar-frame"
+    src="/assets/icons/calendarFrame.svg"
+    alt=""
+    aria-hidden="true"
+  />
+  <div class="calendar-solar">
+    <strong data-field="weekday">{e.weekday}</strong>
+    <span class="calendar-number" data-field="day">
+      {e.day}
+    </span>
+    <strong data-field="solarMonth">
+      Tháng {e.month}, {e.year}
+    </strong>
+    <small>Dương lịch</small>
+  </div>
+  <div class="calendar-lunar">
+    <strong data-field="lunarDay">Ngày {e.lunarDay}</strong>
+    <span data-field="lunarMonth">
+      Tháng {e.lunarMonth}
+      {e.leap ? " nhuận" : ""}, {e.yearName}
+    </span>
+    <span class="muted" data-field="dayCanChi">
+      Ngày {e.dayCanChi}
+    </span>
+    <img src="/assets/icons/goldenDragon.svg" alt="" width="42" height="42" />
+  </div>
+</section>

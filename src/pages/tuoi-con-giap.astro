@@ -1,0 +1,66 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { branches, animals, todayVietnam } from "../lib/calendar";
+---
+
+<Layout
+  title="Tra cứu tuổi và 12 con giáp theo ngày sinh"
+  description="Tra tuổi con giáp và can chi theo ngày sinh dương lịch, tính đúng năm âm cho người sinh trước Tết. Tìm hiểu tam hợp, lục hợp và đối xung theo truyền thống."
+  page="zodiac"
+>
+  <div class="page-heading">
+    <p class="eyebrow">TUỔI & VĂN HÓA</p>
+    <h1>Tuổi & 12 con giáp</h1>
+    <p>
+      Con giáp theo năm âm lịch đổi vào Tết, không đổi vào ngày 1 tháng Một
+      dương lịch.
+    </p>
+  </div>
+  <p><a class="button-secondary" href="/tu-vi/">Lập lá số Tử Vi · 12 cung, giờ sinh →</a></p>
+  <form id="zodiac-form" class="card row">
+    <label class="field">
+      Ngày sinh dương lịch
+      <input
+        name="birthday"
+        type="date"
+        required
+        min="1900-01-01"
+        max={todayVietnam()}
+      />
+    </label>
+    <button class="button" type="submit">
+      Tra cứu tuổi
+    </button>
+  </form>
+  <section id="zodiac-result" class="card" role="status" aria-live="polite">
+    <p>Nhập ngày sinh đầy đủ để tránh nhầm năm nếu sinh trước Tết.</p>
+  </section>
+  <section class="card stack">
+    <h2>Tử vi 2027 theo tuổi</h2>
+    <p>Năm Đinh Mùi 2027: tuổi nào phạm Thái Tuế, tam tai và bảng tuổi mụ theo năm sinh.</p>
+    <a class="button" href="/tu-vi-2027/">Xem tử vi 2027 cho 12 con giáp</a>
+  </section>
+  <div class="article-grid">
+    {branches.map((b, i) => (
+      <section class="card">
+        <p class="eyebrow">CON GIÁP {i + 1}</p>
+        <h2>
+          {b} · {animals[i]}
+        </h2>
+        <p>
+          Tam hợp:{" "}
+          {[i, (i + 4) % 12, (i + 8) % 12].map((n) => branches[n]).join(" – ")}.
+        </p>
+        <p>
+          Lục hợp: {branches[(((1 - i) % 12) + 12) % 12]}. Đối xung:{" "}
+          {branches[(i + 6) % 12]}.
+        </p>
+        <a href={['/tuoi-con-giap/ty/','/tuoi-con-giap/suu/','/tuoi-con-giap/dan/','/tuoi-con-giap/mao/','/tuoi-con-giap/thin/','/tuoi-con-giap/ty-ran/','/tuoi-con-giap/ngo/','/tuoi-con-giap/mui/','/tuoi-con-giap/than/','/tuoi-con-giap/dau/','/tuoi-con-giap/tuat/','/tuoi-con-giap/hoi/'][i]}>Xem các năm tuổi {b} →</a>
+      </section>
+    ))}
+  </div>
+  <p class="source-note">
+    Đây là phân nhóm truyền thống, không dùng để đánh giá tính cách hoặc sự hòa
+    hợp thật của hai người. Website chưa có dự báo vận hạn cá nhân.
+  </p>
+</Layout>

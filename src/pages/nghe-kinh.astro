@@ -1,0 +1,152 @@
+---
+import Layout from "../layouts/Layout.astro";
+import listening from "../data/listening.json";
+---
+
+<Layout
+  title="Nghe tụng kinh và tiếng mõ · An Nhiên"
+  description="Mở nghe tiếng mõ mộc có sẵn, các bài tụng tiếng Việt từ Làng Mai hoặc bản thu cá nhân."
+  page="audio"
+  noindex
+>
+  <div class="page-heading">
+    <p class="eyebrow">LẮNG NGHE & TĨNH TÂM</p>
+    <h1>Nghe tụng kinh</h1>
+    <p>
+      Một khoảng lặng để lắng nghe. Chọn tiếng mõ mộc, một bài tụng tiếng Việt
+      hoặc bản thu của riêng bạn.
+    </p>
+  </div>
+  <nav class="reading-switch" aria-label="Đọc hoặc nghe"><a href="/kinh-phat/"><img src="/assets/icons/book.svg" width="20" height="20" alt="" />Đọc kinh</a><a href="/nghe-kinh/" aria-current="page"><img src="/assets/icons/headphones.svg" width="20" height="20" alt="" />Nghe tụng</a></nav>
+  <section class="card stack" aria-labelledby="ready-audio-heading">
+    <h2 id="ready-audio-heading">Tiếng mõ có sẵn</h2>
+    {listening.sounds.map((sound) => (
+      <div>
+        <h3>{sound.title}</h3>
+        <p>{sound.description}</p>
+        <button type="button" class="button" data-builtin-audio={sound.src} disabled>
+          Nghe tiếng mõ
+        </button>
+        <p class="source-note">
+          Bản thu:{" "}
+          <a href={sound.sourceUrl} target="_blank" rel="noopener noreferrer">
+            {sound.creator}
+          </a>{" "}
+          ·{" "}
+          <a href={sound.licenseUrl} target="_blank" rel="noopener noreferrer">
+            {sound.license}
+          </a>{" "}
+          · Tệp 35 KB, không cần tự thêm.
+        </p>
+      </div>
+    ))}
+    <p id="audio-status" role="status">
+      Chọn Nghe tiếng mõ để bắt đầu. Âm thanh không tự phát khi mở trang.
+    </p>
+    <audio
+      id="audio-player"
+      class="audio-player"
+      controls
+      preload="none"
+    ></audio>
+    <div class="audio-controls">
+      <label class="field">
+        Tốc độ
+        <select id="audio-speed" disabled>
+          <option value="0.75">0,75×</option>
+          <option value="1" selected>
+            1×
+          </option>
+          <option value="1.25">1,25×</option>
+          <option value="1.5">1,5×</option>
+        </select>
+      </label>
+      <label class="field">
+        Hẹn tắt
+        <select id="audio-sleep" disabled>
+          <option value="0">Không hẹn</option>
+          <option value="15">15 phút</option>
+          <option value="30">30 phút</option>
+          <option value="60">60 phút</option>
+        </select>
+      </label>
+      <label class="audio-loop-control">
+        <input id="audio-loop" type="checkbox" disabled /> Lặp bản thu
+      </label>
+    </div>
+    <p class="source-note">
+      Tốc độ, lặp và hẹn tắt áp dụng cho âm thanh trong trình phát này; không điều khiển YouTube.
+    </p>
+  </section>
+  <section class="library-section" aria-labelledby="offline-chant-heading">
+    <div class="section-heading"><div><p class="eyebrow">Bản thu có nguồn</p><h2 id="offline-chant-heading">Có thể tải để nghe offline</h2></div></div>
+    {listening.recordings.map(recording=><article class="card stack recording-card">
+      <div class="recording-heading"><span class="icon-tile"><img src="/assets/icons/headphones.svg" width="24" height="24" alt="" /></span><div><h3>{recording.title}</h3><span class="badge">7 phút 20 giây</span> <span class="badge badge-neutral">{(recording.bytes/1024/1024).toFixed(1)} MB</span></div></div>
+      <p>{recording.description}</p>
+      <div class="row"><button type="button" class="button" data-ready-recording={recording.src} data-audio-title={recording.title} data-audio-creator={`${recording.creator} · ${recording.license}`} data-audio-loop="false" disabled>Nghe bản thu</button><button type="button" class="button-secondary" data-download-recording={recording.id} disabled>Tải để nghe offline</button></div>
+      <p role="status" class="source-note" data-recording-status={recording.id}>Chỉ tải về thiết bị khi bạn chọn. Bản thu không tự phát.</p>
+      <details><summary>Nguồn bản thu và giấy phép</summary><p class="source-note">{recording.creator} · <a href={recording.sourceUrl} target="_blank" rel="noopener noreferrer">Freesound</a> · <a href={recording.licenseUrl} target="_blank" rel="noopener noreferrer">{recording.license}</a>. {recording.changes}</p></details>
+    </article>)}
+  </section>
+  <section class="stack" aria-labelledby="chant-heading">
+    <h2 id="chant-heading">Bài tụng tiếng Việt</h2>
+    <p>
+      Bản tụng từ Làng Mai Official · TT. Thích Tịnh Quang trì tụng. Cần kết nối
+      mạng; trình phát YouTube chỉ được tải khi bạn chọn nghe.
+    </p>
+    <div class="article-grid">
+      {listening.chants.map((chant) => (
+        <article class="card stack">
+          <h3>{chant.title}</h3>
+          <p>{chant.performer}</p>
+          <button
+            type="button"
+            class="button-secondary"
+            data-chant-youtube={chant.youtubeId}
+            data-title={chant.title}
+           disabled>
+            Nghe {chant.title}
+          </button>
+          <p class="source-note">
+            <a href={chant.sourceUrl} target="_blank" rel="noopener noreferrer">
+              Nguồn Làng Mai
+            </a>{" "}
+            ·{" "}
+            <a
+              href={`https://www.youtube.com/watch?v=${chant.youtubeId}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Mở trên YouTube
+            </a>
+          </p>
+        </article>
+      ))}
+    </div>
+    <div id="chant-player" class="chant-player stack" aria-live="polite"></div>
+    <p class="source-note">
+      Giữ nguyên trình phát và điều khiển của YouTube. Nếu bản tụng không phát
+      được tại khu vực của bạn, hãy dùng liên kết mở trên YouTube.
+    </p>
+  </section>
+  <section class="card stack" aria-labelledby="personal-audio-heading">
+    <h2 id="personal-audio-heading">Trên thiết bị của bạn</h2>
+    <label class="field">
+      Thêm tệp MP3, M4A, OGG hoặc WAV (tối đa 100 MB)
+      <input
+        id="audio-import"
+        type="file"
+        accept="audio/mpeg,audio/mp4,audio/ogg,audio/wav,.mp3,.m4a,.ogg,.wav"
+      disabled />
+    </label>
+    <p class="source-note">
+      Bản thu được lưu trên trình duyệt bằng IndexedDB; tệp không được tải lên
+      máy chủ.
+    </p>
+    <div id="audio-library" class="stack"></div>
+  </section>
+  <p class="source-note">
+    Khả năng phát nền phụ thuộc trình duyệt và hệ điều hành. Tệp trong trình
+    duyệt có thể bị xóa khi bạn dọn dữ liệu; giữ bản gốc riêng trên máy.
+  </p>
+</Layout>

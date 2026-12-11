@@ -1,0 +1,141 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/search.css";
+const links = [
+  ["/lich-viet/", "Lịch Việt", "Tra ngày âm dương, can chi, giờ hoàng đạo."],
+  ["/tet/", "Chuẩn bị Tết", "Mâm cúng, lời khấn tham khảo và bản in A4."],
+  [
+    "/kinh-phat/",
+    "Tủ kinh Phật",
+    "26 phẩm, 423 bài kệ Pháp Cú và các nguồn đọc thêm.",
+  ],
+  [
+    "/van-hoa/",
+    "Văn hóa & Văn khấn",
+    "Hiểu ngày lễ và phong tục trong gia đình.",
+  ],
+  [
+    "/ngay-tot/",
+    "Xem ngày tốt",
+    "Tra theo công việc và các quy tắc đã công bố.",
+  ],
+  ["/tu-vi/", "Tử vi cá nhân", "Lập lá số theo ngày âm Việt và giờ sinh."],
+];
+---
+
+<Layout
+  title="Tìm kiếm nội dung An Nhiên"
+  description="Tìm bài kệ Pháp Cú, hướng dẫn Tết, văn hóa, văn khấn và công cụ lịch Việt trong thư viện An Nhiên."
+  page="search"
+  noindex
+>
+  <header class="page-heading">
+    <p class="eyebrow">TÌM ĐIỀU BẠN CẦN</p>
+    <h1>Tìm trong An Nhiên</h1>
+    <p>Một từ khóa để đến với bài kinh, nếp nhà hoặc ngày bạn muốn tìm hiểu.</p>
+  </header>
+  <section
+    class="card stack search-panel"
+    aria-labelledby="search-form-heading"
+  >
+    <h2 id="search-form-heading">Bạn muốn tìm gì?</h2>
+    <form id="site-search-form" role="search">
+      <fieldset id="site-search-fields" class="stack" disabled>
+        <legend class="sr-only">Tìm nội dung trong thư viện</legend>
+        <label class="field" for="site-search-input">
+          Từ khóa
+          <input
+            id="site-search-input"
+            type="search"
+            maxlength="200"
+            placeholder="Ví dụ: tất niên, tâm an, ngày rằm…"
+            autocomplete="off"
+            enterkeyhint="search"
+            aria-describedby="site-search-help"
+          />
+        </label>
+        <div class="search-filter-row">
+          <label class="field" for="site-search-category">
+            Trong chuyên mục
+            <select id="site-search-category">
+              <option value="Tất cả">Tất cả</option>
+            </select>
+          </label>
+          <button type="submit" class="button">
+            Tìm kiếm
+          </button>
+          <button id="site-search-clear" type="button" class="button-secondary">
+            Xóa tìm kiếm
+          </button>
+        </div>
+        <p id="site-search-help" class="source-note">
+          Có thể gõ có dấu hoặc không dấu. Tìm trực tiếp trong nội dung có sẵn,
+          không gửi câu hỏi đến AI. Khi bấm Tìm kiếm, từ khóa được đưa vào đường
+          dẫn để bạn quay lại hoặc chia sẻ; đừng nhập thông tin riêng tư.
+        </p>
+      </fieldset>
+    </form>
+    <noscript>
+      Chức năng tìm kiếm cần JavaScript. Bạn vẫn có thể mở các chuyên mục ở bên
+      dưới để đọc nội dung.
+    </noscript>
+  </section>
+  <section
+    class="search-results-section"
+    aria-labelledby="search-results-heading"
+  >
+    <h2 id="search-results-heading" tabindex="-1">
+      Kết quả tìm kiếm
+    </h2>
+    <p
+      id="site-search-status"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      Nhập từ khóa để tìm nội dung trong thư viện.
+    </p>
+    <div id="site-search-results" class="search-results stack"></div>
+    <div id="site-search-empty" class="empty-state" hidden>
+      <h3>Chưa tìm thấy nội dung phù hợp</h3>
+      <p>
+        Thử một cụm ngắn hơn, bỏ bộ lọc chuyên mục hoặc chọn một gợi ý bên dưới.
+      </p>
+    </div>
+  </section>
+  <section
+    class="search-suggestions"
+    aria-labelledby="search-suggestions-heading"
+  >
+    <h2 id="search-suggestions-heading">Gợi ý để bắt đầu</h2>
+    <div class="chips">
+      {["Tất niên", "Giao thừa", "Tâm", "Ngày rằm", "Lịch âm", "Tử vi"].map(
+        (query) => (
+          <button
+            class="chip"
+            type="button"
+            data-search-suggestion={query}
+            disabled
+          >
+            {query}
+          </button>
+        ),
+      )}
+    </div>
+  </section>
+  <section class="search-browse" aria-labelledby="search-browse-heading">
+    <h2 id="search-browse-heading">Hoặc mở một chuyên mục</h2>
+    <div class="article-grid">
+      {links.map(([url, title, description]) => (
+        <a class="card article-card" href={url}>
+          <h3>{title}</h3>
+          <p>{description}</p>
+        </a>
+      ))}
+    </div>
+    <p class="source-note">
+      Kết quả “Đọc tại nguồn” là liên kết bên ngoài và cần mạng; không phải toàn
+      văn đã lưu ngoại tuyến trong An Nhiên.
+    </p>
+  </section>
+</Layout>

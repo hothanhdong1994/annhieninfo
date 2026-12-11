@@ -1,0 +1,17 @@
+AN NHIEN - Bundled sound attribution
+
+File: mokugyo-jonopodmore-607215.mp3 (35,798 bytes)
+Original title: Mokugyo.wav
+Creator: jonopodmore
+Source: https://freesound.org/people/jonopodmore/sounds/607215/
+Asset: https://cdn.freesound.org/previews/607/607215_541139-hq.mp3
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Verified: 2026-11-12
+SHA256: 1d9ff75843635b1d5cc1b3e446e6e350eaa65faa33a2423dbd42bd5e75124cc9
+
+Unmodified MP3 preview, replayed using the native browser audio loop.
+The creator describes a small wooden fish / Mokugyo from Kohya-san, Japan.
+This is an instrumental sample, not Vietnamese chanting or a temple endorsement.
+
+YouTube chants on the listening page are embedded remotely, not bundled here.

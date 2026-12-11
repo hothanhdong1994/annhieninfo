@@ -1,0 +1,9 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import guides from '../../data/practical-guides.json';
+---
+<Layout title="Hướng dẫn lịch âm, văn khấn và tử vi dễ dùng" description="Giải đáp cách nhớ ngày giỗ tháng thiếu, chọn ngày khai trương, in văn khấn A4 và tra tử vi khi chưa biết giờ sinh.">
+ <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Hướng dẫn</nav>
+ <header class="page-heading"><h1>Mỗi việc, một hướng dẫn rõ ràng</h1><p>Bắt đầu từ điều bạn đang cần, rồi mở công cụ để thực hiện.</p></header>
+ <div class="stack">{guides.map(g=><article class="card"><span class="eyebrow">{g.group}</span><h2><a href={`/huong-dan/${g.id}/`}>{g.title}</a></h2><p>{g.description}</p><a href={`/huong-dan/${g.id}/`}>Đọc hướng dẫn →</a></article>)}</div>
+</Layout>

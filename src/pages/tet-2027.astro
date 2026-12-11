@@ -1,0 +1,84 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ShareActions from "../components/ShareActions.astro";
+import "../styles/nam-moi.css";
+import { branches, animals, solarToLunar } from "../lib/calendar";
+import { TARGET_YEAR, newYearDates, yearBranchIndex, elementOfYear } from "../lib/nam-moi";
+
+const d = newYearDates();
+const yb = yearBranchIndex();
+const yearName = "Đinh " + branches[yb];
+const fmt = (key: string | null) => {
+  const lunar = key ? solarToLunar(key) : null;
+  if (!key || !lunar) return "";
+  const [y, m, day] = key.split("-");
+  return `${lunar.weekday}, ${Number(day)}/${Number(m)}/${y}`;
+};
+const eveDay = solarToLunar(d.eve)?.lunarDay;
+const rows: [string, string | null, string][] = [
+  ["Ông Công ông Táo", d.kitchenGods, "23 tháng Chạp"],
+  ["Giao thừa", d.eve, "Đêm cuối năm"],
+  ["Mùng 1 Tết", d.first, "1 tháng Giêng"],
+  ["Mùng 2 Tết", d.second, "2 tháng Giêng"],
+  ["Mùng 3 Tết", d.third, "3 tháng Giêng"],
+  ["Rằm tháng Giêng", d.fullMoon, "15 tháng Giêng"],
+];
+const title = `Tết ${TARGET_YEAR}: mùng 1 Tết là ngày mấy? Lịch ${yearName}`;
+const description = `Tết ${TARGET_YEAR} (${yearName}): mùng 1 Tết ${fmt(d.first)}, giao thừa ${fmt(d.eve)}, ông Công ông Táo ${fmt(d.kitchenGods)}. Xem ngày cúng, mâm cúng và văn khấn.`;
+const faq = [
+  { q: `Mùng 1 Tết ${TARGET_YEAR} là ngày mấy?`, a: `Mùng 1 Tết ${yearName} là ${fmt(d.first)} dương lịch.` },
+  { q: `Tết ${TARGET_YEAR} là năm con gì?`, a: `Năm ${TARGET_YEAR} là năm ${yearName}, con giáp ${animals[yb]}, mệnh ${elementOfYear(TARGET_YEAR)}.` },
+  { q: `Cúng ông Công ông Táo ${TARGET_YEAR} vào ngày nào?`, a: `Ngày 23 tháng Chạp là ${fmt(d.kitchenGods)} dương lịch.` },
+  { q: `Giao thừa Tết ${TARGET_YEAR} là ngày nào?`, a: `Đêm giao thừa rơi vào ${fmt(d.eve)}, chuyển sang mùng 1 Tết ngày ${fmt(d.first)}.` },
+  { q: "Lịch nghỉ Tết chính thức là khi nào?", a: "Lịch nghỉ do cơ quan nhà nước thông báo. Bạn nên đối chiếu thông báo chính thức mới nhất của nơi làm việc và cơ quan có thẩm quyền." },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="tet" structuredData={structuredData} shareImagePath="/assets/social/cards/tet-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/tet/">Chuẩn bị Tết</a> / Tết {TARGET_YEAR}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">TẾT NGUYÊN ĐÁN {yearName.toUpperCase()}</p>
+    <h1>Tết {TARGET_YEAR}: mùng 1 là {fmt(d.first)}</h1>
+    <p>Các mốc chính của Tết {yearName}, tra theo lịch Việt Nam UTC+7.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Các mốc Tết {TARGET_YEAR}</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Dịp</th><th>Dương lịch</th><th>Âm lịch</th></tr></thead>
+        <tbody>
+          {rows.map(([name, key, lunar]) => <tr><td>{name}</td><td>{fmt(key)}</td><td>{lunar}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Đêm giao thừa là ngày {eveDay} tháng Chạp (ngày cuối cùng của năm âm lịch).</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Năm {yearName} là năm con gì?</h2>
+    <p>Năm {TARGET_YEAR} là năm <strong>{yearName}</strong>, con giáp {animals[yb]}, mệnh {elementOfYear(TARGET_YEAR)} (Thiên Hà Thủy). Xem <a href="/tu-vi-2027/">tuổi nào phạm Thái Tuế, tam tai năm {TARGET_YEAR}</a>.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Chuẩn bị cúng Tết</h2>
+    <div class="row">
+      <a class="button" href="/tet/ong-cong-ong-tao/">Cúng ông Công ông Táo</a>
+      <a class="button-secondary" href="/tet/tat-nien/">Tất niên</a>
+      <a class="button-secondary" href="/tet/giao-thua/">Giao thừa</a>
+      <a class="button-secondary" href="/tet/mung-mot-tet/">Mùng Một</a>
+    </div>
+    <p>Mỗi trang có danh sách mâm cúng và lời khấn tham khảo để in A4.</p>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

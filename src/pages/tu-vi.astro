@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PracticalGuides from '../components/PracticalGuides.astro';
+import guide from '../data/astrology-guide.json';
+import {todayVietnam} from '../lib/calendar';
+import '../styles/astrology.css';
+---
+<Layout title="Xem Tử Vi Theo Năm Sinh – Lập Lá Số Tử Vi 12 Cung" description="Xem tử vi theo năm sinh với thông tin tổng quan; khi có ngày giờ sinh, lập lá số Tử Vi 12 cung theo lịch Việt UTC+7 và đọc hướng dẫn có nguồn." page="astrology">
+ <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Tử vi</nav>
+ <header class="page-heading"><p class="eyebrow">Tìm hiểu một nét văn hóa phương Đông</p><h1>Xem Tử Vi Theo Năm Sinh</h1><p>Bắt đầu chỉ với năm sinh. Thêm ngày giờ khi bạn muốn lập lá số 12 cung chi tiết hơn.</p></header>
+ <nav class="reading-switch" aria-label="Chọn mức tra cứu"><a href="#tra-nhanh">Tra nhanh theo năm</a><a href="#la-so">Lập lá số chi tiết</a></nav>
+ <section class="card stack astrology-input quick-astrology" id="tra-nhanh" aria-labelledby="quick-birth-heading"><div><span class="badge">Chỉ cần năm sinh</span><h2 id="quick-birth-heading">Xem tổng quan trước</h2><p class="source-note">Năm sinh cho thông tin chung. Giới tính là tùy chọn, không cần nhập ngày giờ.</p></div>
+  <form id="quick-astrology-form" class="stack"><div class="form-grid"><label class="field">Năm sinh<input id="quick-birth-year" type="number" inputmode="numeric" min="1900" max={Number(todayVietnam().slice(0,4))} placeholder="Ví dụ: 1990" required /><small>Tra theo năm âm. Nếu sinh đầu năm dương, cần đối chiếu ngày Tết.</small></label><label class="field">Giới tính (không bắt buộc)<select id="quick-gender"><option value="">Chưa cung cấp</option><option value="male">Nam</option><option value="female">Nữ</option></select></label></div><button class="button" type="submit" disabled>Xem tổng quan</button></form>
+  <p id="quick-astrology-status" class="source-note" role="status">Đang chuẩn bị tra nhanh…</p>
+ </section>
+ <section id="quick-astrology-result" class="card stack quick-astrology-result" hidden></section>
+ <div class="astrology-steps" aria-label="Ba mức thông tin"><span><b>01</b> Năm sinh: thông tin chung</span><span><b>02</b> Thêm giới tính: quy tắc liên quan</span><span><b>03</b> Đủ ngày giờ: lá số 12 cung</span></div>
+ <section class="card stack astrology-input" id="la-so" aria-labelledby="birth-heading">
+  <div><span class="badge badge-neutral">Khi bạn có đủ thông tin</span><h2 id="birth-heading">Lập lá số chi tiết</h2><p class="source-note">Lá số cần đủ ngày dương và giờ sinh tại Việt Nam (UTC+7). Bạn vẫn xem được tổng quan bên trên nếu chưa rõ ngày giờ.</p></div>
+  <form id="astrology-form"><fieldset id="astrology-fields" class="stack" disabled><legend class="sr-only">Ngày giờ sinh và quy ước</legend>
+   <div class="form-grid astrology-basic-fields">
+    <label class="field">Ngày sinh dương lịch<input id="birth-date" type="date" min="1900-01-01" required /><small>Biết ngày âm? <a href="/doi-am-duong/">Đổi sang dương lịch</a></small></label>
+    <label class="field">Giờ sinh<input id="birth-time" type="time" required /><small>Chưa rõ giờ? <a href="/tuoi-con-giap/">Tra tuổi không cần giờ sinh</a>.</small></label>
+    <label class="field">Giới tính theo quy tắc an sao<select id="birth-gender"><option value="male">Nam</option><option value="female">Nữ</option></select></label>
+   </div>
+   <details class="astrology-advanced"><summary>Quy ước nâng cao: tháng nhuận và giờ Tý</summary><p class="source-note">Giữ mặc định nếu chưa theo một quy ước riêng. Người sinh gần 23 giờ hoặc vào tháng nhuận nên đọc kỹ phần này.</p><div class="form-grid">
+    <label class="field">Quy ước tháng nhuận<select id="birth-leap"><option value="same-month">Giữ số tháng nhuận</option><option value="split">Chia nửa tháng nhuận</option></select><small>Chia nửa tháng: ngày 1–15 giữ số tháng; từ ngày 16 dùng tháng kế. Giữ số tháng: cả tháng nhuận cùng số với tháng thường.</small></label>
+    <label class="field">Giờ Tý muộn (23:00–23:59)<select id="birth-late"><option value="current">Giữ ngày đang nhập</option><option value="next">Sang ngày Việt Nam kế</option></select></label>
+   </div></details>
+   <label class="astrology-optin"><input id="birth-remember" type="checkbox" /> Nhớ thông tin sinh trên trình duyệt này</label>
+   <div class="row"><button class="button" type="submit">Lập lá số</button><button id="birth-forget" type="button" class="button-secondary">Xóa thông tin sinh đã nhớ</button></div>
+   <p class="source-note">Mặc định không lưu, không gửi thông tin sinh lên máy chủ hoặc đưa vào URL. Hồ sơ ghi nhớ nằm riêng trên thiết bị.</p>
+  </fieldset></form>
+  <p id="astrology-status" role="status" aria-live="polite">Đang chuẩn bị công cụ trên thiết bị…</p>
+  <noscript>Công cụ an sao cần JavaScript. Bạn vẫn có thể đọc hướng dẫn và các chú giải bên dưới.</noscript>
+ </section>
+ <div id="astrology-result" class="stack" hidden></div>
+ <section class="astrology-learning" id="cach-doc" aria-labelledby="reading-chart-heading"><div class="section-heading"><div><p class="eyebrow">Dành cho người mới</p><h2 id="reading-chart-heading">Đọc lá số từ đâu?</h2></div></div><div class="astrology-reading-cards"><article><span class="icon-tile"><img src="/assets/icons/person.svg" width="24" height="24" alt="" /></span><h3>Bắt đầu ở cung Mệnh</h3><p>Xem cung Mệnh và vị trí Thân để làm quen cấu trúc. Một cung không đại diện cho toàn bộ con người.</p></article><article><span class="icon-tile"><img src="/assets/icons/star.svg" width="24" height="24" alt="" /></span><h3>Nhìn cả các cung liên hệ</h3><p>Chính tinh, phụ tinh, tam hợp và đối cung được đọc cùng nhau. Không kết luận chỉ từ một tên sao.</p></article><article><span class="icon-tile"><img src="/assets/icons/book.svg" width="24" height="24" alt="" /></span><h3>Đọc cùng phần chú giải</h3><p>Độ sáng, tứ hóa và đại hạn là ký hiệu của hệ an sao. Những tên gọi này không tự quyết định sự kiện trong đời.</p></article></div></section>
+ <section class="astrology-learning" id="muoi-hai-cung"><div class="section-heading"><div><p class="eyebrow">Các chủ đề trên lá số</p><h2>12 cung nói về điều gì?</h2></div></div><div class="astrology-reference-list">{guide.palaces.map(p=><details><summary>{p.name}</summary><p>{p.description}</p></details>)}</div></section>
+ <section class="astrology-learning" id="chinh-tinh"><div class="section-heading"><div><p class="eyebrow">Nhận biết các sao</p><h2>14 chính tinh</h2></div></div><p class="source-note">Những mô tả dưới đây là từ khóa biểu tượng truyền thống, không phải chấm điểm hay kết luận tính cách.</p><div class="astrology-star-reference">{guide.stars.map(s=><article><h3>{s.name}</h3><p>{s.description}</p></article>)}</div></section>
+ <details class="astrology-method source-disclosure"><summary>Cách tính, tài liệu và giới hạn</summary>
+  <p>An Nhiên đổi lịch dương sang âm theo UTC+7 rồi truyền đúng ngày, tháng, năm và cờ nhuận vào iztro 2.6.5. Ngày âm trả về được kiểm tra lại; nếu không khớp, công cụ dừng thay vì lập lá số sai.</p>
+  <p>Dùng hệ an sao mặc định của iztro, năm đổi ở Tết âm lịch. Chưa hiệu chỉnh giờ mặt trời, nơi sinh hay múi giờ lịch sử; người sinh ngoài Việt Nam cần quy đổi trước. Không rõ giờ sinh thì không nên đoán.</p>
+  <p>Tra nhanh theo năm chỉ dùng can chi năm, con giáp Việt Nam và bảng ngũ hành nạp âm chu kỳ 60 năm từ <a href="https://github.com/6tail/lunar-typescript" target="_blank" rel="noopener noreferrer">lunar-typescript 1.8.7</a> (<a href="/licenses/lunar-typescript.txt">MIT</a>). Không dùng bộ lịch Trung Quốc của thư viện này để đổi ngày sinh Việt Nam. Thêm giới tính cho quy ước âm dương và chiều an đại hạn, chưa có tuổi khởi hạn khi thiếu ngày giờ.</p>
+  <p>Tử vi là một hệ ký hiệu văn hóa truyền thống, không phải phương pháp khoa học dự báo số phận. Không dùng lá số thay quyết định về sức khỏe, tiền bạc hoặc quan hệ.</p>
+  <p>Giới hạn đã kiểm tra: 21/3/1985 là mùng 1 tháng 2 nhuận theo bộ lịch Việt, nhưng thư viện chưa có tháng nhuận tương ứng; công cụ sẽ giải thích và không tự đổi tháng.</p>
+  <ul><li><a href="https://github.com/SylarLong/iztro" target="_blank" rel="noopener noreferrer">iztro 2.6.5 — thuật toán an sao</a> · <a href="/licenses/iztro.txt">MIT</a></li><li><a href="https://docs.iztro.com/learn/palace" target="_blank" rel="noopener noreferrer">Tài liệu 12 cung</a></li><li><a href="https://docs.iztro.com/learn/major-star" target="_blank" rel="noopener noreferrer">Tài liệu 14 chính tinh</a></li><li><a href="https://docs.iztro.com/posts/astrolabe" target="_blank" rel="noopener noreferrer">Cấu trúc lá số và quy ước</a></li><li><a href="/nguon-du-lieu/">Bộ lịch Việt và nguồn nội dung An Nhiên</a></li></ul><p class="source-note">Chú giải được An Nhiên diễn giải ngắn từ tài liệu nguồn, không sao chép một cuốn luận đoán hoặc dùng AI tự đoán kết quả.</p>
+ </details>
+ <PracticalGuides group="Tử vi" />
+</Layout>

@@ -1,0 +1,209 @@
+.tet-hub-intro,
+.tet-guide-list,
+.tet-hub-dates,
+.tet-hub-notes,
+.tet-related {
+  margin-block: 1.75rem;
+}
+.tet-guide-list > h2,
+.tet-related > h2 {
+  margin-bottom: 1rem;
+}
+.tet-guide-list .article-card {
+  gap: 0.75rem;
+}
+.tet-hub-dates li {
+  margin-block: 0.7rem;
+  line-height: 1.8;
+}
+.tet-hub-notes {
+  max-width: 52rem;
+}
+.tet-related {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.tet-related .chips {
+  gap: 0.65rem;
+}
+.tet-guide {
+  max-width: 52rem;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+.tet-entry-actions{margin-block:.25rem 1rem}
+.tet-toc.card{background:transparent;box-shadow:none;border:0;padding:1rem 0;border-block:1px solid var(--line);border-radius:0}
+.tet-prayer-sheet{background:#fffdf8;border-radius:.75rem;color:var(--text);font-size:1.0625rem;line-height:1.95}
+.tet-intro {
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+.tet-toc ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.5rem;
+  padding-left: 1.2rem;
+  margin-block: 0.8rem 0;
+}
+.tet-toc a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.tet-reading {
+  max-width: none;
+}
+.tet-guide section[id] {
+  scroll-margin-top: 6rem;
+}
+.tet-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.tet-checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.55rem 0;
+  cursor: pointer;
+  line-height: 1.65;
+}
+.tet-checklist input {
+  flex: 0 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
+  min-height: 0;
+  margin-top: 0.2rem;
+  accent-color: var(--wood);
+}
+.tet-checklist input:checked + span {
+  text-decoration: line-through;
+  text-decoration-color: var(--moss);
+  color: var(--moss);
+}
+.tet-regional {
+  border-inline-start: 3px solid var(--gold);
+}
+.tet-prayer-sheet {
+  padding: 1.5rem 1.25rem;
+  border-block: 1px solid var(--gold);
+  line-height: 1.95;
+}
+.tet-prayer-sheet p {
+  white-space: pre-line;
+  margin-block: 0.85rem;
+}
+.tet-prayer-sheet h3 {
+  font-family: var(--font-ui);
+  color: var(--wood);
+  line-height: 1.5;
+}
+.tet-attribution {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.tet-faq details p {
+  margin-top: 1rem;
+  line-height: 1.8;
+}
+.tet-sources h2 {
+  font-size: 1.1rem;
+}
+.tet-print-document {
+  display: none;
+}
+@media (max-width: 40rem) {
+  .tet-toc ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tet-prayer-sheet {
+    padding: 1rem 0.2rem;
+  }
+  .tet-controls .button,
+  .tet-controls .button-secondary {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+@media print {
+  html:has(body[data-tet-print]) {
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    font-size: 12pt !important;
+  }
+  body[data-tet-print] {
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: none !important;
+  }
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+  body[data-page="tet-guide"] {
+    background: none !important;
+    color: #000 !important;
+  }
+  body[data-page="tet-guide"] .tet-controls,
+  body[data-page="tet-guide"] .tet-toc,
+  body[data-page="tet-guide"] .tet-checklist input {
+    display: none !important;
+  }
+  body[data-tet-print] > * {
+    display: none !important;
+  }
+  body[data-tet-print] > .tet-print-document {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  .tet-print-document * {
+    color: #000 !important;
+    background: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    border-color: #000 !important;
+    overflow: visible !important;
+  }
+  .tet-print-document .tet-print-region {
+    padding: 0 !important;
+    border: 0 !important;
+    break-inside: auto;
+  }
+  .tet-print-document h2,
+  .tet-print-document h3 {
+    font-size: 17pt;
+    break-after: avoid;
+  }
+  .tet-print-document p,
+  .tet-print-document li {
+    orphans: 3;
+    widows: 3;
+  }
+  .tet-print-document .eyebrow,
+  .tet-print-document .tet-attribution {
+    font-size: 9pt;
+  }
+  .tet-print-document .tet-checklist label {
+    display: flex;
+    gap: 8pt;
+  }
+  .tet-print-document .tet-checklist span {
+    text-decoration: none !important;
+  }
+  .tet-print-document .tet-print-check {
+    font-family: var(--font-ui);
+  }
+}

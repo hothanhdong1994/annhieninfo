@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TetGuideContent from '../../components/TetGuideContent.astro';
+import ShareActions from '../../components/ShareActions.astro';
+import prayers from '../../data/prayers.json';
+import culture from '../../data/culture.json';
+import guides from '../../data/prayer-guides.json';
+import '../../styles/prayers.css';
+export function getStaticPaths() {
+  return [...prayers.map(prayer => ({ params: { id: prayer.id }, props: { prayer, custom: null } })), ...guides.map(guide => ({params:{id:guide.id},props:{prayer:null,custom:guide}}))];
+}
+const { prayer, custom } = Astro.props;
+const source = culture.find(item => item.id === prayer?.sourceId);
+const paragraphs = source?.body.split(/\n\s*\n/) || [];
+const originalPrayer = paragraphs.slice(0, 4);
+const usage = paragraphs.slice(4).join('\n\n');
+const guide = custom || {
+  id: `van-khan-${prayer.id}`, title: prayer.title, description: prayer.description,
+  lunarTiming: prayer.lunarTiming, intro: prayer.intro,
+  sections: [{ heading: 'Cách sử dụng bản tham khảo', paragraphs: [usage, 'Điền thông tin ở phần lời khấn, đọc lại cách xưng hô rồi chọn in. Dòng tên, địa chỉ và ngày là phần An Nhiên bổ sung để bạn sử dụng thuận tiện; bốn đoạn lời nguyện giữ nội dung đã biên soạn trước đó.'] }],
+  offerings: [{ id: 'thong-tin', label: 'Điền và kiểm tra tên, địa chỉ, ngày thực hiện' }, { id: 'nep-nha', label: 'Thống nhất cách xưng hô và hình thức theo nếp gia đình' }, { id: 'ban-in', label: 'Đọc lại lời khấn, in hoặc lưu PDF nếu cần' }],
+  regionalNotes: ['Danh sách trên là việc chuẩn bị bản đọc, không phải yêu cầu mua lễ vật. Bạn có thể tự bày phần lễ giản dị theo nếp nhà.', 'Không ấn định giờ tốt, số món hay việc phải đốt đồ mã trong lời nguyện này.'],
+  prayerTitle: prayer.title,
+  prayer: ['Hôm nay, {ngayLe}, con là {ten}, cùng gia đình tại {diaChi}, thành tâm dâng lời tưởng nhớ.', ...originalPrayer],
+  faqs: [{ question: 'Bài này có phải văn khấn cổ truyền được khảo chứng không?', answer: 'Không. Đây là lời nguyện do An Nhiên tự biên soạn, có thể điều chỉnh cho gia đình. Không gán văn bản này cho một vị thầy hoặc hệ phái.' }, { question: 'Có bắt buộc đọc nguyên văn không?', answer: 'Không. Có thể dùng lời của chính bạn để bày tỏ lòng biết ơn, tôn trọng tín ngưỡng và nếp nhà.' }],
+  sources: [{ title: source!.sourceTitle, url: '/nguon-du-lieu/' }], updatedAt: '2026-11-13',
+};
+const entry = custom || prayer!;
+---
+<Layout title={`${entry.title} · Đọc và in`} description={entry.description} page="tet-guide">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/van-khan/">Văn khấn</a> / {entry.title}</nav>
+  <header class="page-heading"><p class="eyebrow">{entry.group} · Lời nguyện gia đình</p><h1>{entry.title}</h1><p>{entry.description}</p></header>
+  <TetGuideContent guide={guide} />
+  <ShareActions title={entry.title} description={entry.description} />
+  <section class="prayers-section"><h2>Chọn một dịp khác</h2><div class="chips">{prayers.filter(other => other.id !== entry.id).map(other => <a class="chip" href={`/van-khan/${other.id}/`}>{other.title}</a>)}<a class="chip" href="/van-khan/">Tất cả văn khấn →</a></div></section>
+</Layout>

@@ -1,0 +1,41 @@
+<section
+  class="card upcoming-card stack"
+  aria-labelledby="upcoming-heading"
+  data-upcoming
+>
+  <div>
+    <p class="eyebrow">NẾP NHÀ · NGÀY CẦN NHỚ</p>
+    <h2 id="upcoming-heading">Sắp tới cần nhớ</h2>
+  </div>
+  <p id="upcoming-summary" class="source-note" role="status">
+    Đọc ngày đã lưu trên trình duyệt này để xem việc trong 60 ngày tới.
+  </p>
+  <div id="upcoming-list" class="stack"></div>
+  <a href="/lich-viet/">Mở Lịch Việt để lưu một ngày cần nhớ →</a>
+  <noscript>
+    Bật JavaScript để xem những ngày bạn đã lưu; không có dữ liệu mẫu được gán
+    cho bạn.
+  </noscript>
+</section>
+<style>
+  .upcoming-card h2 {
+    margin: 0;
+  }
+  .upcoming-card .eyebrow {
+    margin-bottom: 0.4rem;
+  }
+  .upcoming-card :global(.upcoming-item) {
+    border-top: 1px solid var(--line);
+    padding-top: 0.8rem;
+    overflow-wrap: anywhere;
+  }
+  .upcoming-card :global(.upcoming-item h3) {
+    font-size: 1rem;
+    margin: 0.3rem 0;
+  }
+  .upcoming-card :global(.upcoming-item p) {
+    font-size: 0.82rem;
+    line-height: 1.65;
+    margin: 0.3rem 0;
+  }
+</style>

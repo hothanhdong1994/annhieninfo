@@ -1,0 +1,133 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import guides from "../../data/tet-guides.json";
+import { tetSeason } from "../../lib/tet";
+import { label } from "../../lib/calendar";
+import "../../styles/tet.css";
+const season = tetSeason();
+const shortTiming: Record<string, string> = {
+  "ong-cong-ong-tao": "23 tháng Chạp",
+  "tat-nien": "Cuối tháng Chạp",
+  "giao-thua": "Đêm chuyển năm",
+  "mung-mot-tet": "Mùng Một tháng Giêng",
+  "mung-hai-tet": "Mùng Hai tháng Giêng",
+  "hoa-vang": "Sau những ngày Tết · tùy nếp nhà",
+};
+---
+
+<Layout
+  title="Văn khấn Tết để in và mâm cúng tất niên, giao thừa"
+  description="Chuẩn bị mâm cúng tất niên, giao thừa, mùng Một, mùng Hai và hóa vàng. Có danh sách tích chọn, lời khấn tham khảo điền thông tin và in A4."
+  page="tet"
+>
+  <nav aria-label="Đường dẫn">
+    <a href="/">Trang chủ</a> / <a href="/van-hoa/">Văn hóa</a> / Chuẩn bị Tết
+  </nav>
+  <div class="page-heading">
+    <p class="eyebrow">TẾT SUM VẦY · GIỮ NẾP GIA ĐÌNH</p>
+    <h1>Văn khấn Tết & mâm cúng</h1>
+    <p>
+      Chọn lễ gia đình bạn cần chuẩn bị. Xem gợi ý mâm cúng, tích những món đã
+      có và in lời khấn để đọc thuận tiện.
+    </p>
+  </div>
+  <section class="card stack">
+    <h2>Tết 2027 (Đinh Mùi)</h2>
+    <p>Xem ngày mùng 1, giao thừa, ông Công ông Táo và tuổi nào phạm Thái Tuế.</p>
+    <div class="row"><a class="button" href="/tet-2027/">Lịch Tết 2027</a><a class="button-secondary" href="/tu-vi-2027/">Tử vi 2027 theo tuổi</a></div>
+  </section>
+  <section class="card stack tet-hub-intro">
+    <h2>Cần in bài khấn tất niên?</h2>
+    <p>
+      Mở trang tất niên, điền tên, địa chỉ và ngày làm lễ rồi chọn “In bài
+      khấn”. Bạn có thể in ra giấy hoặc chọn lưu PDF trong hộp thoại in của
+      trình duyệt.
+    </p>
+    <div class="row">
+      <a class="button" href="/tet/tat-nien/#tet-prayer">
+        Mở bài khấn tất niên
+      </a>
+      <a class="button-secondary" href="/tet/tat-nien/#tet-offerings">
+        Xem mâm cúng tất niên
+      </a>
+    </div>
+    <p class="source-note">
+      Bài khấn là lời tham khảo do An Nhiên biên soạn, không phải bản văn tế cổ.
+      Văn tế dùng trong nghi lễ chuyên biệt cần đối chiếu người phụ trách nghi
+      lễ; không dùng một mẫu thay cho mọi trường hợp.
+    </p>
+  </section>
+  <section class="tet-guide-list" aria-labelledby="tet-ceremonies">
+    <h2 id="tet-ceremonies">Từ cuối năm đến những ngày Tết</h2>
+    <div class="article-grid">
+      {guides.map((guide) => (
+        <a class="card article-card" href={`/tet/${guide.id}/`}>
+          <span class="eyebrow">
+            {shortTiming[guide.id] ?? guide.lunarTiming}
+          </span>
+          <h3>{guide.title}</h3>
+          <p>{guide.description}</p>
+          <span>Mâm cúng · Lời khấn · Bản in →</span>
+        </a>
+      ))}
+    </div>
+  </section>
+  {season && (
+    <section class="card stack tet-hub-dates">
+      <h2>Mốc lịch Tết {season.year}</h2>
+      <ul>
+        {season.kitchenGodsDay && (
+          <li>
+            23 tháng Chạp:{" "}
+            <a href={`/lich-viet/?date=${season.kitchenGodsDay}`}>
+              {label(season.kitchenGodsDay)}
+            </a>{" "}
+            dương lịch.
+          </li>
+        )}
+        <li>
+          Ngày cuối năm âm lịch:{" "}
+          <a href={`/lich-viet/?date=${season.lastDay}`}>
+            {label(season.lastDay)}
+          </a>{" "}
+          dương lịch. Lễ tất niên có thể làm sớm hơn theo nếp nhà.
+        </li>
+        <li>
+          Mùng Một:{" "}
+          <a href={`/lich-viet/?date=${season.firstDay}`}>
+            {label(season.firstDay)}
+          </a>{" "}
+          dương lịch.
+        </li>
+        <li>
+          Mùng Hai:{" "}
+          <a href={`/lich-viet/?date=${season.secondDay}`}>
+            {label(season.secondDay)}
+          </a>{" "}
+          dương lịch.
+        </li>
+      </ul>
+      <p class="source-note">
+        Tính bằng bộ lịch Việt UTC+7 của An Nhiên. Ngày cuối tháng Chạp có thể
+        là ngày 29; không mặc định mọi năm đều có “30 Tết”. Ngày hóa vàng tùy
+        gia đình, không ấn định bắt buộc mùng Ba.
+      </p>
+    </section>
+  )}
+  <section class="prose tet-hub-notes">
+    <h2>Mâm cúng cần những gì?</h2>
+    <p>
+      Không có một danh sách lễ vật bắt buộc chung cho mọi nhà. Mỗi trang đưa
+      gợi ý giản dị, lựa chọn chay hoặc mặn và khác biệt thường gặp giữa các
+      vùng để bạn đối chiếu nếp gia đình. Không cần mua đủ mọi món mới được coi
+      là chu đáo.
+    </p>
+    <h2>Các mẫu này có phải văn khấn truyền thống nguyên văn?</h2>
+    <p>
+      Không. Phần giải thích phong tục có nguồn tham khảo; lời khấn do An Nhiên
+      biên soạn và ghi rõ ngay trên bản in. Bạn có thể dùng bản gia đình đang
+      lưu truyền nếu muốn theo đúng nghi thức riêng.
+    </p>
+    <a href="/nguon-du-lieu/">Xem nguồn dữ liệu và nguyên tắc biên soạn →</a>
+  </section>
+</Layout>

@@ -1,0 +1,66 @@
+/* Keep each reading column in its own flow: a tall sidebar must never
+   postpone useful content below the neighboring form or quick actions. */
+.home-flow-layout > .main-column {
+  gap: min(1.2rem, 24px);
+}
+.home-flow-layout .home-culture {
+  margin: 0;
+  min-width: 0;
+}
+.home-flow-layout .home-culture .section-heading {
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.home-flow-layout .home-culture .section-heading h2 {
+  margin-bottom: 0;
+}
+.home-flow-layout .home-culture .section-heading > a {
+  flex: none;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+.home-flow-layout .home-culture .article-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+.home-flow-layout + .source-note {
+  margin-top: 1.5rem;
+}
+.planner-flow-layout.content-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.planner-flow-layout > .planner-main {
+  flex: 1.45 1 28rem;
+  min-width: 0;
+  gap: min(1.2rem, 24px);
+}
+.planner-flow-layout > .planner-help {
+  flex: 1 1 20rem;
+  min-width: 0;
+  max-width: none;
+}
+.planner-flow-layout #planning-results {
+  margin: 0;
+  min-width: 0;
+}
+.planner-flow-layout #planning-results:empty {
+  display: none;
+}
+.planner-flow-layout #planning-form {
+  min-width: 0;
+}
+.planner-flow-layout #planning-form > button {
+  white-space: normal;
+  max-width: 100%;
+}
+@media (max-width: 40rem) {
+  .home-flow-layout .home-culture .section-heading {
+    flex-wrap: wrap;
+  }
+  .home-flow-layout .home-culture .article-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
