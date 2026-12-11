@@ -1,0 +1,48 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import articles from "../../data/phat-phap.json";
+
+export function getStaticPaths() {
+  return articles.map((a) => ({ params: { id: a.id }, props: { a } }));
+}
+type Article = (typeof articles)[number];
+const { a } = Astro.props as { a: Article };
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: a.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+};
+---
+
+<Layout title={a.title} description={a.description} page="le-hoi" structuredData={structuredData} shareImagePath="/assets/social/cards/phat-phap.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/phat-phap/">Phật pháp cơ bản</a> / {a.title}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">PHẬT PHÁP CƠ BẢN</p>
+    <h1>{a.title}</h1>
+    <p>{a.intro}</p>
+  </header>
+
+  {a.sections.map((s) => (
+    <section class="card stack">
+      <h2>{s.heading}</h2>
+      {s.paragraphs.map((p) => <p>{p}</p>)}
+      {"list" in s && s.list && <ul>{(s.list as string[]).map((li) => <li>{li}</li>)}</ul>}
+    </section>
+  ))}
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {a.faq.map((x) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}
+  </section>
+
+  <section class="card stack">
+    <h2>Đọc tiếp</h2>
+    <div class="row">
+      {a.related.map((r) => <a class="button-secondary" href={r.url}>{r.label}</a>)}
+    </div>
+    <p class="source-note">Nội dung tóm lược theo giáo lý phổ thông, mang tính giới thiệu. Mỗi truyền thống và mỗi chùa có thể hướng dẫn khác nhau, bạn nên hỏi vị thầy hoặc chùa nơi bạn tu học.</p>
+  </section>
+
+  <ShareActions title={a.title} description={a.description} />
+</Layout>

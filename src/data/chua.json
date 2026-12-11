@@ -1,0 +1,172 @@
+[
+  {
+    "id": "chua-huong",
+    "name": "Chùa Hương",
+    "place": "Hương Sơn, Mỹ Đức, Hà Nội",
+    "region": "Miền Bắc",
+    "summary": "Quần thể chùa và động trong núi Hương Sơn, nổi tiếng với hành trình đi đò trên suối Yến.",
+    "facts": [
+      "Khu danh thắng Hương Sơn gồm nhiều chùa, đền và hang động; trung tâm là chùa Hương (Hương Tích) trong động Hương Tích.",
+      "Du khách thường đi đò trên suối Yến rồi đi bộ hoặc đi cáp treo lên chùa trong.",
+      "Mùa hội xuân thường khai mạc ngày mùng 6 tháng Giêng âm lịch."
+    ],
+    "festival": {
+      "label": "Lễ hội chùa Hương",
+      "page": "chua-huong"
+    },
+    "tips": [
+      "Mang giày thoải mái vì có đoạn leo núi.",
+      "Đi ngày thường để tránh đông.",
+      "Hỏi giá đò và dịch vụ trước khi đi."
+    ]
+  },
+  {
+    "id": "yen-tu",
+    "name": "Yên Tử",
+    "place": "Uông Bí, Quảng Ninh",
+    "region": "Miền Bắc",
+    "summary": "Dãy núi thiêng gắn với Thiền phái Trúc Lâm, nơi có nhiều chùa, tháp trên đường hành hương.",
+    "facts": [
+      "Yên Tử gắn với vua Trần Nhân Tông và Thiền phái Trúc Lâm.",
+      "Hành trình lên núi đi qua nhiều chùa và am tháp; có cáp treo ở một số đoạn.",
+      "Lễ khai hội xuân thường tổ chức ngày mùng 10 tháng Giêng âm lịch."
+    ],
+    "festival": {
+      "label": "Hội xuân Yên Tử",
+      "page": "chua-yen-tu"
+    },
+    "tips": [
+      "Đi sớm trong ngày; núi dễ sương.",
+      "Mang áo mưa nhẹ và nước uống.",
+      "Hỏi giờ chạy cáp treo trước khi đi."
+    ]
+  },
+  {
+    "id": "mot-cot",
+    "name": "Chùa Một Cột (Diên Hựu)",
+    "place": "Ba Đình, Hà Nội",
+    "region": "Miền Bắc",
+    "summary": "Ngôi chùa nhỏ dựng trên một cột đá giữa hồ sen, là biểu tượng quen thuộc của Hà Nội.",
+    "facts": [
+      "Chùa có kiến trúc độc đáo: ngôi chùa gỗ nhỏ đặt trên một cột duy nhất, tượng trưng hoa sen nở trên mặt nước.",
+      "Theo sử sách, chùa được xây dưới thời vua Lý Thái Tông vào năm 1049.",
+      "Chùa nằm gần Lăng Chủ tịch Hồ Chí Minh, thuận tiện kết hợp tham quan."
+    ],
+    "tips": [
+      "Khuôn viên nhỏ, đi vào sáng sớm để yên tĩnh.",
+      "Giữ trật tự khi chụp ảnh."
+    ]
+  },
+  {
+    "id": "tran-quoc",
+    "name": "Chùa Trấn Quốc",
+    "place": "Tây Hồ, Hà Nội",
+    "region": "Miền Bắc",
+    "summary": "Một trong những ngôi chùa lâu đời nhất Hà Nội, nằm trên bán đảo nhỏ của Hồ Tây.",
+    "facts": [
+      "Chùa được cho là có từ thế kỷ VI; tên gọi và vị trí đã nhiều lần thay đổi qua các triều đại.",
+      "Ngôi chùa nổi bật với tháp nhiều tầng và cây bồ đề trong khuôn viên.",
+      "Nhiều người đến lễ vào mùng 1, ngày rằm và dịp đầu năm."
+    ],
+    "tips": [
+      "Đi buổi sáng sớm để tránh đông.",
+      "Chú ý bãi giữ xe quanh Hồ Tây vào dịp lễ."
+    ]
+  },
+  {
+    "id": "tay-phuong",
+    "name": "Chùa Tây Phương",
+    "place": "Thạch Thất, Hà Nội",
+    "region": "Miền Bắc",
+    "summary": "Ngôi chùa cổ trên núi Câu Lậu, nổi tiếng với bộ tượng La Hán.",
+    "facts": [
+      "Chùa nổi tiếng với bộ 18 tượng La Hán, được đánh giá cao về giá trị nghệ thuật.",
+      "Chùa nằm trên đồi, phải leo bậc đá để lên.",
+      "Tên chùa gợi liên tưởng đến cõi Tây Phương Cực Lạc."
+    ],
+    "tips": [
+      "Mang giày chắc chân vì có bậc đá dài.",
+      "Nên đi buổi sáng khi trời mát."
+    ]
+  },
+  {
+    "id": "chua-thay",
+    "name": "Chùa Thầy",
+    "place": "Quốc Oai, Hà Nội",
+    "region": "Miền Bắc",
+    "summary": "Ngôi chùa bên núi Sài Sơn, gắn với thiền sư Từ Đạo Hạnh.",
+    "facts": [
+      "Chùa Thầy thờ Phật và thiền sư Từ Đạo Hạnh, còn gọi là Thiên Phúc tự.",
+      "Cảnh chùa nằm cạnh hồ nước và núi, có cầu Nhật Tiên bắc qua hồ.",
+      "Hội chùa Thầy được tổ chức vào đầu tháng Ba âm lịch."
+    ],
+    "tips": [
+      "Đi vào ngày thường để ít đông.",
+      "Mặc trang phục thoải mái vì đi bộ nhiều."
+    ]
+  },
+  {
+    "id": "bai-dinh",
+    "name": "Chùa Bái Đính",
+    "place": "Gia Viên, Ninh Bình",
+    "region": "Miền Bắc",
+    "summary": "Quần thể chùa quy mô lớn gồm chùa cổ và khu chùa mới, nằm gần Tràng An.",
+    "facts": [
+      "Quần thể có chùa cổ trên núi và khu chùa mới với nhiều hạng mục lớn như điện thờ, hành lang tượng La Hán.",
+      "Địa điểm thường được kết hợp trong lịch trình tham quan Ninh Bình, gần quần thể Tràng An.",
+      "Khuôn viên rộng, có xe điện đưa đón nội khu."
+    ],
+    "tips": [
+      "Mang giày thoải mái vì khuôn viên rất rộng.",
+      "Hỏi lịch xe điện và giờ mở cửa trước khi đi."
+    ]
+  },
+  {
+    "id": "thien-mu",
+    "name": "Chùa Thiên Mụ",
+    "place": "Huế",
+    "region": "Miền Trung",
+    "summary": "Ngôi chùa cổ bên bờ sông Hương, biểu tượng của Cố đô Huế.",
+    "facts": [
+      "Chùa được chúa Nguyễn Hoàng cho dựng vào năm Tân Sửu (1601).",
+      "Tháp Phước Duyên bảy tầng là hình ảnh đặc trưng của chùa.",
+      "Chùa nằm trên đồi Hà Khê, nhìn xuống sông Hương."
+    ],
+    "tips": [
+      "Có thể đi thuyền trên sông Hương kết hợp.",
+      "Đi chiều muộn để ngắm cảnh sông."
+    ]
+  },
+  {
+    "id": "linh-ung-son-tra",
+    "name": "Chùa Linh Ứng Sơn Trà",
+    "place": "Sơn Trà, Đà Nẵng",
+    "region": "Miền Trung",
+    "summary": "Ngôi chùa trên bán đảo Sơn Trà, nổi bật với tượng Quan Âm lớn nhìn ra biển.",
+    "facts": [
+      "Chùa có tượng Bồ Tát Quán Thế Âm rất cao, nhìn ra biển Đà Nẵng.",
+      "Chùa nằm trên bán đảo Sơn Trà, đường lên có nhiều đoạn dốc.",
+      "Dịp 19/2 âm lịch, nhiều Phật tử đến lễ vía Quán Thế Âm."
+    ],
+    "tips": [
+      "Đi bằng phương tiện phù hợp vì đường lên dốc.",
+      "Dịp lễ rất đông, nên đến sớm."
+    ]
+  },
+  {
+    "id": "nui-ba-den",
+    "name": "Núi Bà Đen (chùa Bà, chùa Hang, chùa Trung)",
+    "place": "Tây Ninh",
+    "region": "Miền Nam",
+    "summary": "Quần thể chùa trên núi Bà Đen, điểm hành hương nổi tiếng của vùng Nam Bộ.",
+    "facts": [
+      "Núi Bà Đen là ngọn núi nổi bật giữa vùng đồng bằng, được xem là một trong những ngọn núi cao nhất Nam Bộ.",
+      "Trên núi có nhiều chùa như chùa Hang, chùa Trung, chùa Bà; có thể đi bộ hoặc đi cáp treo.",
+      "Đông đúc nhất vào đầu năm và các dịp lễ lớn."
+    ],
+    "tips": [
+      "Đi sáng sớm để tránh nắng.",
+      "Hỏi lịch cáp treo trước khi đi."
+    ]
+  }
+]

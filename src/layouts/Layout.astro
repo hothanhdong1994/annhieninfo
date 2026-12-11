@@ -28,7 +28,7 @@ const brandIcon = Astro.site ? new URL('/favicon-512.png', Astro.site).href : un
 const breadcrumbLabels: Record<string, string> = {
   'lich-viet': 'Lịch Việt', 'ngay-tot': 'Ngày tốt', 'van-khan': 'Văn khấn',
   'kinh-phat': 'Kinh Phật', 'tu-vi': 'Tử vi', 'tuoi-con-giap': 'Tuổi & con giáp',
-  'tet': 'Chuẩn bị Tết', 'tet-2027': 'Tết 2027', 'xem-tuoi-lam-nha-cuoi-hoi-2027': 'Tuổi làm nhà, cưới hỏi 2027', 'tu-vi-2027': 'Tử vi 2027', 'huong-dan': 'Hướng dẫn', 'doi-am-duong': 'Đổi âm dương',
+  'tet': 'Chuẩn bị Tết', 'tet-2027': 'Tết 2027', 'xem-tuoi-lam-nha-cuoi-hoi-2027': 'Tuổi làm nhà, cưới hỏi 2027', 'tu-vi-2027': 'Tử vi 2027', 'le-hoi': 'Lịch lễ hội', 'lich-phat-giao': 'Lịch Phật giáo', 'phat-phap': 'Phật pháp cơ bản', 'chua': 'Danh bạ chùa', 'huong-dan': 'Hướng dẫn', 'doi-am-duong': 'Đổi âm dương',
 };
 const breadcrumbPaths = canonicalPath.split('/').filter(Boolean);
 const breadcrumb = Astro.site && breadcrumbPaths.length

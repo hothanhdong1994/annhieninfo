@@ -7,6 +7,9 @@ import prayerGuides from "../data/prayer-guides.json";
 import verified from "../data/verified-sutras.json";
 import practical from "../data/practical-guides.json";
 import { todayVietnam } from "../lib/calendar";
+import phatPhap from "../data/phat-phap.json";
+import chua from "../data/chua.json";
+import { festivalPages } from "../lib/le-hoi";
 import { planMonths, purposePages, monthSlug, purposeSlug, goodDays } from "../lib/ngay-tot-thang";
 export const GET: APIRoute = ({ site }) => {
   const paths = [
@@ -24,6 +27,13 @@ export const GET: APIRoute = ({ site }) => {
     ...["ty","suu","dan","mao","thin","ty-ran","ngo","mui","than","dau","tuat","hoi"].map((a) => "/tu-vi-2027/" + a + "/"),
     "/tet-2027/",
     "/xem-tuoi-lam-nha-cuoi-hoi-2027/",
+    "/le-hoi/",
+    ...festivalPages.map((f) => `/le-hoi/${f.id}/`),
+    "/lich-phat-giao/",
+    "/phat-phap/",
+    ...phatPhap.map((a) => `/phat-phap/${a.id}/`),
+    "/chua/",
+    ...chua.map((c) => `/chua/${c.id}/`),
     "/van-hoa/",
     "/van-khan/",
     ...prayers.map((prayer) => `/van-khan/${prayer.id}/`),

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ong-cong-ong-tao", "name": "Ông Công ông Táo", "kind": "le", "lunarDay": 23, "lunarMonth": 12,
+    "short": "Cúng tiễn Táo quân về trời", "href": "/tet/ong-cong-ong-tao/", "page": false
+  },
+  {
+    "id": "mung-mot-tet", "name": "Mùng 1 Tết Nguyên Đán", "kind": "le", "lunarDay": 1, "lunarMonth": 1,
+    "short": "Ngày đầu năm âm lịch", "href": "/tet-2027/", "page": false
+  },
+  {
+    "id": "ram-thang-gieng", "name": "Rằm tháng Giêng (Tết Nguyên Tiêu)", "kind": "le", "lunarDay": 15, "lunarMonth": 1,
+    "short": "Rằm đầu năm, còn gọi là Thượng nguyên", "href": "/van-hoa/nguyen-tieu/", "page": false
+  },
+  {
+    "id": "han-thuc", "name": "Tết Hàn Thực", "kind": "le", "lunarDay": 3, "lunarMonth": 3, "page": true,
+    "short": "Bánh trôi, bánh chay và bữa ăn đồ nguội",
+    "about": [
+      "Tết Hàn Thực rơi vào ngày mùng 3 tháng Ba âm lịch. \"Hàn thực\" nghĩa là ăn đồ nguội. Theo truyền thuyết có nguồn gốc từ Trung Hoa, tục này gắn với việc tưởng nhớ Giới Tử Thôi, người bề tôi trung nghĩa.",
+      "Ở Việt Nam, ngày này gắn với bánh trôi và bánh chay. Nhiều gia đình làm bánh để dâng lên bàn thờ tổ tiên rồi cùng ăn trong bữa cơm đoàn tụ. Mỗi vùng có cách làm, cách gọi và mức độ giữ tục khác nhau."
+    ],
+    "todo": [
+      "Chuẩn bị nguyên liệu làm bánh trôi, bánh chay từ trước một ngày.",
+      "Dâng bánh lên bàn thờ gia tiên, thắp hương theo nếp nhà.",
+      "Nếu gia đình giữ tục, chọn một ngày gần đó để dọn dẹp, sửa sang phần mộ tổ tiên."
+    ],
+    "related": [
+      { "label": "Văn khấn ngày rằm và mùng Một", "url": "/van-khan/ngay-ram/" },
+      { "label": "Lịch Việt âm dương", "url": "/lich-viet/" }
+    ]
+  },
+  {
+    "id": "thanh-minh", "name": "Tiết Thanh minh", "kind": "le", "solarTerm": 15, "page": true,
+    "short": "Tiết khí đầu tháng 4 dương, dịp tảo mộ",
+    "about": [
+      "Thanh minh là một trong 24 tiết khí, thường rơi vào khoảng ngày 4 hoặc 5 tháng 4 dương lịch. Ngày chính xác thay đổi nhẹ theo từng năm và được tính theo vị trí Mặt Trời, không tính theo ngày âm lịch.",
+      "Tiết này gắn với tục tảo mộ ở nhiều gia đình: dọn cỏ, sửa sang phần mộ, thắp hương tưởng nhớ người đã khuất. Nhiều vùng cũng tảo mộ vào dịp cuối năm âm lịch, vì vậy lịch cụ thể tùy gia đình và dòng họ.",
+      "An Nhiên tra ngày Thanh minh từ bảng tiết khí tính theo giờ Việt Nam (UTC+7)."
+    ],
+    "todo": [
+      "Thống nhất ngày đi với anh chị em trong họ để đông đủ.",
+      "Mang theo dụng cụ dọn cỏ, hương, nước, hoa quả giản dị.",
+      "Đi sớm, tránh nắng gắt và giữ vệ sinh nghĩa trang."
+    ],
+    "related": [
+      { "label": "Các tiết khí trong năm", "url": "/lich-viet/" },
+      { "label": "Văn khấn ngày rằm và mùng Một", "url": "/van-khan/ngay-ram/" }
+    ]
+  },
+  {
+    "id": "gio-to-hung-vuong", "name": "Giỗ Tổ Hùng Vương", "kind": "le", "lunarDay": 10, "lunarMonth": 3,
+    "short": "Ngày 10 tháng Ba âm lịch", "href": "/van-hoa/hung-vuong/", "page": false
+  },
+  {
+    "id": "phat-dan", "name": "Lễ Phật Đản", "kind": "phat", "lunarDay": 15, "lunarMonth": 4, "page": true,
+    "short": "Kỷ niệm ngày Đản sinh của Đức Phật Thích Ca",
+    "about": [
+      "Phật Đản là đại lễ của Phật giáo, kỷ niệm ngày Đản sinh của Đức Phật Thích Ca Mâu Ni. Tại Việt Nam, lễ thường được tổ chức vào ngày rằm tháng Tư âm lịch, với các nghi thức lễ Phật, tắm Phật và thuyết giảng tại chùa.",
+      "Trong dịp này nhiều chùa trang hoàng, tổ chức lễ tắm Phật, diễu hành xe hoa và các hoạt động từ thiện. Phật tử thường dành thời gian đến chùa, ăn chay và làm việc thiện.",
+      "Phật Đản cũng là dịp nhớ lại thông điệp từ bi và trí tuệ của Đức Phật. Chương trình cụ thể do từng chùa và Giáo hội địa phương công bố, bạn nên hỏi chùa gần nhà trước khi đi."
+    ],
+    "todo": [
+      "Mặc trang phục kín đáo, lịch sự khi đến chùa.",
+      "Chuẩn bị hoa tươi, hương, trái cây sạch để lễ Phật. Lễ chay giản dị là đủ.",
+      "Đến sớm vì chùa lớn thường rất đông, giữ trật tự và nhường chỗ cho người lớn tuổi.",
+      "Có thể kết hợp đọc kinh hoặc ăn chay trong ngày."
+    ],
+    "related": [
+      { "label": "Kinh Phật tại An Nhiên", "url": "/kinh-phat/" },
+      { "label": "Lịch Phật giáo 2027: mùng 1, rằm, ngày vía", "url": "/lich-phat-giao/" },
+      { "label": "Đi chùa cần chuẩn bị gì", "url": "/phat-phap/di-chua-can-chuan-bi-gi/" }
+    ]
+  },
+  {
+    "id": "doan-ngo", "name": "Tết Đoan Ngọ", "kind": "le", "lunarDay": 5, "lunarMonth": 5, "page": true,
+    "short": "Tết diệt sâu bọ, giữa năm âm lịch",
+    "about": [
+      "Tết Đoan Ngọ rơi vào ngày mùng 5 tháng Năm âm lịch, thường gọi là Tết giữa năm hoặc Tết diệt sâu bọ. Dân gian cho rằng vào giờ Ngọ ngày này, ăn đồ lên men hoặc đồ chua giúp \"diệt sâu bọ\" trong người.",
+      "Ở nhiều nơi người ta ăn rượu nếp (cơm rượu), bánh tro, trái cây theo mùa như mận, vải, dưa hấu. Một số gia đình cúng gia tiên và đi thăm hỏi người thân.",
+      "Đây là phong tục dân gian, không phải khuyến cáo y tế. Người có bệnh nền hoặc trẻ nhỏ nên ăn uống vừa phải."
+    ],
+    "todo": [
+      "Mua trái cây theo mùa, ưu tiên nơi bán uy tín.",
+      "Chuẩn bị bánh tro hoặc cơm rượu nếu gia đình giữ tục.",
+      "Không cần cầu kỳ, chỉ cần một mâm cúng giản dị thành tâm."
+    ],
+    "related": [
+      { "label": "Văn khấn ngày rằm và mùng Một", "url": "/van-khan/ngay-ram/" },
+      { "label": "Lịch Việt âm dương", "url": "/lich-viet/" }
+    ]
+  },
+  {
+    "id": "vu-lan", "name": "Lễ Vu Lan", "kind": "phat", "lunarDay": 15, "lunarMonth": 7,
+    "short": "Rằm tháng Bảy, mùa báo hiếu", "href": "/van-hoa/vu-lan/", "page": false
+  },
+  {
+    "id": "trung-thu", "name": "Tết Trung Thu", "kind": "le", "lunarDay": 15, "lunarMonth": 8,
+    "short": "Rằm tháng Tám, Tết của thiếu nhi", "href": "/van-hoa/trung-thu/", "page": false
+  },
+  {
+    "id": "ok-om-bok", "name": "Lễ Ok Om Bok (cúng trăng)", "kind": "hoi", "lunarDay": 15, "lunarMonth": 10, "page": true,
+    "place": "Các tỉnh Nam Bộ có đông người Khmer, như Sóc Trăng và Trà Vinh",
+    "short": "Lễ cúng trăng của người Khmer Nam Bộ",
+    "about": [
+      "Ok Om Bok là lễ cúng trăng của đồng bào Khmer Nam Bộ, tổ chức vào đêm rằm tháng Mười âm lịch. Đây là dịp tạ ơn Thần Mặt Trăng đã mang lại mùa màng và cuộc sống no đủ.",
+      "Lễ thường có phần cúng trăng với cốm dẹp, khoai, trái cây và các hoạt động vui chơi. Nhiều nơi tổ chức đua ghe ngo, thả đèn nước, thả đèn gió, đây là những nét đặc sắc của lễ hội.",
+      "Du khách có thể đến xem như một trải nghiệm văn hóa. Hãy tôn trọng nghi lễ, hỏi ý kiến trước khi chụp ảnh khu vực cúng và ăn mặc lịch sự."
+    ],
+    "todo": [
+      "Tìm lịch chính thức do địa phương công bố, vì chương trình và địa điểm có thể đổi theo năm.",
+      "Đặt chỗ ở sớm nếu đi vào dịp đua ghe ngo vì lượng khách đông.",
+      "Giữ thái độ tôn trọng khi vào chùa và khu vực nghi lễ."
+    ],
+    "related": [
+      { "label": "Lịch Việt âm dương", "url": "/lich-viet/" }
+    ]
+  },
+  {
+    "id": "quan-the-am", "name": "Vía Quán Thế Âm Bồ Tát", "kind": "phat", "lunarDay": 19, "lunarMonth": 2, "page": true,
+    "extraDates": [ { "label": "Vía thành đạo", "lunarDay": 19, "lunarMonth": 6 }, { "label": "Vía xuất gia", "lunarDay": 19, "lunarMonth": 9 } ],
+    "short": "Ngày 19 tháng Hai, Sáu và Chín âm lịch",
+    "about": [
+      "Quán Thế Âm (Quan Âm) là vị Bồ Tát được tôn kính vì lòng từ bi, lắng nghe tiếng kêu khổ của chúng sinh. Ngày 19/2 âm lịch được nhiều chùa tổ chức lễ vía Đản sinh, 19/6 là ngày vía thành đạo và 19/9 là ngày vía xuất gia.",
+      "Cách gọi từng ngày có thể khác nhau tùy chùa và truyền thống, nên bạn đối chiếu với thông báo của chùa nơi bạn đến lễ. Trong ngày vía, nhiều Phật tử đến chùa lễ Phật, tụng kinh Phổ Môn, ăn chay và làm việc thiện.",
+      "Phẩm Phổ Môn trong kinh Pháp Hoa là bài kinh gắn với Bồ Tát Quán Thế Âm, được nhiều người tụng niệm."
+    ],
+    "todo": [
+      "Đọc hoặc nghe phẩm Phổ Môn nếu bạn quen tụng kinh.",
+      "Ăn chay trong ngày, hạn chế sát sinh.",
+      "Đến chùa lễ Phật với tâm thanh tịnh, không cần mâm lễ cầu kỳ."
+    ],
+    "related": [
+      { "label": "Phẩm Phổ Môn", "url": "/kinh-phat/pho-mon/" },
+      { "label": "Lịch Phật giáo 2027", "url": "/lich-phat-giao/" }
+    ]
+  },
+  {
+    "id": "chua-huong", "name": "Lễ hội chùa Hương", "kind": "hoi", "lunarDay": 6, "lunarMonth": 1, "page": true,
+    "place": "Mỹ Đức, Hà Nội", "span": "từ mùng 6 tháng Giêng đến hết tháng Ba âm lịch",
+    "short": "Hội xuân hành hương dài nhất cả nước",
+    "about": [
+      "Lễ hội chùa Hương diễn ra ở khu danh thắng Hương Sơn (Mỹ Đức, Hà Nội). Hội thường khai mạc vào mùng 6 tháng Giêng âm lịch và kéo dài đến hết tháng Ba âm lịch. Lễ khai hội mở đầu bằng nghi lễ khai sơn tại sân Thiên Trù.",
+      "Du khách đi đò trên dòng suối Yến để vào khu chùa, sau đó leo núi hoặc đi cáp treo đến động Hương Tích. Dịp đông nhất là những ngày đầu hội và cuối tuần.",
+      "Giờ mở cửa, giá vé và tuyến đò do Ban quản lý khu di tích công bố hằng năm. Bạn nên xem thông báo mới nhất trước khi đi."
+    ],
+    "todo": [
+      "Đi vào ngày thường, sáng sớm để tránh đông.",
+      "Mang giày đi bộ chắc chắn và nước uống, vì đoạn leo núi khá dài.",
+      "Thống nhất trước với người thân về điểm hẹn, vì sóng điện thoại có thể chập chờn đông người.",
+      "Cẩn trọng với giá đò, giá dịch vụ. Hỏi giá niêm yết trước khi lên đò."
+    ],
+    "related": [
+      { "label": "Chùa Hương: thông tin tham khảo", "url": "/chua/chua-huong/" },
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "chua-yen-tu", "name": "Hội xuân Yên Tử", "kind": "hoi", "lunarDay": 10, "lunarMonth": 1, "page": true,
+    "place": "Uông Bí, Quảng Ninh", "span": "từ mùng 10 tháng Giêng đến hết tháng Ba âm lịch",
+    "short": "Hội xuân ở nơi gắn với Thiền phái Trúc Lâm",
+    "about": [
+      "Lễ khai hội xuân Yên Tử thường diễn ra vào ngày mùng 10 tháng Giêng âm lịch tại khu di tích Yên Tử (Uông Bí, Quảng Ninh). Mùa hội kéo dài đến hết tháng Ba âm lịch.",
+      "Yên Tử gắn với Thiền phái Trúc Lâm và vua Trần Nhân Tông, vì vậy ngoài khách du xuân còn có nhiều Phật tử đến hành hương. Đường lên các chùa và tháp trên núi khá dài, có thể kết hợp đi cáp treo ở một số đoạn.",
+      "Thông tin vé, giờ cáp treo và chương trình khai hội do ban tổ chức công bố từng năm."
+    ],
+    "todo": [
+      "Mặc đồ gọn, giày chống trượt; thời tiết đầu xuân có thể sương và lạnh.",
+      "Đi sớm và chuẩn bị thể lực nếu leo bộ.",
+      "Mang theo áo mưa mỏng vì núi dễ thay đổi thời tiết."
+    ],
+    "related": [
+      { "label": "Yên Tử: thông tin tham khảo", "url": "/chua/yen-tu/" },
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "cho-vieng", "name": "Chợ Viềng", "kind": "hoi", "lunarDay": 8, "lunarMonth": 1, "page": true,
+    "place": "Vụ Bản, Nam Định", "span": "họp đêm mùng 7 và suốt ngày mùng 8 tháng Giêng",
+    "short": "Phiên chợ mua may bán rủi một năm họp một lần",
+    "about": [
+      "Chợ Viềng là phiên chợ truyền thống họp mỗi năm một lần vào đêm mùng 7 và ngày mùng 8 tháng Giêng âm lịch, ở vùng Vụ Bản (Nam Định). Người đi chợ quan niệm \"mua may bán rủi\", mua về những vật dụng nhỏ để cầu một năm thuận lợi.",
+      "Hàng hóa gồm cây cảnh, nông cụ, đồ đồng, sản vật địa phương. Nhiều người đi chợ gắn với việc đến lễ ở khu Phủ Dầy gần đó.",
+      "Giá cả, mức độ đông đúc và quy mô chợ có thể thay đổi theo năm. Bạn nên xem thông báo của địa phương trước khi đi."
+    ],
+    "todo": [
+      "Giữ tư trang cẩn thận vì chợ rất đông.",
+      "Đi theo nhóm và thống nhất điểm hẹn.",
+      "Mua sắm với tinh thần vui xuân, không nên coi là bảo đảm may mắn."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "den-tran-khai-an", "name": "Lễ khai ấn đền Trần", "kind": "hoi", "lunarDay": 14, "lunarMonth": 1, "page": true,
+    "place": "Lộc Vượng, Nam Định", "span": "đêm 14 tháng Giêng, giờ Tý",
+    "short": "Lễ khai ấn đầu xuân tại đền Trần",
+    "about": [
+      "Lễ khai ấn đền Trần là nghi lễ đầu xuân ở khu di tích đền Trần (Lộc Vượng, Nam Định), thường được tổ chức vào đêm 14 tháng Giêng âm lịch, đúng giờ Tý. Nghi lễ gồm dâng hương, rước kiệu ấn và khai ấn.",
+      "Hằng năm rất đông người đến dự và xin ấn với mong ước công việc hanh thông. Lễ khai ấn đã được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia.",
+      "Vì lượng khách rất lớn, ban tổ chức thường có quy định phân luồng, bán vé và giờ giấc riêng. Bạn nên theo dõi thông báo chính thức."
+    ],
+    "todo": [
+      "Đến sớm, giữ gìn tư trang, tuân thủ hướng dẫn của ban tổ chức.",
+      "Không chen lấn, không xô đẩy ở khu vực nghi lễ.",
+      "Mặc đồ ấm vì đêm đầu xuân có thể lạnh."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "hoi-lim", "name": "Hội Lim", "kind": "hoi", "lunarDay": 13, "lunarMonth": 1, "page": true,
+    "place": "Tiên Du, Bắc Ninh", "span": "chính hội ngày 13 tháng Giêng",
+    "short": "Hội xuân đất Kinh Bắc, nổi tiếng với dân ca quan họ",
+    "about": [
+      "Hội Lim là lễ hội xuân ở vùng Kinh Bắc (Tiên Du, Bắc Ninh), có ngày chính hội là 13 tháng Giêng âm lịch. Hội nổi tiếng với dân ca quan họ, được UNESCO ghi danh là di sản văn hóa phi vật thể đại diện của nhân loại.",
+      "Du khách có thể nghe hát quan họ trên đồi Lim, xem các trò chơi dân gian và tham quan khu chùa Lim gần đó.",
+      "Chương trình chi tiết do địa phương công bố từng năm."
+    ],
+    "todo": [
+      "Đi vào buổi sáng để xem các canh hát và tham quan thong thả.",
+      "Chuẩn bị tiền mặt nhỏ và giữ gìn tư trang nơi đông người.",
+      "Tìm hiểu trước vài câu quan họ để thưởng thức trọn vẹn hơn."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "hoi-giong", "name": "Hội Gióng đền Phù Đổng", "kind": "hoi", "lunarDay": 9, "lunarMonth": 4, "page": true,
+    "place": "Phù Đổng, Gia Lâm, Hà Nội", "span": "chính hội ngày 9 tháng Tư âm lịch",
+    "short": "Hội tưởng niệm Thánh Gióng",
+    "about": [
+      "Hội Gióng đền Phù Đổng diễn ra ở xã Phù Đổng (Gia Lâm, Hà Nội) để tưởng niệm Thánh Gióng, người anh hùng đánh giặc cứu nước trong truyền thuyết. Ngày chính hội thường là ngày 9 tháng Tư âm lịch.",
+      "Hội Gióng ở đền Phù Đổng và đền Sóc đã được UNESCO ghi danh là di sản văn hóa phi vật thể đại diện của nhân loại. Hội có nhiều nghi thức lễ và diễn xướng dân gian.",
+      "Thời gian các nghi lễ, hướng dẫn đường đi do địa phương thông báo mỗi năm."
+    ],
+    "todo": [
+      "Đi sớm, vì các nghi lễ chính thường diễn ra từ sáng.",
+      "Tìm hiểu trước truyền thuyết Thánh Gióng để theo dõi dễ hơn.",
+      "Giữ trật tự và nghe theo hướng dẫn của ban tổ chức."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "ba-chua-xu", "name": "Vía Bà Chúa Xứ núi Sam", "kind": "hoi", "lunarDay": 25, "lunarMonth": 4, "page": true,
+    "place": "Châu Đốc, An Giang", "span": "lễ hội từ khoảng 23 đến 27 tháng Tư âm lịch, vía chính ngày 25",
+    "short": "Lễ hội lớn ở miền Tây Nam Bộ",
+    "about": [
+      "Lễ hội Vía Bà Chúa Xứ núi Sam (Châu Đốc, An Giang) diễn ra từ khoảng 23 đến 27 tháng Tư âm lịch hằng năm, trong đó ngày vía chính là 25 tháng Tư. Chương trình thường có các nghi lễ như tắm Bà, chánh tế và hồi sắc.",
+      "Lễ hội được UNESCO ghi danh trong danh sách di sản văn hóa phi vật thể đại diện của nhân loại. Mỗi năm có rất nhiều người từ khắp nơi đến hành hương.",
+      "Các nguồn có thể ghi mốc đầu hội chênh một ngày vì lễ rước tượng diễn ra từ ngày 22. Bạn nên xem lịch chính thức của địa phương."
+    ],
+    "todo": [
+      "Đặt phòng sớm vì dịp vía rất đông.",
+      "Tìm hiểu đường đi, bãi giữ xe và giờ cao điểm.",
+      "Giữ tư trang và tránh mua đồ lễ ở nơi chào mời quá mức."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  {
+    "id": "den-kiep-bac", "name": "Hội đền Kiếp Bạc", "kind": "hoi", "lunarDay": 20, "lunarMonth": 8, "page": true,
+    "place": "Chí Linh, Hải Dương", "span": "ngày giỗ Đức Thánh Trần 20 tháng Tám âm lịch",
+    "short": "Hội thu tưởng niệm Hưng Đạo Đại Vương",
+    "about": [
+      "Đền Kiếp Bạc ở Chí Linh (Hải Dương) thờ Hưng Đạo Đại Vương Trần Quốc Tuấn, vị tướng lãnh đạo ba lần kháng chiến chống quân Nguyên Mông. Lễ hội thu được tổ chức vào dịp giỗ ngày 20 tháng Tám âm lịch.",
+      "Cùng với nhiều đền thờ Đức Thánh Trần trên cả nước, ngày này là dịp người dân tưởng nhớ công lao của ông. Nhiều người đến đền cầu bình an, sức khỏe.",
+      "Chương trình lễ hội do địa phương công bố hằng năm."
+    ],
+    "todo": [
+      "Mặc trang phục kín đáo khi vào đền.",
+      "Đến sớm để tránh đông và tìm hiểu bia, di tích xung quanh.",
+      "Thắp hương theo hướng dẫn của ban quản lý, không đốt vàng mã sai khu quy định."
+    ],
+    "related": [
+      { "label": "Lịch lễ hội 2027", "url": "/le-hoi/" }
+    ]
+  },
+  { "id": "via-di-lac", "name": "Vía Phật Di Lặc", "kind": "via", "lunarDay": 1, "lunarMonth": 1, "short": "Mùng 1 tháng Giêng", "page": false },
+  { "id": "via-xuat-gia", "name": "Ngày Đức Phật xuất gia", "kind": "via", "lunarDay": 8, "lunarMonth": 2, "short": "Mùng 8 tháng Hai", "page": false },
+  { "id": "via-niet-ban", "name": "Ngày Đức Phật nhập Niết Bàn", "kind": "via", "lunarDay": 15, "lunarMonth": 2, "short": "Rằm tháng Hai", "page": false },
+  { "id": "via-pho-hien", "name": "Vía Phổ Hiền Bồ Tát", "kind": "via", "lunarDay": 21, "lunarMonth": 2, "short": "21 tháng Hai", "page": false },
+  { "id": "via-duoc-su", "name": "Vía Phật Dược Sư", "kind": "via", "lunarDay": 30, "lunarMonth": 9, "short": "Ngày 30 tháng Chín (tháng thiếu ghi ngày 29)", "page": false },
+  { "id": "via-a-di-da", "name": "Vía Phật A Di Đà", "kind": "via", "lunarDay": 17, "lunarMonth": 11, "short": "17 tháng Mười Một", "page": false },
+  { "id": "via-thanh-dao", "name": "Ngày Đức Phật thành đạo", "kind": "via", "lunarDay": 8, "lunarMonth": 12, "short": "Mùng 8 tháng Chạp", "page": false }
+]

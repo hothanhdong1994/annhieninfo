@@ -20,6 +20,10 @@ const cards: Card[] = [
   { file: 'tu-vi-2027', eyebrow: 'NĂM ĐINH MÙI · 2027', title: 'Tử vi 2027', sub: '12 con giáp: tuổi nào phạm Thái Tuế, tam tai?' },
   { file: 'lam-nha-2027', eyebrow: 'NĂM ĐINH MÙI · 2027', title: 'Tuổi làm nhà, cưới hỏi', sub: 'Kim Lâu · Hoang Ốc · Tam Tai theo năm sinh' },
   { file: 'ngay-tot-2027', eyebrow: 'NGÀY TỐT THAM KHẢO', title: 'Ngày tốt 2027', sub: 'Khai trương · Cưới hỏi · Nhập trạch · Xuất hành' },
+  { file: 'le-hoi-2027', eyebrow: 'LỄ HỘI · NGÀY LỄ', title: 'Lịch lễ hội 2027', sub: 'Phật Đản · Đoan Ngọ · Vu Lan · hội chùa Hương, Yên Tử', chips: ['Ngày dương lịch', 'Ý nghĩa', 'Cách chuẩn bị'] },
+  { file: 'lich-phat-giao-2027', eyebrow: 'LỊCH PHẬT GIÁO · ĐINH MÙI', title: 'Lịch Phật giáo 2027', sub: 'Mùng 1, ngày rằm và các ngày vía Phật, Bồ Tát' },
+  { file: 'phat-phap', eyebrow: 'TÌM HIỂU PHẬT PHÁP', title: 'Phật pháp cơ bản', sub: 'Quy y, ngũ giới, đi chùa, niệm Phật cho người mới' },
+  { file: 'chua', eyebrow: 'ĐI CHÙA, HÀNH HƯƠNG', title: 'Danh bạ chùa', sub: 'Chùa Hương · Yên Tử · Thiên Mụ · Bái Đính và nhiều nơi khác' },
   ...zodiacSlugs.map((slug, i) => {
     const rel = relationsToYear(i, yb);
     const chips = [isThaiTue(rel) ? 'Phạm Thái Tuế' : 'Không phạm Thái Tuế'];

@@ -1,0 +1,94 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ShareActions from "../components/ShareActions.astro";
+import "../styles/nam-moi.css";
+import { allFestivals, occurrenceInYear, fmtDate, newAndFullMoons, weekdayOf, lunarText } from "../lib/le-hoi";
+import { yearCanChi } from "../lib/calendar";
+
+const YEAR = 2027;
+const moons = newAndFullMoons(YEAR);
+const short = (key: string) => { const [, m, d] = key.split("-").map(Number); return `${weekdayOf(key).replace("Chủ Nhật", "CN")} ${d}/${m}`; };
+const via = allFestivals
+  .filter((f) => f.kind === "via" || f.kind === "phat")
+  .map((f) => ({ f, occ: occurrenceInYear(f, YEAR) }))
+  .filter((r) => r.occ)
+  .sort((a, b) => a.occ!.date.localeCompare(b.occ!.date));
+const hrefOf = (f: (typeof allFestivals)[number]) => f.href ?? (f.page ? `/le-hoi/${f.id}/` : null);
+const title = `Lịch Phật giáo ${YEAR}: mùng 1, ngày rằm và các ngày vía Phật, Bồ Tát`;
+const description = `Lịch mùng 1 và rằm năm ${YEAR} (Đinh Mùi) theo dương lịch, kèm các ngày vía Phật, Bồ Tát và lễ Phật giáo trong năm.`;
+const firstPhatDan = via.find((v) => v.f.id === "phat-dan");
+const faq = [
+  { q: `Ngày rằm tháng Giêng năm ${YEAR} là ngày nào?`, a: (() => { const r = moons.find((m) => m.lunarMonth === 1 && m.lunarYear === YEAR && !m.leap); return r ? `Rằm tháng Giêng năm ${YEAR} là ${fmtDate(r.full)} dương lịch.` : ""; })() },
+  { q: `Lễ Phật Đản ${YEAR} là ngày nào?`, a: firstPhatDan ? `Phật Đản (rằm tháng Tư âm lịch) năm ${YEAR} là ${fmtDate(firstPhatDan.occ!.date)} dương lịch.` : "" },
+  { q: "Mùng 1 và rằm có phải ăn chay không?", a: "Không bắt buộc. Nhiều Phật tử giữ chay vào hai ngày này như một tập quán tu học. Bạn có thể làm vừa sức mình." },
+  { q: "Vì sao ngày vía có thể khác giữa các chùa?", a: "Một số ngày vía có cách tính và truyền thống khác nhau giữa các hệ phái và địa phương. Bạn nên đối chiếu với thông báo của chùa mình đến lễ." },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.filter((f) => f.a).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="le-hoi" structuredData={structuredData} shareImagePath="/assets/social/cards/lich-phat-giao-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Lịch Phật giáo</nav>
+  <header class="page-heading">
+    <p class="eyebrow">LỊCH PHẬT GIÁO · NĂM {yearCanChi(YEAR).toUpperCase()}</p>
+    <h1>Lịch Phật giáo {YEAR}</h1>
+    <p>Mùng 1, rằm và các ngày vía trong năm, tra theo lịch Việt Nam UTC+7.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Mùng 1 và rằm các tháng năm {YEAR}</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Tháng âm lịch</th><th>Mùng 1</th><th>Ngày rằm</th></tr></thead>
+        <tbody>
+          {moons.map((m) => (
+            <tr>
+              <td>Tháng {m.lunarMonth}{m.leap ? " nhuận" : ""} năm {yearCanChi(m.lunarYear)}</td>
+              <td>{m.first.startsWith(`${YEAR}-`) ? short(m.first) : "Năm trước"}</td>
+              <td>{m.full.startsWith(`${YEAR}-`) ? short(m.full) : "Năm sau"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Ngày ghi theo dương lịch. Muốn xem đầy đủ giờ hoàng đạo và âm lịch từng ngày, mở <a href="/lich-viet/">Lịch Việt</a>.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Ngày vía và lễ Phật giáo {YEAR}</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Dịp</th><th>Âm lịch</th><th>Dương lịch {YEAR}</th></tr></thead>
+        <tbody>
+          {via.map(({ f, occ }) => (
+            <tr>
+              <td>{hrefOf(f) ? <a href={hrefOf(f)!}>{f.name}</a> : f.name}</td>
+              <td>{lunarText(f)}</td>
+              <td>{fmtDate(occ!.date)}{occ!.adjusted ? " (tháng thiếu, ngày cuối tháng)" : ""}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Một số ngày vía có cách tính khác nhau giữa các hệ phái và chùa. Hãy đối chiếu với lịch của chùa bạn lễ. Vía Quán Thế Âm còn có 19/6 và 19/9 âm lịch, xem trang <a href="/le-hoi/quan-the-am/">Vía Quán Thế Âm</a>.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Tìm hiểu thêm</h2>
+    <div class="row">
+      <a class="button" href="/phat-phap/y-nghia-mung-mot-ngay-ram-an-chay/">Ý nghĩa mùng 1, rằm, ăn chay</a>
+      <a class="button-secondary" href="/phat-phap/di-chua-can-chuan-bi-gi/">Đi chùa cần chuẩn bị gì</a>
+      <a class="button-secondary" href="/van-khan/ngay-ram/">Văn khấn ngày rằm</a>
+      <a class="button-secondary" href="/le-hoi/">Lịch lễ hội</a>
+    </div>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.filter((f) => f.a).map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

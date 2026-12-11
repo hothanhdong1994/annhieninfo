@@ -1,0 +1,69 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import chua from "../../data/chua.json";
+import { allFestivals, occurrenceInYear, fmtDate } from "../../lib/le-hoi";
+
+export function getStaticPaths() {
+  return chua.map((c) => ({ params: { id: c.id }, props: { c } }));
+}
+type Temple = (typeof chua)[number] & { festival?: { label: string; page: string } };
+const { c } = Astro.props as { c: Temple };
+const fest = c.festival ? allFestivals.find((f) => f.id === c.festival!.page) : undefined;
+const occ = fest ? occurrenceInYear(fest, 2027) : null;
+const title = `${c.name} (${c.place}): thông tin tham khảo, lễ hội và lưu ý khi đi`;
+const description = `${c.name}, ${c.place}. ${c.summary} Kèm lễ hội trong năm và lưu ý khi đi lễ.`;
+const faq = [
+  { q: `${c.name} ở đâu?`, a: `${c.name} thuộc ${c.place}. Tên đơn vị hành chính có thể đã thay đổi sau các đợt sắp xếp, bạn nên dùng bản đồ để xác nhận đường đi.` },
+  ...(fest && occ ? [{ q: `${fest.name} năm 2027 là ngày nào?`, a: `Năm 2027, ${fest.name} vào ${fmtDate(occ.date)} dương lịch${fest.span ? ` (${fest.span})` : ""}.` }] : []),
+  { q: "Đi chùa cần lưu ý gì?", a: "Ăn mặc kín đáo, giữ yên lặng, tuân theo hướng dẫn của chùa và giữ gìn tư trang. Xem thêm bài hướng dẫn đi chùa trên An Nhiên." },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+};
+---
+
+<Layout title={title} description={description} page="le-hoi" structuredData={structuredData} shareImagePath="/assets/social/cards/chua.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/chua/">Danh bạ chùa</a> / {c.name}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">{c.region.toUpperCase()} · {c.place.toUpperCase()}</p>
+    <h1>{c.name}</h1>
+    <p>{c.summary}</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Điểm nổi bật</h2>
+    <ul>{c.facts.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  {fest && occ && (
+    <section class="card stack">
+      <h2>Lễ hội trong năm</h2>
+      <p><strong>{fest.name}</strong>: năm 2027 vào {fmtDate(occ.date)} dương lịch{fest.span ? `, ${fest.span}` : ""}.</p>
+      <a class="button-secondary" href={`/le-hoi/${fest.id}/`}>Xem chi tiết lễ hội →</a>
+    </section>
+  )}
+
+  <section class="card stack">
+    <h2>Lưu ý khi đi</h2>
+    <ul>{c.tips.map((x) => <li>{x}</li>)}</ul>
+    <p class="source-note">Thông tin tổng hợp từ nguồn phổ biến, mang tính tham khảo. Giờ mở cửa, giá vé và quy định thay đổi theo thời điểm, vui lòng kiểm tra thông báo của chùa hoặc ban quản lý trước khi đi. Tên tỉnh, thành có thể đã thay đổi sau các đợt sắp xếp đơn vị hành chính.</p>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((x) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}
+  </section>
+
+  <section class="card stack">
+    <h2>Xem thêm</h2>
+    <div class="row">
+      <a class="button-secondary" href="/phat-phap/di-chua-can-chuan-bi-gi/">Đi chùa cần chuẩn bị gì</a>
+      <a class="button-secondary" href="/chua/">Các chùa khác</a>
+    </div>
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

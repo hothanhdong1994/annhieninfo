@@ -1,0 +1,84 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import { allFestivals, kindLabel, occurrenceInYear, lunarText, fmtDate, upcomingFestivals } from "../../lib/le-hoi";
+import { todayVietnam } from "../../lib/calendar";
+
+const YEAR = 2027;
+const hrefOf = (f: (typeof allFestivals)[number]) => f.href ?? `/le-hoi/${f.id}/`;
+const rows = allFestivals
+  .filter((f) => f.kind !== "via")
+  .map((f) => ({ f, occ: occurrenceInYear(f, YEAR) }))
+  .filter((r) => r.occ)
+  .sort((a, b) => a.occ!.date.localeCompare(b.occ!.date));
+const today = todayVietnam();
+const upcoming = upcomingFestivals(6, today);
+const title = `Lịch lễ hội ${YEAR}: ngày lễ, tết và hội chùa theo âm lịch`;
+const description = `Lịch lễ hội ${YEAR}: Thanh minh, Hàn thực, Phật Đản, Đoan Ngọ, Vu Lan, Trung thu, hội chùa Hương, Yên Tử… kèm ngày dương lịch và cách chuẩn bị.`;
+const faq = [
+  { q: `Năm ${YEAR} lễ Phật Đản là ngày nào?`, a: (() => { const o = occurrenceInYear(allFestivals.find((f) => f.id === "phat-dan")!, YEAR); return o ? `Lễ Phật Đản (rằm tháng Tư âm lịch) năm ${YEAR} rơi vào ${fmtDate(o.date)} dương lịch.` : ""; })() },
+  { q: `Tết Đoan Ngọ ${YEAR} là ngày nào?`, a: (() => { const o = occurrenceInYear(allFestivals.find((f) => f.id === "doan-ngo")!, YEAR); return o ? `Tết Đoan Ngọ (mùng 5 tháng Năm âm lịch) năm ${YEAR} là ${fmtDate(o.date)} dương lịch.` : ""; })() },
+  { q: `Lễ hội chùa Hương ${YEAR} khai mạc khi nào?`, a: (() => { const o = occurrenceInYear(allFestivals.find((f) => f.id === "chua-huong")!, YEAR); return o ? `Lễ hội chùa Hương thường khai mạc ngày mùng 6 tháng Giêng âm lịch, tức ${fmtDate(o.date)} dương lịch năm ${YEAR}. Bạn nên xem thông báo của ban quản lý khu di tích.` : ""; })() },
+  { q: "Ngày dương lịch của lễ hội có thay đổi mỗi năm không?", a: "Có. Các lễ hội gắn với âm lịch nên ngày dương lịch thay đổi mỗi năm. Tiết Thanh minh tính theo tiết khí nên gần như cố định, khoảng 4 đến 5 tháng 4 dương lịch." },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.filter((f) => f.a).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+---
+
+<Layout title={title} description={description} page="le-hoi" structuredData={structuredData} shareImagePath="/assets/social/cards/le-hoi-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Lịch lễ hội</nav>
+  <header class="page-heading">
+    <p class="eyebrow">LỄ HỘI & NGÀY LỄ</p>
+    <h1>Lịch lễ hội {YEAR}</h1>
+    <p>Ngày dương lịch của các lễ, tết và hội chùa tiêu biểu, tra theo lịch Việt Nam UTC+7.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Sắp tới</h2>
+    <p class="source-note">Tính từ ngày {today.split("-").reverse().join("/")}, cập nhật mỗi ngày.</p>
+    <ul class="stack">
+      {upcoming.map((u) => (
+        <li><a href={hrefOf(u.festival)}><strong>{u.festival.name}</strong></a> · {fmtDate(u.date)}</li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="card stack">
+    <h2>Các dịp trong năm {YEAR}</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Dịp</th><th>Âm lịch</th><th>Dương lịch {YEAR}</th></tr></thead>
+        <tbody>
+          {rows.map(({ f, occ }) => (
+            <tr>
+              <td><a href={hrefOf(f)}>{f.name}</a><br /><span class="source-note">{kindLabel[f.kind]}</span></td>
+              <td>{lunarText(f)}{f.id === "chua-huong" || f.id === "chua-yen-tu" ? " (khai hội)" : ""}</td>
+              <td>{fmtDate(occ!.date)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Ngày hội và chương trình do địa phương, ban tổ chức công bố. Bạn nên đối chiếu thông báo chính thức trước khi đi.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Xem thêm</h2>
+    <div class="row">
+      <a class="button" href="/lich-phat-giao/">Lịch Phật giáo {YEAR}</a>
+      <a class="button-secondary" href="/chua/">Danh bạ chùa</a>
+      <a class="button-secondary" href="/phat-phap/">Phật pháp cơ bản</a>
+      <a class="button-secondary" href="/tet-2027/">Tết {YEAR}</a>
+    </div>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.filter((f) => f.a).map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

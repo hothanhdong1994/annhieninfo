@@ -6,6 +6,9 @@ import prayers from "../data/prayers.json";
 import prayerGuides from "../data/prayer-guides.json";
 import verified from "../data/verified-sutras.json";
 import practical from "../data/practical-guides.json";
+import phatPhap from "../data/phat-phap.json";
+import chua from "../data/chua.json";
+import { festivalPages } from "./le-hoi";
 
 export const searchCategories = [
   "Tất cả",
@@ -88,6 +91,9 @@ for (const item of tet)
   });
 for (const item of prayerGuides) add({id:`prayer:${item.id}`,title:item.title,url:`/van-khan/${item.id}/`,category:'Văn khấn',body:[item.description,item.intro,...item.sections.flatMap(s=>[s.heading,...s.paragraphs]),...item.offerings.map(o=>o.label),...item.prayer,...item.faqs.flatMap(f=>[f.question,f.answer])].join(' ')});
 for(const item of practical) add({id:`guide:${item.id}`,title:item.title,url:`/huong-dan/${item.id}/`,category:'Hướng dẫn',body:[item.description,item.intro,...item.sections.flatMap(s=>[s.heading,...s.paragraphs]),...item.faqs.flatMap(f=>[f.question,f.answer])].join(' ')});
+for (const item of phatPhap) add({id:`phatphap:${item.id}`,title:item.title,url:`/phat-phap/${item.id}/`,category:'Văn hóa',body:[item.description,item.intro,...item.sections.flatMap(s=>[s.heading,...s.paragraphs,...(('list' in s&&s.list)?(s.list as string[]):[])]),...item.faq.flatMap(f=>[f.q,f.a])].join(' ')});
+for (const item of festivalPages) add({id:`lehoi:${item.id}`,title:item.name,url:`/le-hoi/${item.id}/`,category:'Văn hóa',body:[item.short,item.place||'',...(item.about||[]),...(item.todo||[])].join(' ')});
+for (const item of chua) add({id:`chua:${item.id}`,title:item.name,url:`/chua/${item.id}/`,category:'Văn hóa',body:[item.summary,item.place,...item.facts,...item.tips].join(' ')});
 for (const item of verified.books) add({id:`sutra:${item.id}`,title:item.title,url:`/kinh-phat/${item.id}/`,category:'Kinh Phật',body:[item.description,item.translator,...item.paragraphs].join(' ')});
 for (const chapter of book.chapters) {
   const groups = new Map<number, { text: string[]; first: string }>();

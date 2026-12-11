@@ -1,0 +1,77 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ShareActions from "../../components/ShareActions.astro";
+import "../../styles/nam-moi.css";
+import { festivalPages, kindLabel, occurrenceInYear, lunarText, fmtDate, type Festival } from "../../lib/le-hoi";
+
+export function getStaticPaths() {
+  return festivalPages.map((f) => ({ params: { id: f.id }, props: { f } }));
+}
+const { f } = Astro.props as { f: Festival };
+const YEARS = [2026, 2027, 2028];
+const dates = YEARS.map((y) => ({ y, occ: occurrenceInYear(f, y) })).filter((d) => d.occ);
+const d2027 = occurrenceInYear(f, 2027);
+const extra = (f.extraDates ?? []).map((e) => ({ ...e, occ: occurrenceInYear({ ...f, lunarDay: e.lunarDay, lunarMonth: e.lunarMonth, solarTerm: undefined }, 2027) }));
+const title = d2027 ? `${f.name} 2027: ngày ${Number(d2027.date.slice(8))}/${Number(d2027.date.slice(5, 7))} dương lịch, ý nghĩa và cách chuẩn bị` : `${f.name}: ý nghĩa và cách chuẩn bị`;
+const description = `${f.name}${d2027 ? ` năm 2027 vào ${fmtDate(d2027.date)}` : ""}. ${f.short}. Xem ý nghĩa, cách chuẩn bị và ngày dương lịch các năm 2026–2028.`;
+const faq = [
+  { q: `${f.name} năm 2027 là ngày nào?`, a: d2027 ? `Năm 2027, ${f.name} rơi vào ${fmtDate(d2027.date)} dương lịch (${lunarText(f)}${f.span ? `; ${f.span}` : ""}).` : "Chưa có dữ liệu." },
+  { q: `${f.name} diễn ra ở đâu, tổ chức thế nào?`, a: f.place ? `Địa điểm: ${f.place}. Thời gian và chương trình do địa phương công bố hằng năm.` : "Chương trình do từng nơi công bố hằng năm. Bạn nên hỏi chùa hoặc địa phương gần nhà." },
+  { q: "Ngày dương lịch có thay đổi mỗi năm không?", a: f.solarTerm !== undefined ? "Ngày Thanh minh tính theo tiết khí nên gần như cố định mỗi năm, thường rơi vào 4 hoặc 5 tháng 4 dương lịch." : "Có. Lễ gắn với âm lịch nên ngày dương lịch thay đổi mỗi năm. Bảng dưới đây cho thấy ngày của các năm 2026, 2027 và 2028." },
+];
+const structuredData = {
+  "@type": "FAQPage",
+  mainEntity: faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+};
+---
+
+<Layout title={title} description={description} page="le-hoi" structuredData={structuredData} shareImagePath="/assets/social/cards/le-hoi-2027.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/le-hoi/">Lịch lễ hội</a> / {f.name}</nav>
+  <header class="page-heading">
+    <p class="eyebrow">{kindLabel[f.kind].toUpperCase()}</p>
+    <h1>{f.name}{d2027 ? ` 2027` : ""}</h1>
+    <p>{f.short}.</p>
+  </header>
+
+  <section class="card stack">
+    <h2>Ngày diễn ra</h2>
+    <div class="nm-table-wrap">
+      <table class="nm-table">
+        <thead><tr><th>Năm</th><th>Dương lịch</th></tr></thead>
+        <tbody>{dates.map((d) => <tr><td>{d.y}</td><td>{fmtDate(d.occ!.date)}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p><strong>Âm lịch:</strong> {lunarText(f)}{f.span ? ` (${f.span})` : ""}.</p>
+    {f.place && <p><strong>Địa điểm:</strong> {f.place}.</p>}
+    {extra.length > 0 && (
+      <ul>
+        {extra.map((e) => <li>{e.label}: {e.lunarDay}/{e.lunarMonth} âm lịch{e.occ ? `, năm 2027 là ${fmtDate(e.occ.date)}` : ""}.</li>)}
+      </ul>
+    )}
+  </section>
+
+  <section class="card stack">
+    <h2>Ý nghĩa</h2>
+    {f.about!.map((p) => <p>{p}</p>)}
+  </section>
+
+  <section class="card stack">
+    <h2>Gợi ý chuẩn bị</h2>
+    <ul>{f.todo!.map((t) => <li>{t}</li>)}</ul>
+    <p class="source-note">Nội dung biên soạn từ thông tin phổ biến và tin tức công khai, có tính tham khảo. Thời gian, chương trình có thể thay đổi, hãy xem thông báo chính thức của chùa hoặc địa phương trước khi đi.</p>
+  </section>
+
+  <section class="card stack">
+    <h2>Liên quan</h2>
+    <div class="row">
+      {f.related!.map((r) => <a class="button-secondary" href={r.url}>{r.label}</a>)}
+    </div>
+  </section>
+
+  <section class="card stack nm-faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {faq.map((x) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}
+  </section>
+
+  <ShareActions title={title} description={description} />
+</Layout>

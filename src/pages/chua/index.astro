@@ -1,0 +1,41 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/nam-moi.css";
+import chua from "../../data/chua.json";
+
+const regions = ["Miền Bắc", "Miền Trung", "Miền Nam"];
+const title = "Danh bạ chùa nổi tiếng Việt Nam: chùa Hương, Yên Tử, Thiên Mụ, Bái Đính";
+const description = "Thông tin tham khảo về các ngôi chùa nổi tiếng: vị trí, đặc điểm, lễ hội trong năm và lưu ý khi đi lễ.";
+---
+
+<Layout title={title} description={description} page="le-hoi" shareImagePath="/assets/social/cards/chua.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Danh bạ chùa</nav>
+  <header class="page-heading">
+    <p class="eyebrow">ĐI CHÙA, HÀNH HƯƠNG</p>
+    <h1>Danh bạ chùa nổi tiếng</h1>
+    <p>Thông tin tham khảo về một số ngôi chùa và khu hành hương quen thuộc. Giờ mở cửa, giá vé và tên đơn vị hành chính có thể thay đổi, nên xem thông báo mới nhất trước khi đi.</p>
+  </header>
+  {regions.map((r) => (
+    <section class="stack" style="margin-bottom:1.5rem">
+      <h2>{r}</h2>
+      <div class="article-grid">
+        {chua.filter((c) => c.region === r).map((c) => (
+          <a class="card article-card" href={`/chua/${c.id}/`}>
+            <span class="eyebrow">{c.place}</span>
+            <h3>{c.name}</h3>
+            <p>{c.summary}</p>
+            <span>Xem thông tin →</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+  <section class="card stack">
+    <h2>Trước khi đi</h2>
+    <div class="row">
+      <a class="button" href="/phat-phap/di-chua-can-chuan-bi-gi/">Đi chùa cần chuẩn bị gì</a>
+      <a class="button-secondary" href="/le-hoi/">Lịch lễ hội</a>
+      <a class="button-secondary" href="/lich-phat-giao/">Lịch Phật giáo</a>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,35 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/nam-moi.css";
+import articles from "../../data/phat-phap.json";
+
+const title = "Phật pháp cơ bản cho người mới: quy y, ngũ giới, đi chùa, niệm Phật";
+const description = "Các bài Phật pháp cơ bản viết giản dị: ý nghĩa mùng 1 rằm, đi chùa, quy y, ngũ giới, Tứ diệu đế, Bát chánh đạo, nhân quả, niệm Phật, từ bi hỷ xả.";
+---
+
+<Layout title={title} description={description} page="le-hoi" shareImagePath="/assets/social/cards/phat-phap.jpg">
+  <nav aria-label="Đường dẫn"><a href="/">Trang chủ</a> / Phật pháp cơ bản</nav>
+  <header class="page-heading">
+    <p class="eyebrow">TÌM HIỂU PHẬT PHÁP</p>
+    <h1>Phật pháp cơ bản</h1>
+    <p>Những bài ngắn, giản dị cho người mới tìm hiểu. Nội dung tóm lược giáo lý phổ thông, không thay thế sự hướng dẫn của chư Tăng Ni.</p>
+  </header>
+  <div class="article-grid">
+    {articles.map((a) => (
+      <a class="card article-card" href={`/phat-phap/${a.id}/`}>
+        <h2>{a.title}</h2>
+        <p>{a.description}</p>
+        <span>Đọc tiếp →</span>
+      </a>
+    ))}
+  </div>
+  <section class="card stack">
+    <h2>Xem thêm</h2>
+    <div class="row">
+      <a class="button" href="/kinh-phat/">Kinh Phật</a>
+      <a class="button-secondary" href="/lich-phat-giao/">Lịch Phật giáo 2027</a>
+      <a class="button-secondary" href="/chua/">Danh bạ chùa</a>
+      <a class="button-secondary" href="/le-hoi/">Lịch lễ hội</a>
+    </div>
+  </section>
+</Layout>
